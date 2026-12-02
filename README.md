@@ -7,8 +7,10 @@ https://github.com/ldtech007/tmirror.git.
 
 Verified facts baked into the site (from the Apple iTunes lookup for
 id 6764506782, checked 2026-12-02, and the App Store description):
-icon is the real App Store icon (`public/app-icon.png`); free, no
-subscription, no trial; v1.6 (released 2026-12-01, first released 2026-06-29);
+icon is the real App Store icon (`public/app-icon.png`); free to download;
+membership $0.99/month after a 3-day free trial or $4.99 once for lifetime;
+10 minutes free on day 1 then 5 minutes free a day without membership;
+v1.6 (released 2026-12-01, first released 2026-06-29);
 iOS 16.0+, 25.4 MB, Entertainment + Utilities, 4+, 0 ratings; US App Store
 only — not in the mainland China App Store; App Store link
 https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782.
@@ -70,9 +72,11 @@ preview deployment link automatically.
 
 ## Still to do (manual)
 
-- GitHub repo https://github.com/ldtech007/tmirror.git — created 2026-12-02;
-  push to `main` pending (first push was refused 403, see below).
-- Cloudflare Pages project + `tmirror.ldtiger.com` DNS.
+- GitHub repo https://github.com/ldtech007/tmirror.git — created and pushed
+  2026-12-02 (`main`, 131 files). The fine-grained token covers sublive +
+  tmirror with Contents write.
+- Cloudflare Pages project `tmirror` live since 2026-12-02; custom domain
+  `tmirror.ldtiger.com` active with SSL; every push to `main` redeploys.
 - Search-console verification for the new domain (no verification files
   were copied from the old site — Bing/Google/Baidu/Sogou files must
   be created fresh for tmirror.ldtiger.com).
