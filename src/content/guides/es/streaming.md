@@ -33,7 +33,7 @@ Inicia la reproducción en tu app de streaming en el teléfono. Si se reproduce 
 
 ### ¿Netflix funciona con TMirror?
 
-No está garantizado. Netflix y algunos otros servicios usan DRM que puede bloquear la reproducción en el navegador de Tesla. Pruébalo, pero no compres TMirror esperando que un servicio en concreto funcione.
+No está garantizado. Netflix y algunos otros servicios usan DRM que puede bloquear la reproducción en el navegador de Tesla. Pruébalo, pero no cuentes con que un servicio en concreto funcione.
 
 ### El video se reproduce en mi teléfono pero no en la pantalla de Tesla. ¿TMirror está roto?
 
