@@ -1,39 +1,57 @@
 ---
 title: "Primera configuración: hotspot + Start Mirroring"
-scenario: "Configuración • 3 pasos"
+scenario: "Configuración • 5 pasos"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "Toda la configuración son tres pasos: hotspot, Start Mirroring, abrir la dirección. Si el Tesla no se une al hotspot, sigue las comprobaciones de abajo."
+dek: "Conéctate a Tesla en 5 pasos, en aproximadamente 1 minuto. Hotspot, Wi-Fi de Tesla, Proxy activado, abre https://tmirror.top y luego Start Mirroring para confirmar la transmisión."
 meta:
   - "⏱ 3 min de lectura"
+  - "5 pasos"
   - "Empieza aquí"
 cardTitle: "Primera configuración."
-cardDek: "Tres pasos: hotspot, Start Mirroring, abrir la dirección."
+cardDek: "Cinco pasos: hotspot, Wi-Fi de Tesla, Proxy activado, tmirror.top, Start Broadcast."
 updated: "2026-12-02"
 ---
 
-Todo en TMirror se resume en tres pasos. Hazlos bien una vez y todas las demás guías son solo “haz lo mismo y luego reproduce algo”.
+TMirror se conecta en cinco pasos y toma aproximadamente 1 minuto. El temporizador gratuito solo corre mientras estás duplicando activamente: el reloj solo cuenta cuando la imagen ya está en vivo.
 
-### Paso 1: Activa Personal Hotspot
+<img class="guide-shot" src="/how-home.jpg" alt="Pantalla principal de TMirror: el interruptor Proxy, Personal Hotspot Active y la dirección https://tmirror.top" loading="lazy">
+<p class="caption-note">Capturas de pantalla de la app TMirror.</p>
 
-En tu iPhone, activa **Personal Hotspot** y conecta tu Tesla a esa red. El Tesla y el teléfono deben estar en el **mismo** hotspot: esa es toda la conexión.
+### Paso 1: Activa Personal Hotspot en tu iPhone
 
-### Paso 2: Toca Start Mirroring
+Ve a **Ajustes → Personal Hotspot** en tu iPhone y activa **"Allow Others to Join"**.
 
-Abre TMirror y toca **Start Mirroring**. La app te muestra una dirección.
+### Paso 2: Conecta el Wi-Fi de Tesla y marca Mantener conectado
 
-### Paso 3: Abre la dirección en el navegador de Tesla
+Conecta el Wi-Fi de tu Tesla a este hotspot de iPhone y marca **"Remain Connected in Drive"** para que no se corte mientras conduces. Esto es imprescindible: sin eso, el Wi-Fi se cae cuando cambias a Drive.
 
-En el navegador integrado de tu Tesla, abre la **dirección que muestra la app** tal como está escrita. La pantalla de tu teléfono aparece en la pantalla del auto.
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="Pasos 1 y 2 de Cómo conectar: activa Personal Hotspot, luego conecta el Wi-Fi de Tesla y marca Remain Connected in Drive" loading="lazy">
 
-> Es bueno saberlo: escribe la dirección exactamente: un solo carácter mal y la página no cargará. Si el Tesla no se une al hotspot, revisa: que el hotspot esté activado, que el Wi-Fi de Tesla esté activado, que el Tesla esté cerca del teléfono, y prueba apagando y volviendo a encender el hotspot.
+### Paso 3: Activa el interruptor Proxy en TMirror
+
+Activa el interruptor **Proxy** en la pantalla principal de TMirror —toca **Allow** si te pide permiso de VPN la primera vez— y espera hasta que muestre **"Proxy & Hotspot Ready"**.
+
+### Paso 4: Abre https://tmirror.top en el navegador de Tesla
+
+Escribe **https://tmirror.top** en el navegador de tu Tesla y toca el ícono de estrella para guardarlo en favoritos y acceder al instante la próxima vez. La dirección es siempre la misma, nunca cambia.
+
+<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="Pasos 3 y 4 de Cómo conectar: activa el interruptor Proxy y luego abre https://tmirror.top en el navegador de Tesla" loading="lazy">
+
+### Paso 5: Toca Start Mirroring y confirma la transmisión
+
+Toca **Start Mirroring** y luego toca **"Start Broadcast"** en la ventana emergente de iOS —asegúrate de que **TMirror** esté seleccionado en **Screen Broadcast**. Cuando esté en vivo, vuelve a la pantalla principal y abre Mapas o cualquier app de video.
+
+<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="Paso 5 de Cómo conectar: toca Start Mirroring y luego Start Broadcast en la ventana emergente de Screen Broadcast de iOS" loading="lazy">
+
+> Es bueno saberlo: **transmisión directa por red local: tu pantalla y tu audio nunca pasan por ningún servidor en la nube.** Y si la página de Tesla no carga, revisa que el Tesla esté en el hotspot de este iPhone y que el interruptor **Proxy** esté activado; si se desconecta al cambiar a Drive, revisa **"Remain Connected in Drive"** en los ajustes de Wi-Fi de Tesla.
 
 ## Preguntas frecuentes
 
 ### El Tesla no ve mi hotspot. ¿Qué reviso?
 
-Revisa en este orden: Personal Hotspot está activado; el Wi-Fi de Tesla está activado; el teléfono está cerca del auto; reinicia el hotspot; reinicia TMirror y toca Start Mirroring de nuevo.
+Revisa en este orden: Personal Hotspot está activado con **"Allow Others to Join"**; el Wi-Fi de Tesla está conectado a ese hotspot; **"Remain Connected in Drive"** está marcado; el teléfono está cerca del auto; reinicia el hotspot e inténtalo de nuevo.
 
 ### ¿Tengo que hacer esto cada vez?
 
-Sí: hotspot, Start Mirroring, abrir la dirección, en cada sesión. Toma menos de un minuto una vez que ya lo has hecho.
+Sí: los cinco pasos toman aproximadamente un minuto una vez que ya los has hecho, y el temporizador gratuito solo corre mientras estás duplicando activamente.
