@@ -11,15 +11,18 @@
 
 - Mirrors your iPhone or iPad screen into the Tesla browser — watch videos, view maps, browse the web, and hear synced audio on the vehicle display.
 - Wireless Screen Mirroring over a local connection (your phone's Personal Hotspot).
-- Synced Audio Control: toggle mirrored sound on or off from the browser control panel.
+- Synced Audio Control: toggle mirrored sound on or off from the browser control panel (or the Audio On button on the TMirror home screen).
+- Direct local network streaming — your screen and audio never pass through any cloud server.
 - Flexible Screen Layout: adjust picture position and fit.
 - On-Screen Clock (new in 1.6): a localized clock beside the mirrored view when space allows; tap to hide anytime.
 
 ## How to use
 
-1. Enable Personal Hotspot on your iPhone and connect your Tesla to it.
-2. Open TMirror and tap Start Mirroring.
-3. Open the address shown in the app in your Tesla's built-in browser.
+1. Enable Personal Hotspot on your iPhone ("Allow Others to Join") and connect your Tesla's Wi-Fi to it — check "Remain Connected in Drive" so it won't drop while driving.
+2. Turn on the Proxy switch in TMirror and wait until it shows "Proxy & Hotspot Ready" (tap Allow for VPN permission on first use).
+3. Open https://tmirror.top in the Tesla browser and bookmark it — the address never changes.
+4. Tap Start Mirroring, then tap "Start Broadcast" in the iOS popup.
+5. Return Home and open Maps or any video app.
 
 ## When to use it — split by use case
 
@@ -37,7 +40,7 @@
 
 - Free to download from the App Store.
 - Membership: $0.99/month after a 3-day free trial, or $4.99 once for lifetime.
-- Without membership: 10 minutes free on the first day, then 5 minutes free a day.
+- Without membership: 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.
 - Cancel the monthly plan anytime in your iPhone's subscription settings.
 
 ## Requirements
