@@ -18,11 +18,15 @@ updated: "2026-12-02"
 
 在 iPhone 上打开 **Personal Hotspot**，把 Tesla 连上这个热点。
 
-### 步骤 2：点 Start Mirroring
+### 步骤 2：打开 Proxy，打开 tmirror.top
 
-打开 TMirror，点 **Start Mirroring**，再在 Tesla 车载浏览器里打开 **App 上显示的地址**。
+在 TMirror 里打开 **Proxy** 开关，等它显示 **“Proxy & Hotspot Ready”**。在 Tesla 车载浏览器里打开 **https://tmirror.top**，加入收藏。
 
-### 步骤 3：在手机上播音乐或播客
+### 步骤 3：点 Start Mirroring 并确认
+
+点 **Start Mirroring**，再在 iOS 弹窗里点 **“Start Broadcast”**。手机画面就出现在车机大屏上了。
+
+### 步骤 4：在手机上播音乐或播客
 
 在手机上开始播放。声音跟着投屏画面一起出来——在浏览器控制面板或手机音量里调节。
 
