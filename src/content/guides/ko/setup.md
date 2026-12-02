@@ -22,11 +22,13 @@ TMirror 연결은 다섯 단계, 약 1분이면 됩니다. 무료 타이머는 �
 
 iPhone의 **설정 → Personal Hotspot**에서 **“Allow Others to Join”**을 켜세요.
 
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="연결 방법 1단계: Personal Hotspot을 켜고 다른 사람의 참여 허용하기" loading="lazy">
+
 ### 단계 2: Tesla Wi-Fi 연결 및 연결 유지 확인
 
 Tesla의 Wi-Fi를 이 iPhone 핫스팟에 연결하고, 운전 중에 끊기지 않도록 **“Remain Connected in Drive”**를 체크하세요. 이건 필수입니다 — 없으면 Drive로 변속할 때 Wi-Fi가 끊깁니다.
 
-<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="연결 방법 1단계와 2단계: Personal Hotspot을 켜고 Tesla Wi-Fi에 연결한 뒤 Remain Connected in Drive를 체크하기" loading="lazy">
+<img class="guide-shot" src="/how-connect-2-tesla-wifi.jpg" alt="연결 방법 2단계: Tesla Wi-Fi에 연결한 뒤 Remain Connected in Drive 체크하기" loading="lazy">
 
 ### 단계 3: TMirror에서 Proxy 스위치 켜기
 
