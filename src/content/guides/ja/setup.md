@@ -22,11 +22,13 @@ TMirror の接続は 5 ステップで、約 1 分で完了します。無料タ
 
 iPhone の **設定 → Personal Hotspot** で **「Allow Others to Join」** をオンにします。
 
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="接続方法のステップ 1：Personal Hotspot をオンにして他の人の参加を許可する" loading="lazy">
+
 ### ステップ 2: Tesla Wi-Fi に接続し、接続維持を確認する
 
 Tesla の Wi-Fi をこの iPhone のホットスポットに接続し、**「Remain Connected in Drive」** にチェックを入れます。運転中に切れないようにするためです。これは必須です。これがないと、ドライブにシフトしたときに Wi-Fi が切れます。
 
-<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="接続方法のステップ 1 と 2：Personal Hotspot をオンにし、Tesla Wi-Fi に接続して Remain Connected in Drive をチェックする" loading="lazy">
+<img class="guide-shot" src="/how-connect-2-tesla-wifi.jpg" alt="接続方法のステップ 2：Tesla Wi-Fi に接続して Remain Connected in Drive をチェックする" loading="lazy">
 
 ### ステップ 3: TMirror で Proxy スイッチをオンにする
 
