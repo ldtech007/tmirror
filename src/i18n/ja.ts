@@ -73,7 +73,7 @@ export const dict = {
   localStreamNote: "ローカルネットワークへの直接ストリーミング — 画面も音声もクラウドサーバーを一切経由しません。",
   resultTitle: "実際の画面",
   resultShot1Caption: "充電中の映画館 — 駐車中に Tesla のディスプレイで動画を。",
-  resultShot2Caption: "音声コントロール — ブラウザのパネルからミラーリング音声を切り替え。",
+  resultShot2Caption: "音声コントロール — ホーム画面の Audio On スイッチでミラーリング音声を切り替え。",
   // Honest-limits note-box.
   noteTitle: "TMirror にできること・できないこと — 率直に",
   noteBullet1: "動画、映画、ストリーミング、ウェブ閲覧は <strong>駐車中または充電中のみ</strong>です。",
