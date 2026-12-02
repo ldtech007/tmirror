@@ -34,17 +34,19 @@ Tesla の Wi-Fi をこの iPhone のホットスポットに接続し、**「Rem
 
 TMirror ホーム画面の **Proxy** スイッチをオンにします。初回は VPN の許可を求められたら **Allow** をタップし、**「Proxy & Hotspot Ready」** と表示されるまで待ちます。
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="接続方法のステップ 3：Proxy スイッチをオンにして Proxy & Hotspot Ready と表示されるまで待つ" loading="lazy">
+
 ### ステップ 4: Tesla ブラウザで https://tmirror.top を開く
 
 Tesla ブラウザで **https://tmirror.top** を入力し、次回すぐ開けるようスターアイコンをタップしてブックマークします。このアドレスはいつも同じで、変わることはありません。
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="接続方法のステップ 3 と 4：Proxy スイッチをオンにし、Tesla ブラウザで https://tmirror.top を開く" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="接続方法のステップ 4：Tesla ブラウザで https://tmirror.top を開いてブックマークする" loading="lazy">
 
 ### ステップ 5: Start Mirroring をタップしてブロードキャストを確認する
 
 **Start Mirroring** をタップし、iOS のポップアップで **「Start Broadcast」** をタップします。**Screen Broadcast** で **TMirror** が選択されていることを確認してください。ライブになったらホームに戻り、地図や動画アプリを開きます。
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="接続方法のステップ 5：Start Mirroring をタップし、iOS の Screen Broadcast ポップアップで Start Broadcast をタップする" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="接続方法のステップ 5：Start Mirroring をタップし、iOS の Screen Broadcast ポップアップで Start Broadcast をタップする" loading="lazy">
 
 > 知っておきたいこと：**ローカルネットワークへの直接ストリーミング — 画面も音声もクラウドサーバーを一切経由しません。** Tesla のページが読み込まれない場合は、Tesla がこの iPhone のホットスポットに接続していることと、**Proxy** スイッチがオンであることを確認してください。ドライブにシフトしたときに切れる場合は、Tesla の Wi-Fi 設定で **「Remain Connected in Drive」** を確認してください。
 
