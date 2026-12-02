@@ -1,5 +1,5 @@
 ---
-title: "TMirror vs TslaMirror : quelle app de miroir Tesla choisir ?"
+title: "TMirror vs TslaMirror : quelle app choisir ?"
 scenario: "Comparaison • TslaMirror"
 category: "help"
 pair: "iPhone → navigateur Tesla"
