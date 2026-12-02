@@ -64,7 +64,8 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 - View maps on the big screen: https://tmirror.ldtiger.com/guides/maps/
 - Music & podcasts in the car: https://tmirror.ldtiger.com/guides/music/
 - Browse the web on the Tesla display: https://tmirror.ldtiger.com/guides/browsing/
-- First setup: hotspot + Start Mirroring: https://tmirror.ldtiger.com/guides/setup/
+- Mirror your iPhone to Tesla in 5 steps: https://tmirror.ldtiger.com/guides/setup/
+- Tesla has no CarPlay — mirror your iPhone instead: https://tmirror.ldtiger.com/guides/carplay/
 - No sound? Check the audio toggle: https://tmirror.ldtiger.com/guides/audio/
 - Address won't open / won't connect: https://tmirror.ldtiger.com/guides/troubleshooting/
 - Adjust layout & the on-screen clock: https://tmirror.ldtiger.com/guides/layout/
@@ -152,6 +153,61 @@ Your phone's browser. TMirror mirrors your phone's screen into the Tesla browser
 ### Can I browse while driving?
 
 No. Web browsing for entertainment is parked or charging only. Navigation and maps are the exception — those can be mirrored while driving.
+
+
+## Tesla has no CarPlay — mirror your iPhone instead
+
+https://tmirror.ldtiger.com/guides/carplay/
+
+Tesla does not support CarPlay — or Android Auto — and there is no setting that turns it on. TMirror does not add CarPlay to your Tesla. What it does is mirror your iPhone's screen to the Tesla's built-in browser, so your phone's apps show up on the car's big display instead.
+
+That covers the two things people usually want CarPlay for: navigation while driving, and video or music while parked or charging. It is not CarPlay — the interface is your phone's screen, not a car interface — but it is the closest working alternative, with no dongle and no extra hardware.
+
+### Step 1: Turn On iPhone Personal Hotspot
+
+Go to iPhone **Settings → Personal Hotspot** and turn on **"Allow Others to Join"**.
+
+### Step 2: Connect Tesla Wi-Fi & Check Keep Connected
+
+Connect your Tesla's Wi-Fi to this iPhone hotspot, and check **"Remain Connected in Drive"** so it won't drop while driving.
+
+### Step 3: Turn On Proxy Switch in TMirror
+
+Toggle on the **Proxy** switch on the TMirror home screen — tap **Allow** if prompted for VPN permission on first use — and wait until it shows **"Proxy & Hotspot Ready"**.
+
+### Step 4: Open https://tmirror.top on Tesla Browser
+
+Enter **https://tmirror.top** in your Tesla browser and bookmark it. The address is always the same — it never changes.
+
+### Step 5: Tap Start Mirroring & Confirm Broadcast
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup — make sure **TMirror** is selected under **Screen Broadcast**. Once live, return Home and open Maps, or a video or music app.
+
+> Good to know: **Direct local network streaming — your screen and audio never pass through any cloud server.** Video is for parked or charging only; navigation can be used while driving. Do not touch the phone or the Tesla browser while driving.
+
+The full 5-step setup, with screenshots, is in the [setup guide](/guides/setup/).
+
+## FAQ
+
+### Is this real CarPlay?
+
+No. TMirror does not add CarPlay to a Tesla. It mirrors your iPhone screen to the Tesla browser — you see your phone's apps, not a CarPlay interface.
+
+### Can I use Apple Maps or Google Maps while driving?
+
+Yes. Navigation is the one use case that works while driving: set the destination before you go, then follow the mirrored map on the Tesla display. Don't touch the phone on the move.
+
+### Can I watch video while driving?
+
+No. Video and streaming are parked-or-charging only. The same rule applies to any screen mirroring in a moving car — follow local traffic laws.
+
+### Do I need a dongle or extra hardware?
+
+No. TMirror needs only your iPhone, your Tesla, and the app. No dongle, no extra hardware, no Tesla native app to install.
+
+### How much does it cost?
+
+Free to download. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Without membership it's 10 minutes free on day 1, then 5 minutes free a day — and the timer only runs while actively mirroring.
 
 
 ## Watch videos while charging
@@ -290,11 +346,13 @@ Yes — audio keeps playing while you drive. Just don't interact with the phone 
 Check the audio toggle in the Tesla browser's control panel first, then your phone's volume, then whether that app's audio is allowed in a browser at all.
 
 
-## First setup: hotspot + Start Mirroring
+## Mirror your iPhone to Tesla in 5 steps
 
 https://tmirror.ldtiger.com/guides/setup/
 
 TMirror connects in five steps and takes about 1 minute. The free timer only runs while actively mirroring — the clock only counts once the picture is live.
+
+Looking for CarPlay? Tesla doesn't support it — see the [CarPlay alternative page](/guides/carplay/).
 
 <img class="guide-shot" src="/how-home.jpg" alt="TMirror home screen: the Proxy switch, Personal Hotspot Active, and the address https://tmirror.top" loading="lazy">
 <p class="caption-note">Screenshots from the TMirror app.</p>
