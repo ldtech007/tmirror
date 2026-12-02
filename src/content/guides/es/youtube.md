@@ -18,11 +18,15 @@ YouTube en la pantalla del teléfono es pequeño; en la pantalla de Tesla es un 
 
 Activa **Personal Hotspot** en tu iPhone y conecta tu Tesla a esa red.
 
-### Paso 2: Toca Start Mirroring
+### Paso 2: Activa Proxy y abre tmirror.top
 
-Abre TMirror y toca **Start Mirroring**, y luego abre la **dirección que muestra la app** en el navegador integrado de Tesla.
+En TMirror, activa el interruptor **Proxy** hasta que muestre **"Proxy & Hotspot Ready"**. En el navegador integrado de Tesla, abre **https://tmirror.top** y guárdalo en favoritos.
 
-### Paso 3: Abre YouTube en tu teléfono
+### Paso 3: Toca Start Mirroring y confirma
+
+Toca **Start Mirroring** y luego toca **"Start Broadcast"** en la ventana emergente de iOS. La pantalla de tu teléfono aparece en la pantalla del auto.
+
+### Paso 4: Abre YouTube en tu teléfono
 
 Abre la app de YouTube en tu teléfono y reproduce un video. Aparece en la pantalla de Tesla. Controla la reproducción —pausar, saltar, pantalla completa— desde tu teléfono.
 
