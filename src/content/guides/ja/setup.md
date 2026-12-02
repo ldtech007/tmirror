@@ -1,5 +1,5 @@
 ---
-title: "初回設定：ホットスポット + Start Mirroring"
+title: "iPhone を Tesla に 5 ステップでミラーリング"
 scenario: "設定 • 5ステップ"
 category: "help"
 pair: "iPhone → Tesla ブラウザ"
@@ -14,6 +14,8 @@ updated: "2026-12-02"
 ---
 
 TMirror の接続は 5 ステップで、約 1 分で完了します。無料タイマーは実際にミラーリングしている間だけ進みます。映像がライブになって初めてカウントが始まります。
+
+CarPlay をお探しですか？Tesla は CarPlay に対応していません — [CarPlay の代替ページ](/ja/guides/carplay/)をご覧ください。
 
 <img class="guide-shot" src="/how-home.jpg" alt="TMirror ホーム画面：Proxy スイッチ、Personal Hotspot Active、アドレス https://tmirror.top" loading="lazy">
 <p class="caption-note">TMirror アプリのスクリーンショット。</p>
