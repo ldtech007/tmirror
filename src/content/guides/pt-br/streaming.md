@@ -1,0 +1,40 @@
+---
+title: "Filmes e apps de streaming na tela do Tesla"
+scenario: "Streaming • Estacionado"
+category: "video"
+pair: "iPhone → Tesla browser"
+dek: "Espelhe um app de streaming na tela do Tesla enquanto estiver estacionado ou carregando — com um aviso honesto primeiro: alguns serviços bloqueiam a reprodução, então teste com um vídeo sem DRM."
+meta:
+  - "⏱ 3 min de leitura"
+  - "Só estacionado"
+  - "Nota sobre DRM"
+cardTitle: "Streaming, com honestidade."
+cardDek: "Alguns serviços bloqueiam a reprodução. Teste primeiro com um vídeo sem DRM."
+updated: "2026-12-02"
+---
+
+O TMirror pode mostrar um app de streaming na tela do Tesla, mas não pode garantir que todos os serviços vão reproduzir. Os apps de streaming protegem o conteúdo (DRM), e um navegador — que é o que a tela do Tesla é — pode ter a reprodução recusada. Leia o quadro abaixo antes de se acomodar.
+
+> Bom saber: **verificação honesta de DRM.** Alguns serviços de streaming não reproduzem vídeo protegido por espelhamento de navegador de jeito nenhum. Isso é do serviço e do navegador, não um bug do TMirror. Antes de uma noite de cinema, teste com um vídeo que **não seja protegido por DRM** — se ele reproduzir, sua conexão funciona e o serviço é o limite.
+
+### Passo 1: Conecte o hotspot
+
+Ative o **Personal Hotspot** no seu iPhone e conecte o Tesla a ele.
+
+### Passo 2: Toque em Start Mirroring
+
+Abra o TMirror e toque em **Start Mirroring**, depois abra o **endereço exibido no app** no navegador integrado do Tesla.
+
+### Passo 3: Dê play em algo no celular
+
+Comece a reprodução no app de streaming no seu celular. Se reproduzir no celular mas ficar preto na tela do Tesla, esse serviço está bloqueando a reprodução no navegador.
+
+## Perguntas frequentes
+
+### A Netflix funciona pelo TMirror?
+
+Não é garantido. A Netflix e alguns outros serviços usam DRM que pode bloquear a reprodução no navegador do Tesla. Teste — mas não compre o TMirror esperando que um serviço específico funcione.
+
+### O vídeo reproduz no celular, mas não na tela do Tesla. O TMirror está quebrado?
+
+Provavelmente não. Primeiro teste um vídeo sem DRM: se ele espelhar bem, a conexão funciona e o DRM do app está bloqueando o stream.
