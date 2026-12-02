@@ -16,7 +16,7 @@ updated: "2026-12-02"
 
 ### 步骤 1：开始投屏
 
-打开 **Personal Hotspot**，连上 Tesla，打开 TMirror，点 **Start Mirroring**，再在 Tesla 浏览器里打开 **App 上显示的地址**。
+按 5 个设置步骤做：打开 **Personal Hotspot**，把 Tesla 连上 Wi-Fi，打开 **Proxy** 开关，在 Tesla 浏览器里打开 **https://tmirror.top**，再点 **Start Mirroring**，点 **“Start Broadcast”**。
 
 ### 步骤 2：调整位置和适配
 
