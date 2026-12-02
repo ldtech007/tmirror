@@ -34,17 +34,19 @@ Connect your Tesla's Wi-Fi to this iPhone hotspot, and check **"Remain Connected
 
 Toggle on the **Proxy** switch on the TMirror home screen — tap **Allow** if prompted for VPN permission on first use — and wait until it shows **"Proxy & Hotspot Ready"**.
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="How to Connect step 3: turn on the Proxy switch and wait until it shows Proxy & Hotspot Ready" loading="lazy">
+
 ### Step 4: Open https://tmirror.top on Tesla Browser
 
 Enter **https://tmirror.top** in your Tesla browser and tap the star icon to bookmark it for instant access next time. The address is always the same — it never changes.
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="How to Connect steps 3 and 4: turn on the Proxy switch, then open https://tmirror.top in the Tesla browser" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="How to Connect step 4: open https://tmirror.top in the Tesla browser and bookmark it" loading="lazy">
 
 ### Step 5: Tap Start Mirroring & Confirm Broadcast
 
 Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup — make sure **TMirror** is selected under **Screen Broadcast**. Once live, return Home and open Maps or any video app.
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="How to Connect step 5: tap Start Mirroring, then Start Broadcast in the iOS Screen Broadcast popup" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="How to Connect step 5: tap Start Mirroring, then Start Broadcast in the iOS Screen Broadcast popup" loading="lazy">
 
 > Good to know: **Direct local network streaming — your screen and audio never pass through any cloud server.** And if the Tesla page won't load, check the Tesla is on this iPhone's hotspot and the **Proxy** switch is on; if it disconnects when shifting to Drive, check **"Remain Connected in Drive"** in Tesla Wi-Fi settings.
 
