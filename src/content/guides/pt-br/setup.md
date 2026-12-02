@@ -34,17 +34,19 @@ Conecte o Wi-Fi do seu Tesla a esse hotspot do iPhone e marque **"Remain Connect
 
 Ligue o botão **Proxy** na tela inicial do TMirror — toque em **Permitir** se for pedida a permissão de VPN na primeira vez — e espere aparecer **"Proxy & Hotspot Ready"**.
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="Passo 3: ligue o botão Proxy e aguarde até mostrar Proxy & Hotspot Ready" loading="lazy">
+
 ### Passo 4: Abra https://tmirror.top no navegador do Tesla
 
 Digite **https://tmirror.top** no navegador do seu Tesla e toque no ícone de estrela para salvar nos favoritos e ter acesso instantâneo da próxima vez. O endereço é sempre o mesmo — nunca muda.
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="Passos 3 e 4 de Como Conectar: ligue o botão Proxy e depois abra https://tmirror.top no navegador do Tesla" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="Passo 4: abra https://tmirror.top no navegador do Tesla e salve nos favoritos" loading="lazy">
 
 ### Passo 5: Toque em Start Mirroring e confirme a transmissão
 
 Toque em **Start Mirroring** e depois toque em **"Start Broadcast"** no pop-up do iOS — confirme se o **TMirror** está selecionado em **Screen Broadcast**. Quando estiver ao vivo, volte para a Tela de Início e abra o Mapas ou qualquer app de vídeo.
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="Passo 5 de Como Conectar: toque em Start Mirroring e depois em Start Broadcast no pop-up de transmissão de tela do iOS" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="Passo 5 de Como Conectar: toque em Start Mirroring e depois em Start Broadcast no pop-up de transmissão de tela do iOS" loading="lazy">
 
 > Bom saber: **transmissão direta pela rede local — sua tela e seu áudio nunca passam por nenhum servidor na nuvem.** E se a página do Tesla não carregar, verifique se o Tesla está no hotspot desse iPhone e se o botão **Proxy** está ligado; se desconectar ao engatar o Drive, verifique **"Remain Connected in Drive"** nas configurações de Wi-Fi do Tesla.
 
