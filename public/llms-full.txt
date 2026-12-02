@@ -35,7 +35,10 @@
 
 ## Pricing
 
-- Free to download. No subscription, no trial.
+- Free to download from the App Store.
+- Membership: $0.99/month after a 3-day free trial, or $4.99 once for lifetime.
+- Without membership: 10 minutes free on the first day, then 5 minutes free a day.
+- Cancel the monthly plan anytime in your iPhone's subscription settings.
 
 ## Requirements
 
@@ -65,7 +68,7 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 
 ## Frequently asked questions
 
-- Is TMirror really free? Yes. TMirror is free to download from the App Store. There is no subscription and no trial.
+- Is TMirror really free? Free to download, yes. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day.
 - Do I need a dongle or extra hardware? No. TMirror mirrors over your phone's Personal Hotspot — no receiver app, dongle, or extra hardware.
 - Can I watch videos while driving? No. Videos, movies, streaming and web browsing are for parked or charging only.
 - Can I use navigation while driving? Yes — navigation and maps can be mirrored to the Tesla browser while driving. Set everything up before you drive off, and do not touch your phone or the browser while driving.
@@ -86,7 +89,7 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 
 https://tmirror.ldtiger.com/guides/audio/
 
-TMirror carries synced audio with the picture, but sound has three places it can be stopped: the browser control panel, the phone's volume, and the content itself. Work through them in order.
+TMirror carries synced audio with the picture, but sound can be stopped in three places: the browser control panel, the phone's volume, and the content itself. Work through them in order.
 
 ### Step 1: Check the audio toggle in the Tesla browser
 
@@ -117,7 +120,7 @@ The audio toggle lives in the Tesla browser's control panel — toggle mirrored 
 
 https://tmirror.ldtiger.com/guides/browsing/
 
-Waiting in the car? Mirror your phone's browser to the Tesla display and read, shop, or look things up on a bigger screen — while parked or charging. Web browsing for entertainment is a parked-only use, like video.
+Waiting in the car? Mirror your phone's browser to the Tesla display and read, shop, or look things up on a bigger screen — while parked or charging. Browsing is parked-only, like video.
 
 ### Step 1: Connect the hotspot
 
@@ -327,7 +330,7 @@ Start playback in your streaming app on your phone. If it plays on the phone but
 
 ### Does Netflix work through TMirror?
 
-Not guaranteed. Netflix and some other services use DRM that may block playback in the Tesla browser. Try it — but do not buy TMirror expecting any one service to work.
+Not guaranteed. Netflix and some other services use DRM that may block playback in the Tesla browser. Try it — but don't count on any one service working.
 
 ### The video plays on my phone but not on the Tesla display. Is TMirror broken?
 
