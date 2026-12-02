@@ -1,0 +1,90 @@
+---
+title: "TMirror vs TslaMirror: ¿cuál te conviene?"
+scenario: "Comparación • TslaMirror"
+category: "help"
+pair: "iPhone → navegador de Tesla"
+dek: "Ninguna añade CarPlay: ambas reflejan tu iPhone en el navegador de Tesla. TslaMirror es veterana y está en iOS y Android; TMirror es simple y barata."
+meta:
+  - "⏱ 4 min de lectura"
+  - "Comparación"
+  - "Verificado el 2 dic 2026"
+cardTitle: "TMirror vs TslaMirror"
+cardDek: "La misma idea, con ventajas distintas — ¿cuál te conviene?"
+updated: "2026-12-02"
+---
+
+Ni TMirror ni TslaMirror añaden CarPlay a un Tesla. Ambas reflejan la pantalla de tu iPhone en el navegador de Tesla a través del punto de acceso del teléfono. La diferencia clave es el alcance: TslaMirror es la app veterana (desde diciembre de 2020), está en iPhone y Android, en 29 idiomas, con modos de transmisión y audio sin pérdida. TMirror es solo para iPhone, más simple y un poco más barata ($4.99 frente a $5.99). Elige TslaMirror si usas Android o quieres los modos extra; elige TMirror si solo tienes iPhone y quieres lo más barato y simple.
+
+## Comparación
+
+|  | TMirror | TslaMirror |
+| --- | --- | --- |
+| Plataformas | iPhone y iPad | iPhone, iPad y Android |
+| Primera versión | 29 de junio de 2026 | 11 de diciembre de 2020 |
+| Última versión | 1.6 (1 de diciembre de 2026) | 9.91 en el App Store (verificado el 2 dic 2026); el registro de cambios del sitio indica 9.90 (build 218), 24 de noviembre de 2026 |
+| Precio mensual | $0.99/mes tras 3 días de prueba gratis | $0.99/mes; una semana de prueba gratis para suscriptores elegibles |
+| Precio de por vida | $4.99 una vez | $5.99 una vez |
+| Gratis sin pagar | 10 minutos el día 1, luego 5 minutos al día — el temporizador solo corre mientras reflejas | iOS: una sesión de prueba de 5 minutos para comprobar la conexión. Android: 15 minutos gratis al día |
+| Idiomas de la app | No publicado | 29, incluidos inglés y chino simplificado |
+| Valoraciones en el App Store de EE. UU. | 0 valoraciones | 3.6 sobre 5, de 30 valoraciones |
+| Dirección de conexión | https://tmirror.top | https://TslaMirror.com (iOS), https://TSL6.com (Android) |
+| Vídeo | No publicado | H.264/H.265; 720p a 60 fps recomendado en MCU3, hasta 1080p a 60 fps |
+| Audio | Interruptor de audio sincronizado en la app | PCM o FLAC, audio sin pérdida |
+| Hardware de Tesla | No indicado en este sitio | Se requiere MCU2 o MCU3 |
+| Conduciendo | La navegación se puede reflejar conduciendo; el vídeo solo aparcado o cargando | "Use only while PARKED" (advertencia del App Store) |
+| Control táctil desde el coche | No aparece como función | Requiere hardware TslaMouse aparte y AssistiveTouch (iOS) |
+| CarPlay | Ninguna app añade CarPlay: ambas reflejan la pantalla del teléfono en el navegador de Tesla | Lo mismo — TslaMirror dice que "does not add native AirPlay or Apple CarPlay" |
+| Extras | Reloj en pantalla (v1.6), diseño ajustable | Android Auto Casting, Single-app Casting y Classic Mirroring (Android); no recopila datos |
+
+Datos de TslaMirror verificados el 2 de diciembre de 2026: [teslamirror.com](https://teslamirror.com/), las [preguntas frecuentes](https://teslamirror.com/faq), la [página de configuración de iOS](https://teslamirror.com/tslamirror-ios) y el [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Fecha de la primera versión vía [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Datos de TMirror de este sitio y del [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+
+> Ojo con el nombre: **TslaMirror** (sin "e" tras la T) es la app y su dirección de conexión en iOS. **TeslaMirror.com** (con "e") es el sitio web de producto y soporte de la misma empresa. TMirror es otra app de otro desarrollador.
+
+## En qué nos superan
+
+- **Android.** TslaMirror tiene app completa para Android con tres modos de transmisión: Classic Mirroring, Single-app Casting y Android Auto Casting. TMirror es solo para iPhone y iPad.
+- **Idiomas.** 29 idiomas en la app y en la página de reflejo, frente a nuestro número sin publicar.
+- **Trayectoria.** Seis años de actualizaciones y 30 valoraciones en el App Store. Nosotros tenemos 0 valoraciones por ahora — las apps nuevas empiezan en cero, y lo decimos tal cual.
+- **Audio.** Audio sin pérdida PCM/FLAC y a elegir entre MJPEG, H.264 o H.265. Nosotros no publicamos especificaciones propias de audio o vídeo.
+- **Plan gratis en Android.** 15 minutos gratis al día en Android, frente a nuestros 5 minutos al día después del día 1.
+
+## Lo que no haremos
+
+- No diremos que añadimos CarPlay, ni llamaremos a esto una solución CarPlay. Es duplicación de pantalla, y lo que ves es la pantalla de tu teléfono.
+- No inventaremos valoraciones, descargas ni reseñas. Nuestro contador en EE. UU. es 0, y seguirá en 0 hasta que usuarios reales nos valoren.
+- No prometeremos control táctil desde la pantalla del Tesla: no es una función de TMirror.
+- No publicaremos cifras de resolución o latencia que no hayamos medido.
+- No lanzaremos una app de Android que no tenemos. Si usas Android, TslaMirror es la opción honesta.
+
+## Preguntas frecuentes
+
+### ¿Es TslaMirror una alternativa a CarPlay?
+
+En el mismo sentido que TMirror: ninguna añade CarPlay. Ambas reflejan la pantalla del teléfono en el navegador de Tesla, así puedes usar tus apps — navegación, música, vídeo — en la pantalla grande. Esa es la alternativa, no CarPlay en sí.
+
+### ¿Puedo usar las dos apps?
+
+Sí. Ambas se descargan gratis y cada una tiene un plan gratuito, así puedes probar la conexión con una y compararla con la otra antes de pagar por ninguna.
+
+### ¿Cuál es más barata?
+
+El precio mensual es el mismo: $0.99/mes. De por vida, TMirror cuesta $4.99 y TslaMirror $5.99. Los planes gratis difieren: TMirror da 10 minutos el día 1 y luego 5 minutos al día; TslaMirror da una sesión de prueba de 5 minutos en iOS y 15 minutos gratis al día en Android.
+
+### Tengo un teléfono Android — ¿puedo usar TMirror?
+
+No. TMirror es solo para iPhone y iPad. Para Android, de las dos, TslaMirror es la opción.
+
+### ¿Cuál me deja usar la navegación conduciendo?
+
+TMirror: sí — los mapas y la navegación se pueden reflejar conduciendo, configúralo antes de salir y no toques el teléfono en marcha. El App Store de TslaMirror dice "Use only while PARKED". En cualquier caso, sigue las leyes de tráfico locales y no manipules nunca el teléfono conduciendo.
+
+### ¿TslaMirror es la misma app que TMirror?
+
+No. Apps distintas, desarrolladores distintos, idea parecida — y nombres confusamente similares. TslaMirror es de Wuhan TrustComputing IT Co., Ltd.; TMirror es de Liudahu Technology (Shenzhen) Co., Ltd.
+
+## Guías relacionadas
+
+- [Refleja tu iPhone en Tesla en 5 pasos](/es/guides/setup/)
+- [Tesla no tiene CarPlay — refleja tu iPhone](/es/guides/carplay/)
+- [Películas y apps de streaming en la pantalla de Tesla](/es/guides/streaming/)
+- [Ver mapas en la pantalla grande](/es/guides/maps/)
