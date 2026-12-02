@@ -21,11 +21,15 @@ TMirror 可以把串流 App 顯示在 Tesla 顯示器上，但不能保證每個
 
 在 iPhone 上開啟 **Personal Hotspot**，讓 Tesla 連上它。
 
-### 步驟 2：點一下 Start Mirroring
+### 步驟 2：開啟 Proxy，開啟 tmirror.top
 
-開啟 TMirror，點一下 **Start Mirroring**，再到 Tesla 內建瀏覽器中開啟 **App 內顯示的網址**。
+在 TMirror 中開啟 **Proxy** 開關，等它顯示 **「Proxy & Hotspot Ready」**。在 Tesla 內建瀏覽器中開啟 **https://tmirror.top**，加入書籤。
 
-### 步驟 3：在手機上播放內容
+### 步驟 3：點 Start Mirroring 並確認
+
+點一下 **Start Mirroring**，再在 iOS 彈出視窗中點 **「Start Broadcast」**。手機畫面就會出現在車內顯示器上。
+
+### 步驟 4：在手機上播放內容
 
 在手機上的串流 App 裡開始播放。如果手機上播得出來，Tesla 顯示器上卻一直黑畫面，就是該服務擋下了瀏覽器播放。
 
