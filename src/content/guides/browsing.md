@@ -12,7 +12,7 @@ cardDek: "Your phone's browser on the Tesla display, while parked."
 updated: "2026-12-02"
 ---
 
-Waiting in the car? Mirror your phone's browser to the Tesla display and read, shop, or look things up on a bigger screen — while parked or charging. Web browsing for entertainment is a parked-only use, like video.
+Waiting in the car? Mirror your phone's browser to the Tesla display and read, shop, or look things up on a bigger screen — while parked or charging. Browsing is parked-only, like video.
 
 ### Step 1: Connect the hotspot
 
