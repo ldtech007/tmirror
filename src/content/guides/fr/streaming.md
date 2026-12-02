@@ -33,7 +33,7 @@ Lancez la lecture dans votre app de streaming sur votre téléphone. Si la vidé
 
 ### Netflix fonctionne-t-il avec TMirror ?
 
-Ce n'est pas garanti. Netflix et certains autres services utilisent des DRM qui peuvent bloquer la lecture dans le navigateur de la Tesla. Essayez — mais n'achetez pas TMirror en comptant sur un service en particulier.
+Ce n'est pas garanti. Netflix et certains autres services utilisent des DRM qui peuvent bloquer la lecture dans le navigateur de la Tesla. Essayez — mais ne comptez pas sur un service en particulier.
 
 ### La vidéo se lit sur mon téléphone mais pas sur l'écran de la Tesla. TMirror est-il en panne ?
 
