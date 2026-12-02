@@ -16,7 +16,7 @@ TMirror transmet le son synchronisé avec l'image, mais le son peut être bloqu�
 
 ### Étape 1 : Vérifiez le réglage audio dans le navigateur de la Tesla
 
-Dans le navigateur de la Tesla, ouvrez le panneau de contrôle et vérifiez le réglage audio pour le son dupliqué. Il peut être désactivé sans que l'image soit affectée.
+Sur l'écran d'accueil de TMirror, vérifiez qu'il affiche **Audio On** — touchez-le pour activer ou couper le son dupliqué. Dans le navigateur de la Tesla, ouvrez le panneau de contrôle et vérifiez le réglage audio là-bas aussi. Il peut être désactivé sans que l'image soit affectée.
 
 ### Étape 2 : Vérifiez le volume de votre téléphone
 
@@ -36,4 +36,4 @@ En général, le partage de connexion a coupé, le téléphone s'est verrouillé
 
 ### Y a-t-il un bouton muet dans TMirror ?
 
-Le réglage audio se trouve dans le panneau de contrôle du navigateur de la Tesla — activez ou coupez le son dupliqué là-bas.
+Oui — le bouton **Audio On** sur l'écran d'accueil de TMirror active ou coupe le son dupliqué, et le panneau de contrôle du navigateur de la Tesla a son propre réglage audio.
