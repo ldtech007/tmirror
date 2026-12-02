@@ -34,17 +34,19 @@ Connectez le Wi-Fi de votre Tesla à ce partage de connexion iPhone, et cochez *
 
 Activez l'interrupteur **Proxy** sur l'écran d'accueil de TMirror — touchez **Autoriser** si l'autorisation VPN vous est demandée la première fois — et attendez que s'affiche **« Proxy & Hotspot Ready »**.
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="Étape 3 : activer l'interrupteur Proxy et attendre l'affichage de Proxy & Hotspot Ready" loading="lazy">
+
 ### Étape 4 : Ouvrir https://tmirror.top dans le navigateur de la Tesla
 
 Saisissez **https://tmirror.top** dans le navigateur de votre Tesla et touchez l'icône en étoile pour l'ajouter aux favoris et y accéder instantanément la prochaine fois. L'adresse est toujours la même — elle ne change jamais.
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="Étapes 3 et 4 de « Comment se connecter » : activer l'interrupteur Proxy, puis ouvrir https://tmirror.top dans le navigateur de la Tesla" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="Étape 4 : ouvrir https://tmirror.top dans le navigateur de la Tesla et l'ajouter aux favoris" loading="lazy">
 
 ### Étape 5 : Toucher Start Mirroring et confirmer la diffusion
 
 Touchez **Start Mirroring**, puis touchez **« Start Broadcast »** dans la fenêtre contextuelle iOS — vérifiez que **TMirror** est bien sélectionné sous **Screen Broadcast**. Une fois en direct, revenez à l'accueil et ouvrez Cartes ou n'importe quelle app vidéo.
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="Étape 5 de « Comment se connecter » : toucher Start Mirroring, puis Start Broadcast dans la fenêtre contextuelle de diffusion d'écran iOS" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="Étape 5 de « Comment se connecter » : toucher Start Mirroring, puis Start Broadcast dans la fenêtre contextuelle de diffusion d'écran iOS" loading="lazy">
 
 > Bon à savoir : **diffusion directe sur le réseau local — votre écran et votre son ne passent par aucun serveur cloud.** Et si la page de la Tesla ne se charge pas, vérifiez que la Tesla est bien sur le partage de connexion de cet iPhone et que l'interrupteur **Proxy** est activé ; si la connexion coupe quand vous passez en mode Drive, vérifiez **« Remain Connected in Drive »** dans les réglages Wi-Fi de la Tesla.
 
