@@ -55,7 +55,6 @@ export const dict = {
   demoStep4Text: "Toque em Start Mirroring no TMirror.",
   demoStep5Title: "Start Broadcast",
   demoStep5Text: "Toque em “Start Broadcast” no pop-up do iOS — depois volte para a Tela de Início e abra qualquer app.",
-  demoCaptionNote: "Recriado a partir das capturas do TMirror na App Store: o celular espelha via Personal Hotspot para o navegador do Tesla — sem app receptor, dongle ou hardware extra.",
   // Como funciona.
   howKicker: "Como funciona",
   howTitle: "Cinco passos.<br/>E já está na tela grande.",
