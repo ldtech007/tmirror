@@ -36,7 +36,7 @@ export const dict = {
   // 首屏。
   heroIconAlt: "TMirror App 图标",
   heroPill: "iPhone → Tesla 浏览器 • 不用转接器",
-  heroTitle: "TMirror",
+  heroTitle: "TMirror — 将 iPhone 镜像到特斯拉浏览器",
   heroAppStoreName: "App Store：“TMirror: Tesla Screen Mirror”",
   heroLead: "把 iPhone 或 iPad 的画面投到 Tesla 车载浏览器上，大屏体验。充电时看视频，开车时把导航放在大屏上。",
   heroCtaGuides: "查看指南 ↓",
