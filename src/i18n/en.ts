@@ -73,7 +73,7 @@ export const dict = {
   localStreamNote: "Direct local network streaming — your screen and audio never pass through any cloud server.",
   resultTitle: "See it in action",
   resultShot1Caption: "Charging cinema — video on the Tesla display while parked.",
-  resultShot2Caption: "Audio control — toggle mirrored sound from the browser panel.",
+  resultShot2Caption: "Audio control — the Audio On switch on the home screen toggles mirrored sound.",
   // Honest-limits note-box.
   noteTitle: "What TMirror can and can't do — plainly",
   noteBullet1: "Videos, movies, streaming and web browsing are for <strong>parked or charging only</strong>.",
