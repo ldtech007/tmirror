@@ -11,15 +11,18 @@
 
 - Mirrors your iPhone or iPad screen into the Tesla browser — watch videos, view maps, browse the web, and hear synced audio on the vehicle display.
 - Wireless Screen Mirroring over a local connection (your phone's Personal Hotspot).
-- Synced Audio Control: toggle mirrored sound on or off from the browser control panel.
+- Synced Audio Control: toggle mirrored sound on or off from the browser control panel (or the Audio On button on the TMirror home screen).
+- Direct local network streaming — your screen and audio never pass through any cloud server.
 - Flexible Screen Layout: adjust picture position and fit.
 - On-Screen Clock (new in 1.6): a localized clock beside the mirrored view when space allows; tap to hide anytime.
 
 ## How to use
 
-1. Enable Personal Hotspot on your iPhone and connect your Tesla to it.
-2. Open TMirror and tap Start Mirroring.
-3. Open the address shown in the app in your Tesla's built-in browser.
+1. Enable Personal Hotspot on your iPhone ("Allow Others to Join") and connect your Tesla's Wi-Fi to it — check "Remain Connected in Drive" so it won't drop while driving.
+2. Turn on the Proxy switch in TMirror and wait until it shows "Proxy & Hotspot Ready" (tap Allow for VPN permission on first use).
+3. Open https://tmirror.top in the Tesla browser and bookmark it — the address never changes.
+4. Tap Start Mirroring, then tap "Start Broadcast" in the iOS popup.
+5. Return Home and open Maps or any video app.
 
 ## When to use it — split by use case
 
@@ -37,7 +40,7 @@
 
 - Free to download from the App Store.
 - Membership: $0.99/month after a 3-day free trial, or $4.99 once for lifetime.
-- Without membership: 10 minutes free on the first day, then 5 minutes free a day.
+- Without membership: 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.
 - Cancel the monthly plan anytime in your iPhone's subscription settings.
 
 ## Requirements
@@ -93,7 +96,7 @@ TMirror carries synced audio with the picture, but sound can be stopped in three
 
 ### Step 1: Check the audio toggle in the Tesla browser
 
-In the Tesla browser, open the control panel and check the audio toggle for mirrored sound. It can be off without the picture being affected.
+On the TMirror home screen, check it shows **Audio On** — tap it to toggle mirrored sound. In the Tesla browser, open the control panel and check the audio toggle there too. It can be off without the picture being affected.
 
 ### Step 2: Check your phone's volume
 
@@ -113,7 +116,7 @@ Usually the hotspot dropped, the phone locked, or you switched apps. Reconnect t
 
 ### Is there a mute button in TMirror?
 
-The audio toggle lives in the Tesla browser's control panel — toggle mirrored sound on or off there.
+Yes — the **Audio On** button on the TMirror home screen toggles mirrored sound, and the Tesla browser's control panel has its own audio toggle.
 
 
 ## Browse the web on the Tesla display
@@ -126,11 +129,15 @@ Waiting in the car? Mirror your phone's browser to the Tesla display and read, s
 
 Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it.
 
-### Step 3: Browse on your phone
+### Step 3: Tap Start Mirroring & confirm
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
+
+### Step 4: Browse on your phone
 
 Browse on your phone — the page appears on the Tesla display. Scroll, tap, and type on the phone; the Tesla browser is only the display.
 
@@ -157,13 +164,13 @@ Parked at a charger with time to kill? TMirror turns the Tesla display into a bi
 
 Park the car. Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**. The app shows you an address to open.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it for next time.
 
-### Step 3: Open the address in the Tesla browser
+### Step 3: Tap Start Mirroring & confirm
 
-In the Tesla's built-in browser, open the **address shown in the app**. Your phone's screen appears on the vehicle display.
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
 
 ### Step 4: Play a video on your phone
 
@@ -190,7 +197,7 @@ The mirrored picture does not have to fill the Tesla display edge to edge. TMirr
 
 ### Step 1: Start mirroring
 
-Enable **Personal Hotspot**, connect your Tesla, open TMirror, tap **Start Mirroring**, and open the **address shown in the app** in the Tesla browser.
+Follow the 5 setup steps: **Personal Hotspot** on, Tesla Wi-Fi connected, **Proxy** switch on, open **https://tmirror.top** in the Tesla browser, then tap **Start Mirroring** and **"Start Broadcast"**.
 
 ### Step 2: Adjust position and fit
 
@@ -221,13 +228,17 @@ Maps are the driving use case. Unlike video, **navigation and maps can be mirror
 
 ### Step 1: Set your destination first
 
-Before driving, enable **Personal Hotspot** on your iPhone, connect your Tesla to it, and enter your destination in your maps app on your phone.
+Before driving, enable **Personal Hotspot** on your iPhone, connect your Tesla to it and check **"Remain Connected in Drive"** so the Wi-Fi won't drop while driving, and enter your destination in your maps app on your phone.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it.
 
-### Step 3: Drive — hands off the phone
+### Step 3: Tap Start Mirroring & confirm
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
+
+### Step 4: Drive — hands off the phone
 
 Start navigation on your phone. Directions appear on the Tesla display. Do not touch your phone or the Tesla browser while driving, and follow local traffic laws.
 
@@ -254,11 +265,15 @@ Music and podcasts are the easy everyday case: start playback on your phone and 
 
 Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it.
 
-### Step 3: Play music or a podcast on your phone
+### Step 3: Tap Start Mirroring & confirm
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
+
+### Step 4: Play music or a podcast on your phone
 
 Start playback on your phone. Audio plays through with the mirrored screen — adjust the audio from the browser control panel or your phone's volume.
 
@@ -279,31 +294,48 @@ Check the audio toggle in the Tesla browser's control panel first, then your pho
 
 https://tmirror.ldtiger.com/guides/setup/
 
-Everything in TMirror comes back to three steps. Get these right once and every other guide is just “do the same, then play something”.
+TMirror connects in five steps and takes about 1 minute. The free timer only runs while actively mirroring — the clock only counts once the picture is live.
 
-### Step 1: Enable Personal Hotspot
+<img class="guide-shot" src="/how-home.jpg" alt="TMirror home screen: the Proxy switch, Personal Hotspot Active, and the address https://tmirror.top" loading="lazy">
+<p class="caption-note">Screenshots from the TMirror app.</p>
 
-On your iPhone, turn on **Personal Hotspot** and connect your Tesla to it. The Tesla and the phone must be on the **same** hotspot — that is the whole connection.
+### Step 1: Turn On iPhone Personal Hotspot
 
-### Step 2: Tap Start Mirroring
+Go to iPhone **Settings → Personal Hotspot** and turn on **"Allow Others to Join"**.
 
-Open TMirror and tap **Start Mirroring**. The app shows you an address.
+### Step 2: Connect Tesla Wi-Fi & Check Keep Connected
 
-### Step 3: Open the address in the Tesla browser
+Connect your Tesla's Wi-Fi to this iPhone hotspot, and check **"Remain Connected in Drive"** so it won't drop while driving. This one is a must — without it, the Wi-Fi drops when you shift to Drive.
 
-In your Tesla's built-in browser, open the **address shown in the app** exactly as written. Your phone's screen appears on the vehicle display.
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="How to Connect steps 1 and 2: turn on Personal Hotspot, then connect Tesla Wi-Fi and check Remain Connected in Drive" loading="lazy">
 
-> Good to know: type the address exactly — one wrong character and the page will not load. If the Tesla will not join the hotspot at all, check: hotspot is on, the Tesla's Wi-Fi is on, the Tesla is close to the phone, and try turning the hotspot off and on again.
+### Step 3: Turn On Proxy Switch in TMirror
+
+Toggle on the **Proxy** switch on the TMirror home screen — tap **Allow** if prompted for VPN permission on first use — and wait until it shows **"Proxy & Hotspot Ready"**.
+
+### Step 4: Open https://tmirror.top on Tesla Browser
+
+Enter **https://tmirror.top** in your Tesla browser and tap the star icon to bookmark it for instant access next time. The address is always the same — it never changes.
+
+<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="How to Connect steps 3 and 4: turn on the Proxy switch, then open https://tmirror.top in the Tesla browser" loading="lazy">
+
+### Step 5: Tap Start Mirroring & Confirm Broadcast
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup — make sure **TMirror** is selected under **Screen Broadcast**. Once live, return Home and open Maps or any video app.
+
+<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="How to Connect step 5: tap Start Mirroring, then Start Broadcast in the iOS Screen Broadcast popup" loading="lazy">
+
+> Good to know: **Direct local network streaming — your screen and audio never pass through any cloud server.** And if the Tesla page won't load, check the Tesla is on this iPhone's hotspot and the **Proxy** switch is on; if it disconnects when shifting to Drive, check **"Remain Connected in Drive"** in Tesla Wi-Fi settings.
 
 ## FAQ
 
 ### The Tesla can't see my hotspot. What do I check?
 
-Check in order: Personal Hotspot is on; the Tesla's Wi-Fi is on; the phone is near the car; restart the hotspot; restart TMirror and tap Start Mirroring again.
+Check in order: Personal Hotspot is on with **"Allow Others to Join"**; the Tesla's Wi-Fi is connected to that hotspot; **"Remain Connected in Drive"** is checked; the phone is near the car; restart the hotspot and try again.
 
 ### Do I need to do this every time?
 
-Yes — hotspot, Start Mirroring, open the address, every session. It takes under a minute once you have done it.
+Yes — the five steps take about a minute once you have done them, and the free timer only runs while actively mirroring.
 
 
 ## Movies & streaming apps on the Tesla display
@@ -318,11 +350,15 @@ TMirror can show a streaming app on the Tesla display, but it cannot promise eve
 
 Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it.
 
-### Step 3: Play something on your phone
+### Step 3: Tap Start Mirroring & confirm
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
+
+### Step 4: Play something on your phone
 
 Start playback in your streaming app on your phone. If it plays on the phone but stays black on the Tesla display, that service is blocking browser playback.
 
@@ -345,15 +381,19 @@ A blank page or a picture that never appears is almost never the app itself — 
 
 ### Step 1: Is the hotspot on — and is the Tesla on it?
 
-Check **Personal Hotspot** is on, and that the Tesla is connected to that same hotspot. If the Tesla is on another Wi-Fi network, the address will not load.
+Check **Personal Hotspot** is on, the Tesla is connected to that same hotspot, and the **Proxy** switch in TMirror is on — it should show **"Proxy & Hotspot Ready"**. If the Tesla is on another Wi-Fi network, the page will not load.
 
 ### Step 2: Did you type the address exactly?
 
-Open the Tesla browser and type the **address shown in the app** exactly — every character, including dots. A single typo is the most common cause.
+Open the Tesla browser and type **https://tmirror.top** exactly, or open your bookmark — the address never changes. A single typo is the most common cause.
 
 ### Step 3: Restart mirroring
 
-In TMirror, stop and tap **Start Mirroring** again, then reload the address in the Tesla browser. Also try turning the hotspot off and on again.
+In TMirror, stop and tap **Start Mirroring** again, then tap **"Start Broadcast"** in the iOS popup and reload https://tmirror.top in the Tesla browser. Also try turning the hotspot off and on again.
+
+### Step 4: Disconnects when shifting to Drive?
+
+In Tesla Wi-Fi settings, check **"Remain Connected in Drive"** for your iPhone hotspot. Without it, the Tesla drops the hotspot when you shift to Drive.
 
 > Good to know: keep the phone awake and near the car while you test. If the phone locks or walks away from the car with the hotspot, the picture drops.
 
@@ -378,11 +418,15 @@ YouTube on the phone screen is small; on the Tesla display it is a proper watch.
 
 Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it.
 
-### Step 3: Open YouTube on your phone
+### Step 3: Tap Start Mirroring & confirm
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
+
+### Step 4: Open YouTube on your phone
 
 Open the YouTube app on your phone and play a video. It appears on the Tesla display. Control playback — pause, skip, fullscreen — from your phone.
 
