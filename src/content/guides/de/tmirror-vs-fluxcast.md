@@ -1,5 +1,5 @@
 ---
-title: "TMirror vs FluxCast: Welche Tesla-Spiegel-App nehmen?"
+title: "TMirror vs FluxCast: Welche Tesla-App?"
 scenario: "Vergleich • FluxCast"
 category: "help"
 pair: "iPhone → Tesla-Browser"
