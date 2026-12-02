@@ -58,7 +58,6 @@ export const dict = {
   demoStep4Text: "TMirror에서 Start Mirroring을 탭하세요.",
   demoStep5Title: "Start Broadcast",
   demoStep5Text: "iOS 팝업에서 “Start Broadcast”를 탭하세요. 그런 다음 홈으로 돌아가 원하는 앱을 여세요.",
-  demoCaptionNote: "TMirror의 App Store 스크린샷을 바탕으로 재현했습니다. 휴대폰이 Personal Hotspot을 통해 Tesla 브라우저로 미러링됩니다 — 수신 앱, 동글, 별도 하드웨어가 필요 없습니다.",
   // 사용 방법.
   howKicker: "사용 방법",
   howTitle: "다섯 단계.<br/>그리고 큰 화면으로.",
