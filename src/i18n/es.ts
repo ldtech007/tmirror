@@ -77,7 +77,7 @@ export const dict = {
   localStreamNote: "Transmisión directa por red local: tu pantalla y tu audio nunca pasan por ningún servidor en la nube.",
   resultTitle: "Míralo en acción",
   resultShot1Caption: "Cine mientras cargas: video en la pantalla de Tesla con el auto estacionado.",
-  resultShot2Caption: "Control de audio: activa o desactiva el sonido duplicado desde el panel del navegador.",
+  resultShot2Caption: "Control de audio: el interruptor Audio On de la pantalla principal activa o desactiva el sonido duplicado.",
   // Honest-limits note-box.
   noteTitle: "Lo que TMirror puede y no puede hacer, sin rodeos",
   noteBullet1: "Los videos, las películas, el streaming y la navegación web son solo para <strong>cuando el auto está estacionado o cargando</strong>.",
