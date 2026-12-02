@@ -12,7 +12,7 @@ cardDek: "Check the browser audio toggle, then phone volume, then the content."
 updated: "2026-12-02"
 ---
 
-TMirror carries synced audio with the picture, but sound has three places it can be stopped: the browser control panel, the phone's volume, and the content itself. Work through them in order.
+TMirror carries synced audio with the picture, but sound can be stopped in three places: the browser control panel, the phone's volume, and the content itself. Work through them in order.
 
 ### Step 1: Check the audio toggle in the Tesla browser
 
