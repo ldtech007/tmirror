@@ -27,8 +27,12 @@ all 10 guides × 9 languages exist (translated 2026-12-02).
 - **Natural local phrasing, not word-for-word.**
 - **Product / app terms stay EXACTLY as-is in every language:** TMirror,
   Tesla, "Start Mirroring", "Personal Hotspot", App Store, iOS 16.0+, Free.
-- **Facts stay exactly as-is:** free, no subscription, v1.6, iOS 16.0+,
-  25.4 MB, US App Store only, 3 setup steps.
+- **Facts stay exactly as-is:** free to download; membership $0.99/month
+  after a 3-day free trial, or $4.99 once for lifetime; 10 minutes free on
+  day 1, then 5 minutes free a day without membership; v1.6, iOS 16.0+,
+  25.4 MB, US App Store only, 3 setup steps. The strings **$0.99/month**,
+  **$4.99**, **3-day free trial**, **10 minutes** and **5 minutes** stay
+  identical in every language.
 - **Use-case split (never a blanket parked-only line):** videos / movies /
   streaming / web browsing are parked-or-charging only; navigation / maps
   mirroring can be used while driving; follow local traffic laws, do not
