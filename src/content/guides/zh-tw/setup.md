@@ -1,5 +1,5 @@
 ---
-title: "首次設定：Personal Hotspot + Start Mirroring"
+title: "5 個步驟把 iPhone 鏡像到 Tesla"
 scenario: "設定 • 5 個步驟"
 category: "help"
 pair: "iPhone → Tesla browser"
@@ -14,6 +14,8 @@ updated: "2026-12-02"
 ---
 
 TMirror 五個步驟就能連上，大約 1 分鐘。免費計時只在正在鏡像時才開始走——畫面開始直播後才計時。
+
+在找 CarPlay 嗎？特斯拉不支援 CarPlay——請見 [CarPlay 替代方案頁面](/zh-tw/guides/carplay/)。
 
 <img class="guide-shot" src="/how-home.jpg" alt="TMirror 主畫面：Proxy 開關、Personal Hotspot Active，以及網址 https://tmirror.top" loading="lazy">
 <p class="caption-note">截圖來自 TMirror App。</p>
