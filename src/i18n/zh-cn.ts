@@ -1,0 +1,140 @@
+// TMirror 内容站简体中文（zh-CN）字符串，面向海外华人用户。
+//
+// 由 src/i18n/en.ts 翻译而来，只翻译 VALUES——键、结构、导出形式与英文版完全一致。
+//
+// 保持原样、不翻译：TMirror、Tesla、Start Mirroring、Personal Hotspot、
+// App Store、iOS 16.0+、Free、"TMirror: Tesla Screen Mirror"、
+// tmirror.ldtiger.com，以及 <strong> / <br/> 标签和
+// guideCountTemplate 里的 {shown} / {total} 占位符。
+//
+// 用法区分（2026-12-02 用户纠正，覆盖笼统的“只能停车时用”说法）：
+// - 视频 / 电影 / 流媒体 / 上网浏览：只适合停车或充电时。
+// - 导航 / 地图投屏：开车时也可以用。
+// - 任何时候：遵守当地交通法规，开车时不要碰手机或 Tesla 浏览器。
+//
+// 注意：TMirror 未在中国大陆 App Store 上架，本文件任何文案都不得暗示
+// 中国大陆有售或可在大陆下载。
+
+export const dict = {
+  // 页面默认值（页面未传标题时 Layout 回退到这里）。
+  defaultTitle: "TMirror - Tesla Screen Mirror",
+  defaultDescription: "把 iPhone 或 iPad 的画面投到 Tesla 车载浏览器上——充电时看视频，开车时看导航。不用转接器，不用额外硬件。免费。",
+  // 顶部导航 + 页脚。
+  navLogoAlt: "TMirror App 图标",
+  navGuides: "指南",
+  navHow: "使用方法",
+  navPricing: "免费",
+  navGetApp: "下载 App",
+  footerTagline: "TMirror - Tesla Screen Mirror • 把 iPhone 投到 Tesla 上 • tmirror.ldtiger.com",
+  footerDownload: "在 App Store 下载",
+  footerPrivacy: "隐私政策",
+  footerTerms: "服务条款",
+  // App Store 按钮（首屏、免费区、指南 CTA 共用这两项）。
+  appStoreAria: "在 App Store 下载 TMirror",
+  ctaDownloadSmall: "在 App Store",
+  ctaDownloadStrong: "下载",
+  // 首屏。
+  heroIconAlt: "TMirror App 图标",
+  heroPill: "iPhone → Tesla 浏览器 • 不用转接器",
+  heroTitle: "TMirror",
+  heroAppStoreName: "App Store：“TMirror: Tesla Screen Mirror”",
+  heroLead: "把 iPhone 或 iPad 的画面投到 Tesla 车载浏览器上，大屏体验。充电时看视频，开车时把导航放在大屏上。",
+  heroCtaGuides: "查看指南 ↓",
+  heroMetaFree: "Free",
+  heroMetaIos: "iOS 16.0+",
+  heroMetaHotspot: "只需 Personal Hotspot",
+  heroMetaDriving: "开车时看地图",
+  parkedNoteBefore: "视频、电影和上网浏览，只适合",
+  parkedNoteStrong: "停车或充电时",
+  parkedNoteAfter: "。导航和地图可以在开车时投屏——请遵守当地交通法规，开车时不要碰手机或 Tesla 浏览器。",
+  // 首屏演示：手机 + Tesla 浏览器示意图，根据真实截图还原。
+  demoAriaLabel: "根据 App Store 截图还原的 TMirror 演示：手机投屏到 Tesla 浏览器",
+  demoShotCap: "手机上的画面，出现在 Tesla 大屏上——通过 Personal Hotspot。",
+  demoStep1Title: "打开热点",
+  demoStep1Text: "在 iPhone 上打开 Personal Hotspot，把 Tesla 连上这个热点。",
+  demoStep2Title: "Start Mirroring",
+  demoStep2Text: "打开 TMirror，点 Start Mirroring。",
+  demoStep3Title: "打开那个地址",
+  demoStep3Text: "在 Tesla 车载浏览器里打开 App 上显示的地址。",
+  demoCaptionNote: "根据 TMirror 的 App Store 截图还原：手机通过 Personal Hotspot 投屏到 Tesla 浏览器——不需要接收端 App、转接器或额外硬件。",
+  // 使用方法。
+  howKicker: "使用方法",
+  howTitle: "三步。<br/>就上大屏了。",
+  howSub: "TMirror 通过本地连接无线投屏——就是你手机的 Personal Hotspot。不需要额外的接收端 App、转接器或硬件。",
+  step1Title: "打开 Personal Hotspot",
+  step1Text: "在 iPhone 上打开 <strong>Personal Hotspot</strong>，把 Tesla 连上——就是你手机开出来的那个热点。",
+  step2Title: "点 Start Mirroring",
+  step2Text: "打开 TMirror，点 <strong>“Start Mirroring”</strong>。App 会给你一个地址，到 Tesla 浏览器里打开。",
+  step3Title: "在 Tesla 浏览器里打开地址",
+  step3Text: "在 Tesla 车载浏览器里打开 <strong>App 上显示的地址</strong>。手机画面就会出现在车机大屏上，声音同步。",
+  resultTitle: "实际用起来是这样",
+  resultShot1Caption: "充电影院——停车时，视频出现在 Tesla 大屏上。",
+  resultShot2Caption: "音频控制——在浏览器面板里开关投屏声音。",
+  // 能做什么、不能做什么说明框。
+  noteTitle: "TMirror 能做什么、不能做什么——说清楚",
+  noteBullet1: "视频、电影、流媒体和上网浏览，只适合<strong>停车或充电时</strong>。",
+  noteBullet2: "<strong>导航和地图可以在开车时投屏</strong>——但开车时不要碰手机或 Tesla 浏览器，也要遵守当地交通法规。",
+  noteBullet3: "TMirror <strong>不是 CarPlay 或 Android Auto</strong>，也不是 Tesla 原生 App——它只是把手机画面投到 Tesla 浏览器里。",
+  noteBullet4: "<strong>受保护（DRM）的内容可能播不了</strong>——能不能播、有没有声音，要看内容和浏览器支不支持。",
+  noteBullet5: "投屏显示的是<strong>手机上的所有内容</strong>——Tesla 浏览器只是显示器。手机一锁屏或热点一断，画面也就没了。",
+  // 指南区。
+  guidesKicker: "使用指南",
+  guidesTitle: "按你真实的使用场景<br/>写的指南",
+  guidesSub: "充电影院、YouTube、流媒体、地图、音乐、上网浏览，用的都是同样的三步——开热点、点 Start Mirroring、打开地址。其他指南讲声音、布局、屏幕时钟，以及连不上时要检查什么。",
+  filterAll: "全部指南",
+  filterVideo: "视频",
+  filterEveryday: "日常",
+  filterCustomise: "自定义",
+  filterHelp: "帮助",
+  showMore: "显示更多指南",
+  guideCountTemplate: "已显示 {shown} 篇，共 {total} 篇指南",
+  guideCountEmpty: "这个分类下还没有指南。",
+  newBadge: "最新",
+  readGuide: "阅读指南 →",
+  // 免费区（TMirror 没有订阅、没有试用、没有付费墙）。
+  pricingKicker: "免费",
+  pricingTitle: "免费。<br/>没有订阅。",
+  freePanelTitle: "你能得到什么",
+  freePanelText: "TMirror 在 App Store 免费下载。没有订阅，没有试用——整个 App 就是免费的。",
+  fact1Value: "Free",
+  fact1Label: "免费下载——没有订阅，没有试用",
+  fact2Value: "不用转接器",
+  fact2Label: "不需要接收端 App 或额外硬件——只需 Personal Hotspot",
+  fact3Value: "iOS 16.0+",
+  fact3Label: "iPhone 或 iPad，v1.6，25.4 MB",
+  freeCheck1: "无线投屏到 Tesla 浏览器",
+  freeCheck2: "在浏览器面板里控制同步音频",
+  freeCheck3: "可调布局和屏幕时钟（v1.6 新增）",
+  tryPanelTitle: "下载 TMirror",
+  tryPanelText: "需要 iOS 16.0 或更高版本。在 App Store 免费下载——搜索“TMirror: Tesla Screen Mirror”，或点下面的按钮。",
+  tryCheck1: "<strong>Free</strong>——没有订阅，没有试用",
+  tryCheck2: "通过手机的 <strong>Personal Hotspot</strong> 连接",
+  tryCheck3: "视频在<strong>停车或充电时</strong>看；地图可以在开车时用",
+  searchHint: "在 App Store 搜索“TMirror: Tesla Screen Mirror” • tmirror.ldtiger.com",
+  // 指南页。
+  guideBack: "← 所有指南",
+  wechatTipTitle: "请在 Safari 中打开下载",
+  wechatTipText: "微信里打不开 App Store。点右上角 ···，选“在 Safari 中打开”，再点下载。",
+  wechatTipClose: "知道了",
+  guideCtaTitle: "下次充电时试试",
+  guideCtaText: "免费 • iOS 16.0+ • 不用转接器",
+  guideKeepReading: "继续阅读",
+  // 首页 FAQ。
+  faqTitle: "常见问题",
+  faqQ1: "TMirror 真的免费吗？",
+  faqA1: "是的。TMirror 在 App Store 免费下载，没有订阅，也没有试用。",
+  faqQ2: "需要转接器或额外硬件吗？",
+  faqA2: "不需要。TMirror 通过手机的 Personal Hotspot 投屏——不需要接收端 App、转接器或额外硬件。Tesla 连上热点，再在 Tesla 浏览器里打开 App 给的地址就行了。",
+  faqQ3: "开车时能看视频吗？",
+  faqA3: "不能。视频、电影、流媒体和上网浏览只适合停车或充电时。开车时绝不要看视频。",
+  faqQ4: "开车时能用导航吗？",
+  faqA4: "可以——导航和地图可以在开车时投屏到 Tesla 浏览器。出发前先设置好，开车时不要碰手机或浏览器。请遵守当地交通法规。",
+  faqQ5: "为什么有些视频或 App 播不了？",
+  faqA5: "能不能播、有没有声音，要看内容和浏览器支不支持。受保护（DRM）的内容在浏览器里可能根本播不了——先用一个不受 DRM 保护的视频试试，确认连接没问题。",
+  faqQ6: "需要哪款 iPhone——TMirror 在中国大陆有吗？",
+  faqA6: "iPhone 或 iPad 需要 iOS 16.0 或更高版本。TMirror 只在美国区 App Store 上架，中国大陆 App Store 没有。",
+};
+
+export type Dict = typeof dict;
+
+export default dict;
