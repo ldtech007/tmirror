@@ -18,13 +18,13 @@ updated: "2026-12-02"
 
 把車停好。在 iPhone 上開啟 **Personal Hotspot**，讓 Tesla 連上它。
 
-### 步驟 2：點一下 Start Mirroring
+### 步驟 2：開啟 Proxy，開啟 tmirror.top
 
-開啟 TMirror，點一下 **Start Mirroring**。App 會顯示一個網址。
+在 TMirror 中開啟 **Proxy** 開關，等它顯示 **「Proxy & Hotspot Ready」**。在 Tesla 內建瀏覽器中開啟 **https://tmirror.top**，加入書籤，下次用更方便。
 
-### 步驟 3：在 Tesla 瀏覽器中開啟該網址
+### 步驟 3：點 Start Mirroring 並確認
 
-在 Tesla 內建瀏覽器中，開啟 **App 內顯示的網址**。手機畫面就會出現在車內顯示器上。
+點一下 **Start Mirroring**，再在 iOS 彈出視窗中點 **「Start Broadcast」**。手機畫面就會出現在車內顯示器上。
 
 ### 步驟 4：在手機上播放影片
 
