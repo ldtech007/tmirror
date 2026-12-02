@@ -16,7 +16,7 @@ Das gespiegelte Bild muss das Tesla-Display nicht von Kante zu Kante füllen. TM
 
 ### Schritt 1: Spiegelung starten
 
-Aktiviere **Personal Hotspot**, verbinde deinen Tesla, öffne TMirror, tippe auf **Start Mirroring** und öffne die **in der App angezeigte Adresse** im Tesla-Browser.
+Folge den 5 Einrichtungsschritten: **Personal Hotspot** an, Tesla-WLAN verbunden, **Proxy**-Schalter an, **https://tmirror.top** im Tesla-Browser öffnen, dann auf **Start Mirroring** und **"Start Broadcast"** tippen.
 
 ### Schritt 2: Position und Passform anpassen
 
