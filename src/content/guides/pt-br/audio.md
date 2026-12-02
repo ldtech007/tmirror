@@ -16,7 +16,7 @@ O TMirror traz áudio sincronizado com a imagem, mas o som pode ser interrompido
 
 ### Passo 1: Verifique o botão de áudio no navegador do Tesla
 
-No navegador do Tesla, abra o painel de controle e verifique o botão de áudio do som espelhado. Ele pode estar desligado sem que a imagem seja afetada.
+Na tela inicial do TMirror, verifique se mostra **Audio On** — toque para ativar ou desativar o som espelhado. No navegador do Tesla, abra o painel de controle e verifique o botão de áudio por lá também. Ele pode estar desligado sem que a imagem seja afetada.
 
 ### Passo 2: Verifique o volume do celular
 
@@ -36,4 +36,4 @@ Geralmente o hotspot caiu, o celular bloqueou ou você trocou de app. Reconecte 
 
 ### Há um botão de mudo no TMirror?
 
-O botão de áudio fica no painel de controle do navegador do Tesla — ative ou desative o som espelhado por lá.
+Sim — o botão **Audio On** na tela inicial do TMirror ativa ou desativa o som espelhado, e o painel de controle do navegador do Tesla tem seu próprio botão de áudio.
