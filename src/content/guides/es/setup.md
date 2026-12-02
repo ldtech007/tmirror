@@ -34,17 +34,19 @@ Conecta el Wi-Fi de tu Tesla a este hotspot de iPhone y marca **"Remain Connecte
 
 Activa el interruptor **Proxy** en la pantalla principal de TMirror —toca **Allow** si te pide permiso de VPN la primera vez— y espera hasta que muestre **"Proxy & Hotspot Ready"**.
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="Paso 3 de Cómo conectar: activa el interruptor Proxy y espera a que muestre Proxy & Hotspot Ready" loading="lazy">
+
 ### Paso 4: Abre https://tmirror.top en el navegador de Tesla
 
 Escribe **https://tmirror.top** en el navegador de tu Tesla y toca el ícono de estrella para guardarlo en favoritos y acceder al instante la próxima vez. La dirección es siempre la misma, nunca cambia.
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="Pasos 3 y 4 de Cómo conectar: activa el interruptor Proxy y luego abre https://tmirror.top en el navegador de Tesla" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="Paso 4 de Cómo conectar: abre https://tmirror.top en el navegador de Tesla y guárdalo en favoritos" loading="lazy">
 
 ### Paso 5: Toca Start Mirroring y confirma la transmisión
 
 Toca **Start Mirroring** y luego toca **"Start Broadcast"** en la ventana emergente de iOS —asegúrate de que **TMirror** esté seleccionado en **Screen Broadcast**. Cuando esté en vivo, vuelve a la pantalla principal y abre Mapas o cualquier app de video.
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="Paso 5 de Cómo conectar: toca Start Mirroring y luego Start Broadcast en la ventana emergente de Screen Broadcast de iOS" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="Paso 5 de Cómo conectar: toca Start Mirroring y luego Start Broadcast en la ventana emergente de Screen Broadcast de iOS" loading="lazy">
 
 > Es bueno saberlo: **transmisión directa por red local: tu pantalla y tu audio nunca pasan por ningún servidor en la nube.** Y si la página de Tesla no carga, revisa que el Tesla esté en el hotspot de este iPhone y que el interruptor **Proxy** esté activado; si se desconecta al cambiar a Drive, revisa **"Remain Connected in Drive"** en los ajustes de Wi-Fi de Tesla.
 
