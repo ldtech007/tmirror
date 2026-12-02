@@ -1,0 +1,16 @@
+{
+  "name": "tmirror-content-site",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^2.0.2",
+    "astro": "^4.16.0",
+    "sitemap": "7.1.1"
+  }
+}
