@@ -16,7 +16,7 @@ A imagem espelhada não precisa preencher a tela do Tesla de ponta a ponta. O TM
 
 ### Passo 1: Comece o espelhamento
 
-Ative o **Personal Hotspot**, conecte o Tesla, abra o TMirror, toque em **Start Mirroring** e abra o **endereço exibido no app** no navegador do Tesla.
+Siga os 5 passos de configuração: **Personal Hotspot** ligado, Wi-Fi do Tesla conectado, botão **Proxy** ligado, abra **https://tmirror.top** no navegador do Tesla e depois toque em **Start Mirroring** e **“Start Broadcast”**.
 
 ### Passo 2: Ajuste a posição e o encaixe
 
