@@ -16,7 +16,7 @@ TMirror überträgt synchronisierten Ton mit dem Bild, aber der Ton kann an drei
 
 ### Schritt 1: Audio-Schalter im Tesla-Browser prüfen
 
-Öffne im Tesla-Browser das Bedienfeld und prüfe den Audio-Schalter für gespiegelten Ton. Er kann aus sein, ohne dass das Bild betroffen ist.
+Prüfe auf dem TMirror-Startbildschirm, ob **Audio On** angezeigt wird – tippe darauf, um den gespiegelten Ton umzuschalten. Öffne im Tesla-Browser das Bedienfeld und prüfe den Audio-Schalter auch dort. Er kann aus sein, ohne dass das Bild betroffen ist.
 
 ### Schritt 2: Lautstärke des Handys prüfen
 
@@ -36,4 +36,4 @@ Meist ist der Hotspot abgebrochen, das Handy hat sich gesperrt oder du hast die 
 
 ### Gibt es eine Stummtaste in TMirror?
 
-Der Audio-Schalter liegt im Bedienfeld des Tesla-Browsers – schalte den gespiegelten Ton dort ein oder aus.
+Ja – der **Audio On**-Button auf dem TMirror-Startbildschirm schaltet den gespiegelten Ton um, und das Bedienfeld des Tesla-Browsers hat seinen eigenen Audio-Schalter.
