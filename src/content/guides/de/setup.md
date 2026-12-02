@@ -34,17 +34,19 @@ Verbinde das WLAN deines Teslas mit diesem iPhone-Hotspot und aktiviere **"Remai
 
 Schalte den **Proxy**-Schalter auf dem TMirror-Startbildschirm ein – tippe beim ersten Mal auf **Allow**, wenn nach VPN-Berechtigung gefragt wird – und warte, bis **"Proxy & Hotspot Ready"** angezeigt wird.
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="Schritt 3: Proxy-Schalter einschalten und warten, bis Proxy & Hotspot Ready angezeigt wird" loading="lazy">
+
 ### Schritt 4: https://tmirror.top im Tesla-Browser öffnen
 
 Gib **https://tmirror.top** im Browser deines Teslas ein und tippe auf das Stern-Symbol, um die Seite als Lesezeichen zu speichern – beim nächsten Mal bist du sofort drin. Die Adresse ist immer dieselbe, sie ändert sich nie.
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="So geht's, Schritte 3 und 4: Proxy-Schalter einschalten, dann https://tmirror.top im Tesla-Browser öffnen" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="Schritt 4: https://tmirror.top im Tesla-Browser öffnen und als Lesezeichen speichern" loading="lazy">
 
 ### Schritt 5: Auf Start Mirroring tippen & Übertragung bestätigen
 
 Tippe auf **Start Mirroring** und dann im iOS-Popup auf **"Start Broadcast"** – stelle sicher, dass unter **Screen Broadcast** **TMirror** ausgewählt ist. Sobald es live ist, kehre zum Home-Bildschirm zurück und öffne Karten oder eine beliebige Video-App.
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="So geht's, Schritt 5: Auf Start Mirroring tippen, dann Start Broadcast im iOS-Popup Screen Broadcast" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="So geht's, Schritt 5: Auf Start Mirroring tippen, dann Start Broadcast im iOS-Popup Screen Broadcast" loading="lazy">
 
 > Gut zu wissen: **Direktes Streaming im lokalen Netzwerk – dein Bildschirm und dein Ton laufen über keinen Cloud-Server.** Und wenn die Tesla-Seite nicht lädt, prüfe, ob der Tesla im Hotspot dieses iPhones ist und der **Proxy**-Schalter an ist; wenn die Verbindung beim Schalten auf Drive abbricht, prüfe **"Remain Connected in Drive"** in den Tesla-WLAN-Einstellungen.
 
