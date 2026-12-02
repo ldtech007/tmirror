@@ -31,7 +31,7 @@ export const dict = {
   // Hero.
   heroIconAlt: "TMirror-App-Symbol",
   heroPill: "iPhone → Tesla-Browser • Kein Dongle",
-  heroTitle: "TMirror",
+  heroTitle: "TMirror — spiegeln Sie Ihr iPhone in den Tesla-Browser",
   heroAppStoreName: "App Store: “TMirror: Tesla Screen Mirror”",
   heroLead: "Spiegle den Bildschirm deines iPhones oder iPads auf den integrierten Browser deines Teslas – für ein Erlebnis auf dem großen Bildschirm. Schau Videos beim Laden und behalte die Navigation während der Fahrt auf dem großen Bildschirm.",
   heroCtaGuides: "Zu den Anleitungen ↓",
