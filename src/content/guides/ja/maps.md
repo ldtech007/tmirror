@@ -16,13 +16,17 @@ updated: "2026-12-02"
 
 ### ステップ 1: まず目的地を設定する
 
-運転する前に、iPhone で **Personal Hotspot** をオンにして Tesla をそれに接続し、スマートフォンの地図アプリで目的地を入力します。
+運転する前に、iPhone で **Personal Hotspot** をオンにして Tesla をそれに接続し、運転中に Wi-Fi が切れないよう **「Remain Connected in Drive」** にチェックを入れて、スマートフォンの地図アプリで目的地を入力します。
 
-### ステップ 2: Start Mirroring をタップする
+### ステップ 2: Proxy をオンにして tmirror.top を開く
 
-TMirror を開いて **Start Mirroring** をタップし、Tesla の内蔵ブラウザで **アプリに表示されたアドレス**を開きます。
+TMirror で **Proxy** スイッチをオンにして **「Proxy & Hotspot Ready」** と表示されるまで待ちます。Tesla の内蔵ブラウザで **https://tmirror.top** を開いてブックマークします。
 
-### ステップ 3: 運転する — スマートフォンには触らない
+### ステップ 3: Start Mirroring をタップして確認する
+
+**Start Mirroring** をタップし、iOS のポップアップで **「Start Broadcast」** をタップします。スマートフォンの画面が車のディスプレイに表示されます。
+
+### ステップ 4: 運転する — スマートフォンには触らない
 
 スマートフォンでナビを開始します。案内が Tesla のディスプレイに表示されます。運転中はスマートフォンや Tesla ブラウザに触らないでください。現地の交通法規を守ってください。
 
