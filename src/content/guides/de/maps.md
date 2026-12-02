@@ -16,13 +16,17 @@ Karten sind der Anwendungsfall für die Fahrt. Anders als Video können **Naviga
 
 ### Schritt 1: Zuerst das Ziel festlegen
 
-Aktiviere vor der Fahrt **Personal Hotspot** auf deinem iPhone, verbinde deinen Tesla damit und gib dein Ziel in der Karten-App auf deinem Handy ein.
+Aktiviere vor der Fahrt **Personal Hotspot** auf deinem iPhone, verbinde deinen Tesla damit und aktiviere **"Remain Connected in Drive"**, damit das WLAN während der Fahrt nicht abbricht, und gib dein Ziel in der Karten-App auf deinem Handy ein.
 
-### Schritt 2: Auf Start Mirroring tippen
+### Schritt 2: Proxy an, tmirror.top öffnen
 
-Öffne TMirror und tippe auf **Start Mirroring**, dann öffne die **in der App angezeigte Adresse** im integrierten Browser des Teslas.
+Schalte in TMirror den **Proxy**-Schalter ein, bis **"Proxy & Hotspot Ready"** angezeigt wird. Öffne im integrierten Browser des Teslas **https://tmirror.top** und speichere die Seite als Lesezeichen.
 
-### Schritt 3: Fahren – Hände weg vom Handy
+### Schritt 3: Auf Start Mirroring tippen & bestätigen
+
+Tippe auf **Start Mirroring** und dann im iOS-Popup auf **"Start Broadcast"**. Der Bildschirm deines Handys erscheint auf dem Fahrzeugdisplay.
+
+### Schritt 4: Fahren – Hände weg vom Handy
 
 Starte die Navigation auf deinem Handy. Die Wegbeschreibung erscheint auf dem Tesla-Display. Fasse weder dein Handy noch den Tesla-Browser während der Fahrt an und halte dich an die örtlichen Verkehrsregeln.
 
