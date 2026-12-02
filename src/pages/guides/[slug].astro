@@ -1,0 +1,24 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { getCollection } from 'astro:content';
+import { getDict } from '../../i18n/index.ts';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  // English guides only: top-level files (translated guides have a
+  // '<lang>/<slug>' slug and are routed by [lang]/guides/[slug].astro).
+  const en = guides.filter((g) => !g.slug.includes('/'));
+  return en.map((g) => ({ params: { slug: g.slug }, props: { guide: g } }));
+}
+
+const { guide } = Astro.props;
+const all = await getCollection('guides');
+const enAll = all.filter((g) => !g.slug.includes('/'));
+// Same-language, same-category first, then the rest, max 3.
+const related = [...enAll.filter((g) => g.slug !== guide.slug && g.data.category === guide.data.category),
+  ...enAll.filter((g) => g.slug !== guide.slug && g.data.category !== guide.data.category)]
+  .slice(0, 3)
+  .map((g) => ({ slug: g.slug, data: g.data }));
+const dict = getDict('en');
+---
+<GuidePage lang="en" dict={dict} guide={guide} related={related} />
