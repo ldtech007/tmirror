@@ -16,7 +16,7 @@ L'image dupliquée n'est pas obligée de remplir l'écran de la Tesla d'un bord 
 
 ### Étape 1 : Lancez la duplication
 
-Activez le **Personal Hotspot**, connectez votre Tesla, ouvrez TMirror, touchez **Start Mirroring** et ouvrez l'**adresse affichée dans l'app** dans le navigateur de la Tesla.
+Suivez les 5 étapes de configuration : **Personal Hotspot** activé, Wi-Fi de la Tesla connecté, interrupteur **Proxy** activé, ouvrez **https://tmirror.top** dans le navigateur de la Tesla, puis touchez **Start Mirroring** et **« Start Broadcast »**.
 
 ### Étape 2 : Réglez la position et l'ajustement
 
