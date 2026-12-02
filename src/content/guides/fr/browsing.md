@@ -18,11 +18,15 @@ Vous attendez dans la voiture ? Dupliquez le navigateur de votre téléphone sur
 
 Activez le **Personal Hotspot** sur votre iPhone et connectez votre Tesla à celui-ci.
 
-### Étape 2 : Touchez Start Mirroring
+### Étape 2 : Activez Proxy, ouvrez tmirror.top
 
-Ouvrez TMirror et touchez **Start Mirroring**, puis ouvrez l'**adresse affichée dans l'app** dans le navigateur intégré de la Tesla.
+Dans TMirror, activez l'interrupteur **Proxy** jusqu'à ce qu'il affiche **« Proxy & Hotspot Ready »**. Dans le navigateur intégré de la Tesla, ouvrez **https://tmirror.top** et ajoutez-le aux favoris.
 
-### Étape 3 : Naviguez sur votre téléphone
+### Étape 3 : Touchez Start Mirroring et confirmez
+
+Touchez **Start Mirroring**, puis touchez **« Start Broadcast »** dans la fenêtre contextuelle iOS. L'écran de votre téléphone apparaît sur l'écran du véhicule.
+
+### Étape 4 : Naviguez sur votre téléphone
 
 Naviguez sur votre téléphone — la page apparaît sur l'écran de la Tesla. Faites défiler, touchez et saisissez sur le téléphone ; le navigateur de la Tesla n'est que l'écran.
 
