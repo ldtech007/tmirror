@@ -3,7 +3,7 @@ title: "View maps on the big screen"
 scenario: "Maps • Driving"
 category: "everyday"
 pair: "iPhone → Tesla browser"
-dek: "Mirror phone navigation to the Tesla browser — the one use case that works while driving. Set the destination before you go, and don't touch the phone on the move."
+dek: "Mirror phone navigation to the Tesla browser — the one use case that works while driving. Set the destination before you go."
 meta:
   - "⏱ 3 min read"
   - "Driving OK"
