@@ -1,5 +1,5 @@
 ---
-title: "TMirror vs TslaMirror: which Tesla mirror app fits you?"
+title: "TMirror vs TslaMirror: mirror iPhone to Tesla"
 scenario: "Comparison • TslaMirror"
 category: "help"
 pair: "iPhone → Tesla browser"
