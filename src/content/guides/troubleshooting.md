@@ -3,12 +3,12 @@ title: "Address won't open / won't connect"
 scenario: "Fix it • Help"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "If the address won't load or the picture never appears, the cause is almost always the hotspot or the typed address. Check in this order."
+dek: "If the page won't load or the picture never appears, the cause is almost always the hotspot, the Proxy switch, or the address. Check in this order."
 meta:
   - "⏱ 3 min read"
   - "Fix it"
 cardTitle: "Won't connect?"
-cardDek: "Hotspot on? Same hotspot? Address typed exactly? Check in order."
+cardDek: "Hotspot on? Proxy on? Address typed exactly? Check in order."
 updated: "2026-12-02"
 ---
 
@@ -16,15 +16,19 @@ A blank page or a picture that never appears is almost never the app itself — 
 
 ### Step 1: Is the hotspot on — and is the Tesla on it?
 
-Check **Personal Hotspot** is on, and that the Tesla is connected to that same hotspot. If the Tesla is on another Wi-Fi network, the address will not load.
+Check **Personal Hotspot** is on, the Tesla is connected to that same hotspot, and the **Proxy** switch in TMirror is on — it should show **"Proxy & Hotspot Ready"**. If the Tesla is on another Wi-Fi network, the page will not load.
 
 ### Step 2: Did you type the address exactly?
 
-Open the Tesla browser and type the **address shown in the app** exactly — every character, including dots. A single typo is the most common cause.
+Open the Tesla browser and type **https://tmirror.top** exactly, or open your bookmark — the address never changes. A single typo is the most common cause.
 
 ### Step 3: Restart mirroring
 
-In TMirror, stop and tap **Start Mirroring** again, then reload the address in the Tesla browser. Also try turning the hotspot off and on again.
+In TMirror, stop and tap **Start Mirroring** again, then tap **"Start Broadcast"** in the iOS popup and reload https://tmirror.top in the Tesla browser. Also try turning the hotspot off and on again.
+
+### Step 4: Disconnects when shifting to Drive?
+
+In Tesla Wi-Fi settings, check **"Remain Connected in Drive"** for your iPhone hotspot. Without it, the Tesla drops the hotspot when you shift to Drive.
 
 > Good to know: keep the phone awake and near the car while you test. If the phone locks or walks away from the car with the hotspot, the picture drops.
 
