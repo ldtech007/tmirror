@@ -16,7 +16,7 @@ updated: "2026-12-02"
 
 ### 步驟 1：開始鏡像
 
-開啟 **Personal Hotspot**，讓 Tesla 連上它，再開啟 TMirror、點一下 **Start Mirroring**，然後在 Tesla 瀏覽器中開啟 **App 內顯示的網址**。
+請照五個設定步驟做：開啟 **Personal Hotspot**，讓 Tesla 連上 Wi-Fi，開啟 **Proxy** 開關，在 Tesla 瀏覽器中開啟 **https://tmirror.top**，再點 **Start Mirroring**，並點 **「Start Broadcast」**。
 
 ### 步驟 2：調整位置與大小
 
