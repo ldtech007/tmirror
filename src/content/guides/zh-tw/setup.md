@@ -34,17 +34,19 @@ TMirror 五個步驟就能連上，大約 1 分鐘。免費計時只在正在鏡
 
 開啟 TMirror 主畫面上的 **Proxy** 開關——首次使用時若跳出 VPN 權限提示，請點 **Allow**——等它顯示 **「Proxy & Hotspot Ready」**。
 
+<img class="guide-shot" src="/how-connect-3-proxy.jpg" alt="連線教學步驟 3：開啟 Proxy 開關，等顯示 Proxy & Hotspot Ready" loading="lazy">
+
 ### 步驟 4：在 Tesla 瀏覽器中開啟 https://tmirror.top
 
 在 Tesla 瀏覽器中輸入 **https://tmirror.top**，點一下星號圖示加入書籤，下次就能直接開啟。這個網址永遠都一樣——不會變。
 
-<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="連線教學步驟 3 和 4：開啟 Proxy 開關，再在 Tesla 瀏覽器中開啟 https://tmirror.top" loading="lazy">
+<img class="guide-shot" src="/how-connect-4-address.jpg" alt="連線教學步驟 4：在 Tesla 瀏覽器裡打開 https://tmirror.top 並收藏" loading="lazy">
 
 ### 步驟 5：點 Start Mirroring 並確認直播
 
 點一下 **Start Mirroring**，再在 iOS 彈出視窗中點 **「Start Broadcast」**——確認 **Screen Broadcast** 底下選的是 **TMirror**。直播開始後，回到主畫面，開啟地圖或任何影片 App。
 
-<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="連線教學步驟 5：點 Start Mirroring，再在 iOS Screen Broadcast 彈出視窗中點 Start Broadcast" loading="lazy">
+<img class="guide-shot" src="/how-connect-5-broadcast.jpg" alt="連線教學步驟 5：點 Start Mirroring，再在 iOS Screen Broadcast 彈出視窗中點 Start Broadcast" loading="lazy">
 
 > 小提醒：**本機直連串流——你的畫面與聲音不會經過任何雲端伺服器。**如果 Tesla 頁面打不開，請檢查 Tesla 是不是連上這個 iPhone 的 Personal Hotspot，以及 **Proxy** 開關有沒有開啟；如果一排入 D 檔就斷線，請檢查 Tesla Wi-Fi 設定中的 **「Remain Connected in Drive」**。
 
