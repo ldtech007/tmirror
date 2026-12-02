@@ -1,0 +1,5 @@
+# Verification files must return 200 at their exact .html URLs.
+# Cloudflare Pages 308-redirects *.html to the extensionless URL, which
+# some verifiers do not follow. Rewrite (200) instead.
+# (Google follows redirects so it would verify anyway; keep it 200 like SubLive.)
+/google666f372065753702.html /google666f372065753702 200
