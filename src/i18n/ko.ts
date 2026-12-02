@@ -76,7 +76,7 @@ export const dict = {
   localStreamNote: "로컬 네트워크 직접 스트리밍 — 화면과 오디오가 클라우드 서버를 전혀 거치지 않습니다.",
   resultTitle: "실제 사용 화면",
   resultShot1Caption: "충전 중 영화관 — 주차 중에 Tesla 디스플레이에서 영상을 봅니다.",
-  resultShot2Caption: "오디오 조절 — 브라우저 패널에서 미러링 사운드를 켜고 끌 수 있습니다.",
+  resultShot2Caption: "오디오 조절 — 홈 화면의 Audio On 스위치로 미러링 사운드를 켜고 끌 수 있습니다.",
   // 솔직한 한계 안내 박스.
   noteTitle: "TMirror가 할 수 있는 일과 없는 일 — 있는 그대로",
   noteBullet1: "영상, 영화, 스트리밍, 웹 브라우징은 <strong>주차 또는 충전 중일 때만</strong> 이용할 수 있습니다.",
