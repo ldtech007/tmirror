@@ -3,28 +3,32 @@ title: "L'adresse ne s'ouvre pas / ne se connecte pas"
 scenario: "Dépannage • Aide"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Si l'adresse ne se charge pas ou si l'image n'apparaît jamais, la cause est presque toujours le partage de connexion ou l'adresse saisie. Vérifiez dans cet ordre."
+dek: "Si la page ne se charge pas ou si l'image n'apparaît jamais, la cause est presque toujours le partage de connexion, l'interrupteur Proxy ou l'adresse. Vérifiez dans cet ordre."
 meta:
   - "⏱ 3 min de lecture"
   - "Dépannage"
 cardTitle: "Ça ne se connecte pas ?"
-cardDek: "Partage de connexion activé ? Même partage ? Adresse saisie exactement ? Vérifiez dans l'ordre."
+cardDek: "Partage de connexion activé ? Proxy activé ? Adresse saisie exactement ? Vérifiez dans l'ordre."
 updated: "2026-12-02"
 ---
 
-Une page vide ou une image qui n'apparaît jamais vient presque toujours du partage de connexion, ou de l'adresse — presque jamais de l'app elle-même. Vérifiez dans cet ordre et arrêtez-vous dès que quelque chose corrige le problème.
+Une page vide ou une image qui n'apparaît jamais vient presque jamais de l'app elle-même — c'est le partage de connexion, l'interrupteur Proxy ou l'adresse. Vérifiez dans cet ordre et arrêtez-vous dès que quelque chose corrige le problème.
 
 ### Étape 1 : Le partage de connexion est-il activé — et la Tesla est-elle dessus ?
 
-Vérifiez que le **Personal Hotspot** est activé et que la Tesla est connectée à ce même partage de connexion. Si la Tesla est sur un autre réseau Wi-Fi, l'adresse ne se chargera pas.
+Vérifiez que le **Personal Hotspot** est activé, que la Tesla est connectée à ce même partage de connexion, et que l'interrupteur **Proxy** dans TMirror est activé — il doit afficher **« Proxy & Hotspot Ready »**. Si la Tesla est sur un autre réseau Wi-Fi, la page ne se chargera pas.
 
 ### Étape 2 : Avez-vous saisi l'adresse exactement ?
 
-Ouvrez le navigateur de la Tesla et saisissez l'**adresse affichée dans l'app** exactement — chaque caractère, points compris. Une seule faute de frappe est la cause la plus fréquente.
+Ouvrez le navigateur de la Tesla et saisissez **https://tmirror.top** exactement, ou ouvrez votre favori — l'adresse ne change jamais. Une seule faute de frappe est la cause la plus fréquente.
 
 ### Étape 3 : Redémarrez la duplication
 
-Dans TMirror, arrêtez puis touchez de nouveau **Start Mirroring**, puis rechargez l'adresse dans le navigateur de la Tesla. Essayez aussi de désactiver puis de réactiver le partage de connexion.
+Dans TMirror, arrêtez puis touchez de nouveau **Start Mirroring**, touchez ensuite **« Start Broadcast »** dans la fenêtre contextuelle iOS et rechargez https://tmirror.top dans le navigateur de la Tesla. Essayez aussi de désactiver puis de réactiver le partage de connexion.
+
+### Étape 4 : La connexion coupe quand vous passez en mode Drive ?
+
+Dans les réglages Wi-Fi de la Tesla, cochez **« Remain Connected in Drive »** pour le partage de connexion de votre iPhone. Sans cela, la Tesla perd le partage de connexion quand vous passez en mode Drive.
 
 > Bon à savoir : gardez le téléphone allumé et près de la voiture pendant le test. Si le téléphone se verrouille ou s'éloigne de la voiture avec le partage de connexion, l'image disparaît.
 
