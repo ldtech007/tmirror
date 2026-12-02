@@ -16,13 +16,17 @@ Maps are the driving use case. Unlike video, **navigation and maps can be mirror
 
 ### Step 1: Set your destination first
 
-Before driving, enable **Personal Hotspot** on your iPhone, connect your Tesla to it, and enter your destination in your maps app on your phone.
+Before driving, enable **Personal Hotspot** on your iPhone, connect your Tesla to it and check **"Remain Connected in Drive"** so the Wi-Fi won't drop while driving, and enter your destination in your maps app on your phone.
 
-### Step 2: Tap Start Mirroring
+### Step 2: Turn on Proxy, open tmirror.top
 
-Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"**. In the Tesla's built-in browser, open **https://tmirror.top** and bookmark it.
 
-### Step 3: Drive — hands off the phone
+### Step 3: Tap Start Mirroring & confirm
+
+Tap **Start Mirroring**, then tap **"Start Broadcast"** in the iOS popup. Your phone's screen appears on the vehicle display.
+
+### Step 4: Drive — hands off the phone
 
 Start navigation on your phone. Directions appear on the Tesla display. Do not touch your phone or the Tesla browser while driving, and follow local traffic laws.
 
