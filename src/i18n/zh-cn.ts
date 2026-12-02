@@ -78,7 +78,7 @@ export const dict = {
   localStreamNote: "本地直连串流——你的画面和声音不会经过任何云服务器。",
   resultTitle: "实际用起来是这样",
   resultShot1Caption: "充电影院——停车时，视频出现在 Tesla 大屏上。",
-  resultShot2Caption: "音频控制——在浏览器面板里开关投屏声音。",
+  resultShot2Caption: "音频控制——主页上的 Audio On 开关，一键开关投屏声音。",
   // 能做什么、不能做什么说明框。
   noteTitle: "TMirror 能做什么、不能做什么——说清楚",
   noteBullet1: "视频、电影、流媒体和上网浏览，只适合<strong>停车或充电时</strong>。",
