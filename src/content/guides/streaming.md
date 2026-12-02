@@ -33,7 +33,7 @@ Start playback in your streaming app on your phone. If it plays on the phone but
 
 ### Does Netflix work through TMirror?
 
-Not guaranteed. Netflix and some other services use DRM that may block playback in the Tesla browser. Try it — but do not buy TMirror expecting any one service to work.
+Not guaranteed. Netflix and some other services use DRM that may block playback in the Tesla browser. Try it — but don't count on any one service working.
 
 ### The video plays on my phone but not on the Tesla display. Is TMirror broken?
 
