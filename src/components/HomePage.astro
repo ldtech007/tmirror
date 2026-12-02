@@ -1,0 +1,229 @@
+---
+const { lang, dict, guides } = Astro.props;
+import { homeFaq } from '../lib/faq.ts';
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const guideHref = (slug) => `${prefix}/guides/${slug}`;
+const APP_STORE = 'https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782';
+---
+
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<div class="hero-top">
+<img alt={dict.heroIconAlt} class="hero-icon" height="72" src="/app-icon.png" width="72"/>
+<span class="pill"><span class="dot"></span> {dict.heroPill}</span>
+</div>
+<h1>{dict.heroTitle}</h1>
+<p class="appstore-name">{dict.heroAppStoreName}</p>
+<p class="lead">{dict.heroLead}</p>
+<div class="hero-ctas">
+<a aria-label={dict.appStoreAria} class="btn btn-apple" href={APP_STORE} rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="26" style="flex:none" viewbox="0 0 384 512" width="22"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path></svg><span><small>{dict.ctaDownloadSmall}</small><strong>{dict.ctaDownloadStrong}</strong></span>
+</a>
+<a class="btn btn-ghost" href="#guides">{dict.heroCtaGuides}</a>
+</div>
+<div class="hero-meta"><span>{dict.heroMetaFree}</span><span>{dict.heroMetaIos}</span><span>{dict.heroMetaHotspot}</span><span>{dict.heroMetaDriving}</span></div>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0;max-width:520px">{dict.parkedNoteBefore}<strong style="color:var(--ink)">{dict.parkedNoteStrong}</strong>{dict.parkedNoteAfter}</p>
+</div>
+<div aria-label={dict.demoAriaLabel} class="demo-wrap">
+<div class="browser-mock">
+<div class="browser-bar"><span class="bdots"><i></i><i></i><i></i></span><span class="baddr">TMirror • Tesla browser</span></div>
+<img src="/shot-02_charging_cinema.jpg" alt={dict.demoShotCap} loading="eager" />
+</div>
+<p class="caption-note" style="text-align:center">{dict.demoShotCap}</p>
+<div class="mini-steps">
+<div class="mini-step"><b>1</b><div><strong>{dict.demoStep1Title}</strong><span>{dict.demoStep1Text}</span></div></div>
+<div class="mini-step"><b>2</b><div><strong>{dict.demoStep2Title}</strong><span>{dict.demoStep2Text}</span></div></div>
+<div class="mini-step"><b>3</b><div><strong>{dict.demoStep3Title}</strong><span>{dict.demoStep3Text}</span></div></div>
+</div>
+<p class="caption-note">{dict.demoCaptionNote}</p>
+</div>
+</div>
+</section>
+<section class="block" id="how" style="padding-top:44px">
+<div class="wrap">
+<div class="kicker">{dict.howKicker}</div>
+<h2 class="title" set:html={dict.howTitle}></h2>
+<p class="sub">{dict.howSub}</p>
+<div class="how">
+<article class="how-card"><img class="how-img" src="/shot-03_easy_setup.jpg" alt={dict.step1Title} loading="lazy"><div class="num">1</div><h3>{dict.step1Title}</h3><p set:html={dict.step1Text}></p></article>
+<article class="how-card"><img class="how-img" src="/shot-01_navigation.jpg" alt={dict.step2Title} loading="lazy"><div class="num">2</div><h3>{dict.step2Title}</h3><p set:html={dict.step2Text}></p></article>
+<article class="how-card"><img class="how-img" src="/shot-02_charging_cinema.jpg" alt={dict.step3Title} loading="lazy"><div class="num">3</div><h3>{dict.step3Title}</h3><p set:html={dict.step3Text}></p></article>
+</div>
+<div class="how-shots">
+<h3>{dict.resultTitle}</h3>
+<div class="shots">
+<figure><img src="/shot-02_charging_cinema.jpg" alt={dict.resultShot1Caption} loading="lazy"><figcaption>{dict.resultShot1Caption}</figcaption></figure>
+<figure><img src="/shot-04_audio_control.jpg" alt={dict.resultShot2Caption} loading="lazy"><figcaption>{dict.resultShot2Caption}</figcaption></figure>
+</div>
+</div>
+<div class="note-box">
+<h3>{dict.noteTitle}</h3>
+<ul>
+<li set:html={dict.noteBullet1}></li>
+<li set:html={dict.noteBullet2}></li>
+<li set:html={dict.noteBullet3}></li>
+<li set:html={dict.noteBullet4}></li>
+<li set:html={dict.noteBullet5}></li>
+</ul>
+</div>
+</div>
+</section>
+<section class="block" id="guides" style="padding-top:12px">
+<div class="wrap">
+<div class="kicker">{dict.guidesKicker}</div>
+<h2 class="title" set:html={dict.guidesTitle}></h2>
+<p class="sub">{dict.guidesSub}</p>
+<div aria-label="Filter guides" class="filters" role="group">
+<button class="filter active" onclick="filterGuides('all',this)">{dict.filterAll}</button>
+<button class="filter" onclick="filterGuides('video',this)">{dict.filterVideo}</button>
+<button class="filter" onclick="filterGuides('everyday',this)">{dict.filterEveryday}</button>
+<button class="filter" onclick="filterGuides('customise',this)">{dict.filterCustomise}</button>
+<button class="filter" onclick="filterGuides('help',this)">{dict.filterHelp}</button>
+</div>
+<div class="guides">
+  {guides.map((g) => (
+    <a class="guide-card" id={`guide-${g.slug}`} href={guideHref(g.slug)} data-cat={g.data.category}>
+      <span class={`guide-cover cover-${g.slug}`}>
+        <span class="plat">{g.data.scenario}</span>
+        <span class="big">{g.data.cardTitle}</span>
+      </span>
+      <span class="guide-body">
+        {g.isNew && <span class="new-badge">{dict.newBadge}</span>}
+        <span class="meta-row">{g.data.meta.map((m) => (<span>{m}</span>))}</span>
+        <p>{g.data.cardDek}</p>
+        <span class="read-link">{dict.readGuide}</span>
+      </span>
+    </a>
+  ))}
+</div>
+<div class="show-more-wrap">
+  <button class="btn btn-ghost show-more" id="showMoreBtn" type="button" onclick="showMoreGuides()">{dict.showMore}</button>
+  <p class="guide-count" id="guideCount"></p>
+</div>
+<section class="block" id="pricing" style="padding-top:12px">
+<div class="wrap">
+<div class="kicker">{dict.pricingKicker}</div>
+<h2 class="title" set:html={dict.pricingTitle}></h2>
+<div class="two-col">
+<div class="panel">
+<h3 style="font-size:24px">{dict.freePanelTitle}</h3>
+<p style="color:var(--muted);margin:8px 0 0">{dict.freePanelText}</p>
+<div class="fact-grid">
+<div class="fact"><b>{dict.fact1Value}</b><span>{dict.fact1Label}</span></div>
+<div class="fact"><b>{dict.fact2Value}</b><span>{dict.fact2Label}</span></div>
+<div class="fact"><b>{dict.fact3Value}</b><span>{dict.fact3Label}</span></div>
+</div>
+<ul class="checklist"><li>{dict.freeCheck1}</li><li>{dict.freeCheck2}</li><li>{dict.freeCheck3}</li></ul>
+</div>
+<div class="panel" id="download">
+<h3 style="font-size:24px">{dict.tryPanelTitle}</h3>
+<p style="color:var(--muted);margin:8px 0 0" set:html={dict.tryPanelText}></p>
+<ul class="checklist">
+<li set:html={dict.tryCheck1}></li>
+<li set:html={dict.tryCheck2}></li>
+<li set:html={dict.tryCheck3}></li>
+</ul>
+<a aria-label={dict.appStoreAria} class="btn btn-apple" href={APP_STORE} rel="noopener" style="margin-top:auto;width:100%;justify-content:center" target="_blank"><svg aria-hidden="true" fill="currentColor" height="26" style="flex:none" viewbox="0 0 384 512" width="22"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path></svg><span><small>{dict.ctaDownloadSmall}</small><strong>{dict.ctaDownloadStrong}</strong></span></a>
+<p style="font-size:13px;color:var(--muted);text-align:center;margin:10px 0 0">{dict.searchHint}</p>
+</div>
+</div>
+</div>
+</section>
+<section class="block" id="faq" style="padding-top:12px">
+<div class="wrap">
+<div class="faq">
+<h2>{dict.faqTitle}</h2>
+{homeFaq(dict).map((f) => (
+<details>
+<summary>{f.q}</summary>
+<p>{f.a}</p>
+</details>
+))}
+</div>
+</div>
+</section>
+
+<script is:inline define:vars={{ guideCountTemplate: dict.guideCountTemplate, guideCountEmpty: dict.guideCountEmpty }}>
+var PAGE_SIZE = 9;
+var guideFilter = 'all';
+var guideVisible = PAGE_SIZE;
+function applyGuides(){
+  var shown = 0, total = 0;
+  document.querySelectorAll('.guide-card').forEach(function(card){
+    var matches = guideFilter === 'all' || card.getAttribute('data-cat') === guideFilter;
+    if(!matches){ card.classList.add('hidden-card'); return; }
+    total++;
+    if(shown < guideVisible){ card.classList.remove('hidden-card'); shown++; }
+    else { card.classList.add('hidden-card'); }
+  });
+  var btn = document.getElementById('showMoreBtn');
+  var count = document.getElementById('guideCount');
+  if(btn) btn.style.display = shown < total ? '' : 'none';
+  if(count) count.textContent = total ? (guideCountTemplate.replace('{shown}', String(shown)).replace('{total}', String(total))) : guideCountEmpty;
+}
+function filterGuides(cat, el){
+  document.querySelectorAll('.filter').forEach(function(f){ f.classList.remove('active'); });
+  if(el) el.classList.add('active');
+  guideFilter = cat;
+  guideVisible = PAGE_SIZE;
+  applyGuides();
+}
+function showMoreGuides(){
+  guideVisible += PAGE_SIZE;
+  applyGuides();
+}
+window.filterGuides = filterGuides;
+window.showMoreGuides = showMoreGuides;
+applyGuides();
+var RETURN_KEY = 'tmirror-return-guide';
+document.querySelectorAll('.guide-card').forEach(function(card){
+  card.addEventListener('click', function(){
+    try{ sessionStorage.setItem(RETURN_KEY, card.id.replace('guide-', '')); }catch(e){}
+  });
+});
+var returnSlug = null;
+try{ returnSlug = sessionStorage.getItem(RETURN_KEY); }catch(e){}
+var returnFlashed = false;
+function restoreGuidePosition(){
+  if(!returnSlug) return;
+  var card = document.getElementById('guide-' + returnSlug);
+  if(!card) return;
+  guideFilter = 'all';
+  guideVisible = 999;
+  document.querySelectorAll('.filter').forEach(function(f){ f.classList.remove('active'); });
+  var allBtn = document.querySelector('.filter');
+  if(allBtn) allBtn.classList.add('active');
+  applyGuides();
+  var rect = card.getBoundingClientRect();
+  if(rect.top >= 0 && rect.top < window.innerHeight) return;
+  var root = document.documentElement;
+  var prevBehavior = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  try{ history.scrollRestoration = 'manual'; }catch(e){}
+  var y = rect.top + window.pageYOffset - 76;
+  window.scrollTo(0, y < 0 ? 0 : y);
+  root.style.scrollBehavior = prevBehavior;
+  if(!returnFlashed){
+    returnFlashed = true;
+    card.classList.add('return-flash');
+    setTimeout(function(){ card.classList.remove('return-flash'); }, 2000);
+  }
+}
+function clearReturnSlug(){
+  try{ sessionStorage.removeItem(RETURN_KEY); }catch(e){}
+  returnSlug = null;
+  try{ history.scrollRestoration = 'auto'; }catch(e){}
+}
+window.addEventListener('pageshow', function(){
+  if(!returnSlug) return;
+  try{ history.replaceState(null, '', location.pathname + location.search); }catch(e){}
+  setTimeout(restoreGuidePosition, 80);
+  setTimeout(restoreGuidePosition, 700);
+  setTimeout(clearReturnSlug, 1200);
+});
+window.addEventListener('load', function(){
+  if(!returnSlug) return;
+  setTimeout(restoreGuidePosition, 150);
+});
+</script>
