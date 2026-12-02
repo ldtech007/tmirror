@@ -16,7 +16,7 @@ TMirror carries synced audio with the picture, but sound can be stopped in three
 
 ### Step 1: Check the audio toggle in the Tesla browser
 
-In the Tesla browser, open the control panel and check the audio toggle for mirrored sound. It can be off without the picture being affected.
+On the TMirror home screen, check it shows **Audio On** — tap it to toggle mirrored sound. In the Tesla browser, open the control panel and check the audio toggle there too. It can be off without the picture being affected.
 
 ### Step 2: Check your phone's volume
 
@@ -36,4 +36,4 @@ Usually the hotspot dropped, the phone locked, or you switched apps. Reconnect t
 
 ### Is there a mute button in TMirror?
 
-The audio toggle lives in the Tesla browser's control panel — toggle mirrored sound on or off there.
+Yes — the **Audio On** button on the TMirror home screen toggles mirrored sound, and the Tesla browser's control panel has its own audio toggle.
