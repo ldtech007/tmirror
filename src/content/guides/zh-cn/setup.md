@@ -1,39 +1,57 @@
 ---
-title: "首次设置：热点 + Start Mirroring"
-scenario: "设置 • 3 步"
+title: "首次设置：Personal Hotspot + Start Mirroring"
+scenario: "设置 • 5 步"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "整个设置就三步：开热点、点 Start Mirroring、打开地址。如果 Tesla 连不上热点，按下面的检查顺序走。"
+dek: "5 步连上 Tesla——大约 1 分钟。开热点、连 Tesla Wi-Fi、打开 Proxy、打开 https://tmirror.top，再点 Start Mirroring 并确认直播。"
 meta:
   - "⏱ 3 分钟"
+  - "5 步"
   - "从这里开始"
 cardTitle: "首次设置。"
-cardDek: "三步：开热点、点 Start Mirroring、打开地址。"
+cardDek: "5 步：开热点、连 Tesla Wi-Fi、打开 Proxy、tmirror.top、Start Broadcast。"
 updated: "2026-12-02"
 ---
 
-TMirror 的一切都回到这三步。一次做对了，其他指南都只是“照着做，然后播点东西”。
+TMirror 5 步就能连上，大约 1 分钟。免费计时只在正在投屏时才走——画面开始直播后才计时。
 
-### 步骤 1：打开 Personal Hotspot
+<img class="guide-shot" src="/how-home.jpg" alt="TMirror 主界面：Proxy 开关、Personal Hotspot Active，以及地址 https://tmirror.top" loading="lazy">
+<p class="caption-note">截图来自 TMirror App。</p>
 
-在 iPhone 上打开 **Personal Hotspot**，把 Tesla 连上这个热点。Tesla 和手机必须在**同一个**热点上——整个连接就靠这个。
+### 步骤 1：打开 iPhone 的 Personal Hotspot
 
-### 步骤 2：点 Start Mirroring
+打开 iPhone **设置 → Personal Hotspot**，开启 **“Allow Others to Join”**。
 
-打开 TMirror，点 **Start Mirroring**。App 会给你一个地址。
+### 步骤 2：连上 Tesla Wi-Fi，勾选保持连接
 
-### 步骤 3：在 Tesla 浏览器里打开地址
+把 Tesla 的 Wi-Fi 连到这个 iPhone 热点上，并勾选 **“Remain Connected in Drive”**，开车时才不会断线。这一步一定要做——没有它，一挂 D 挡 Wi-Fi 就断。
 
-在 Tesla 车载浏览器里打开 **App 上显示的地址**，照着原样输入。手机画面就出现在车机大屏上了。
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="连接教学步骤 1 和 2：打开 Personal Hotspot，再连上 Tesla Wi-Fi 并勾选 Remain Connected in Drive" loading="lazy">
 
-> 小提示：地址要一字不差地输入——错一个字符页面就打不开。如果 Tesla 根本连不上热点，检查：热点开了吗，Tesla 的 Wi-Fi 开了吗，Tesla 离手机够近吗，再把热点关掉重开试试。
+### 步骤 3：在 TMirror 里打开 Proxy 开关
+
+打开 TMirror 主界面上的 **Proxy** 开关——首次使用弹出 VPN 权限提示时点 **Allow**——等它显示 **“Proxy & Hotspot Ready”**。
+
+### 步骤 4：在 Tesla 浏览器里打开 https://tmirror.top
+
+在 Tesla 浏览器里输入 **https://tmirror.top**，点一下星形图标加进收藏，下次直接打开。这个地址永远不变。
+
+<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="连接教学步骤 3 和 4：打开 Proxy 开关，再在 Tesla 浏览器里打开 https://tmirror.top" loading="lazy">
+
+### 步骤 5：点 Start Mirroring 并确认直播
+
+点 **Start Mirroring**，再在 iOS 弹窗里点 **“Start Broadcast”**——确认 **Screen Broadcast** 下面选的是 **TMirror**。直播开始后，回到主屏幕，打开地图或任意视频 App。
+
+<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="连接教学步骤 5：点 Start Mirroring，再在 iOS Screen Broadcast 弹窗里点 Start Broadcast" loading="lazy">
+
+> 小提示：**本地直连串流——你的画面和声音不会经过任何云服务器。**如果 Tesla 页面打不开，检查 Tesla 是不是连上了这个 iPhone 热点，以及 **Proxy** 开关有没有开；如果一挂 D 挡就断线，检查 Tesla Wi-Fi 设置里的 **“Remain Connected in Drive”**。
 
 ## 常见问题
 
 ### Tesla 看不到我的热点，检查什么？
 
-按顺序检查：Personal Hotspot 开了；Tesla 的 Wi-Fi 开了；手机离车够近；重启热点；重启 TMirror 再点一次 Start Mirroring。
+按顺序检查：Personal Hotspot 已开，并允许 **“Allow Others to Join”**；Tesla 的 Wi-Fi 连上了这个热点；**“Remain Connected in Drive”** 已勾选；手机离车够近；把热点关掉重开，再试一次。
 
 ### 每次都要这么设置吗？
 
-是的——每次都要开热点、点 Start Mirroring、打开地址。做熟了不到一分钟。
+是的——做熟了 5 步大约一分钟就能完成，免费计时也只在正在投屏时才走。
