@@ -3,7 +3,7 @@ title: "Movies & streaming apps on the Tesla display"
 scenario: "Streaming • Parked"
 category: "video"
 pair: "iPhone → Tesla browser"
-dek: "Mirror a streaming app to the Tesla display while parked or charging — with an honest warning first: some services block playback, so test with a non-DRM video."
+dek: "Mirror a streaming app to the Tesla display while parked or charging. Honest warning first: some services block playback, so test with a non-DRM video."
 meta:
   - "⏱ 3 min read"
   - "Parked only"
