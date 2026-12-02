@@ -35,7 +35,7 @@ export const dict = {
   // Hero.
   heroIconAlt: "Ícono de la app TMirror",
   heroPill: "iPhone → navegador de Tesla • Sin dongle",
-  heroTitle: "TMirror",
+  heroTitle: "TMirror — refleja tu iPhone en el navegador de tu Tesla",
   heroAppStoreName: "App Store: “TMirror: Tesla Screen Mirror”",
   heroLead: "Duplica la pantalla de tu iPhone o iPad en el navegador integrado de tu Tesla para verla en una pantalla más grande. Mira videos mientras cargas y mantén la navegación en la pantalla grande mientras conduces.",
   heroCtaGuides: "Ver las guías ↓",
