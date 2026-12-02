@@ -18,11 +18,15 @@ Música e podcasts são o caso fácil do dia a dia: comece a reprodução no cel
 
 Ative o **Personal Hotspot** no seu iPhone e conecte o Tesla a ele.
 
-### Passo 2: Toque em Start Mirroring
+### Passo 2: Ligue o Proxy, abra tmirror.top
 
-Abra o TMirror e toque em **Start Mirroring**, depois abra o **endereço exibido no app** no navegador integrado do Tesla.
+No TMirror, ligue o botão **Proxy** até aparecer **“Proxy & Hotspot Ready”**. No navegador integrado do Tesla, abra **https://tmirror.top** e salve nos favoritos.
 
-### Passo 3: Toque música ou um podcast no celular
+### Passo 3: Toque em Start Mirroring e confirme
+
+Toque em **Start Mirroring** e depois toque em **“Start Broadcast”** no pop-up do iOS. A tela do seu celular aparece na tela do carro.
+
+### Passo 4: Toque música ou um podcast no celular
 
 Comece a reprodução no celular. O áudio toca junto com a tela espelhada — ajuste o áudio no painel de controle do navegador ou no volume do celular.
 
