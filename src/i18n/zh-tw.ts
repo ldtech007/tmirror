@@ -74,7 +74,7 @@ export const dict = {
   localStreamNote: "本機直連串流——你的畫面與聲音不會經過任何雲端伺服器。",
   resultTitle: "實際效果",
   resultShot1Caption: "充電電影院——停車時在 Tesla 顯示器上看影片。",
-  resultShot2Caption: "聲音控制——在瀏覽器面板切換鏡像聲音。",
+  resultShot2Caption: "聲音控制——主頁上的 Audio On 開關，一鍵開關鏡像聲音。",
   // Honest-limits note-box.
   noteTitle: "TMirror 能做什麼、不能做什麼——說清楚",
   noteBullet1: "影片、電影、串流與網頁瀏覽僅限<strong>停車或充電時</strong>使用。",
