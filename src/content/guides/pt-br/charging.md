@@ -18,13 +18,13 @@ Estacionado no carregador com tempo para passar? O TMirror transforma a tela do 
 
 Estacione o carro. Ative o **Personal Hotspot** no seu iPhone e conecte o Tesla a ele.
 
-### Passo 2: Toque em Start Mirroring
+### Passo 2: Ligue o Proxy, abra tmirror.top
 
-Abra o TMirror e toque em **Start Mirroring**. O app mostra um endereço para abrir.
+No TMirror, ligue o botão **Proxy** até aparecer **“Proxy & Hotspot Ready”**. No navegador integrado do Tesla, abra **https://tmirror.top** e salve nos favoritos para a próxima vez.
 
-### Passo 3: Abra o endereço no navegador do Tesla
+### Passo 3: Toque em Start Mirroring e confirme
 
-No navegador integrado do Tesla, abra o **endereço exibido no app**. A tela do seu celular aparece na tela do carro.
+Toque em **Start Mirroring** e depois toque em **“Start Broadcast”** no pop-up do iOS. A tela do seu celular aparece na tela do carro.
 
 ### Passo 4: Dê play em um vídeo no celular
 
