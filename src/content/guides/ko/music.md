@@ -18,11 +18,15 @@ updated: "2026-12-02"
 
 iPhone에서 **Personal Hotspot**을 켜고 Tesla를 연결하세요.
 
-### 단계 2: Start Mirroring 탭하기
+### 단계 2: Proxy를 켜고 tmirror.top 열기
 
-TMirror를 열고 **Start Mirroring**을 탭한 뒤, Tesla 내장 브라우저에서 **앱에 표시된 주소**를 여세요.
+TMirror에서 **Proxy** 스위치를 켜고 **“Proxy & Hotspot Ready”**가 표시될 때까지 기다리세요. Tesla 내장 브라우저에서 **https://tmirror.top**을 열고 북마크하세요.
 
-### 단계 3: 휴대폰에서 음악이나 팟캐스트 재생하기
+### 단계 3: Start Mirroring을 탭하고 확인하기
+
+**Start Mirroring**을 탭한 뒤 iOS 팝업에서 **“Start Broadcast”**를 탭하세요. 휴대폰 화면이 차량 디스플레이에 나타납니다.
+
+### 단계 4: 휴대폰에서 음악이나 팟캐스트 재생하기
 
 휴대폰에서 재생을 시작하세요. 미러링된 화면과 함께 오디오가 재생됩니다. 소리는 브라우저 컨트롤 패널이나 휴대폰 볼륨으로 조절하세요.
 
