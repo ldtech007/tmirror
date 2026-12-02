@@ -73,7 +73,7 @@ export const dict = {
   localStreamNote: "Direktes Streaming im lokalen Netzwerk – dein Bildschirm und dein Ton laufen über keinen Cloud-Server.",
   resultTitle: "Sieh es in Aktion",
   resultShot1Caption: "Ladekino – Video auf dem Tesla-Display während des Parkens.",
-  resultShot2Caption: "Audiosteuerung – gespiegelten Ton über das Browser-Panel umschalten.",
+  resultShot2Caption: "Audiosteuerung – der Audio-On-Schalter auf dem Startbildschirm schaltet den gespiegelten Ton um.",
   // Honest-limits note-box.
   noteTitle: "Was TMirror kann und was nicht – ganz ehrlich",
   noteBullet1: "Videos, Filme, Streaming und Websurfen sind nur für <strong>geparkt oder beim Laden</strong> gedacht.",
