@@ -1,5 +1,5 @@
 ---
-title: "TMirror vs FluxCast : quelle app de miroir Tesla choisir ?"
+title: "TMirror vs FluxCast : quelle app choisir ?"
 scenario: "Comparaison • FluxCast"
 category: "help"
 pair: "iPhone → navigateur Tesla"
