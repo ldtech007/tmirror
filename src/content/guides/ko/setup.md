@@ -1,5 +1,5 @@
 ---
-title: "첫 설정: 핫스팟 + Start Mirroring"
+title: "iPhone을 Tesla에 5단계로 미러링"
 scenario: "설정 • 5단계"
 category: "help"
 pair: "iPhone → Tesla browser"
@@ -14,6 +14,8 @@ updated: "2026-12-02"
 ---
 
 TMirror 연결은 다섯 단계, 약 1분이면 됩니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다 — 화면이 라이브가 된 뒤에야 카운트가 시작됩니다.
+
+CarPlay를 찾고 계신가요? Tesla는 CarPlay를 지원하지 않습니다 — [CarPlay 대안 페이지](/ko/guides/carplay/)를 확인하세요.
 
 <img class="guide-shot" src="/how-home.jpg" alt="TMirror 홈 화면: Proxy 스위치, Personal Hotspot Active, 주소 https://tmirror.top" loading="lazy">
 <p class="caption-note">TMirror 앱 스크린샷.</p>
