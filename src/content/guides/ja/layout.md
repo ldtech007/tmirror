@@ -16,7 +16,7 @@ updated: "2026-12-02"
 
 ### ステップ 1: ミラーリングを開始する
 
-**Personal Hotspot** をオンにして Tesla を接続し、TMirror を開いて **Start Mirroring** をタップして、Tesla ブラウザで **アプリに表示されたアドレス**を開きます。
+5 つの設定ステップに従います。**Personal Hotspot** をオンにし、Tesla Wi-Fi に接続し、**Proxy** スイッチをオンにし、Tesla ブラウザで **https://tmirror.top** を開き、**Start Mirroring** をタップして **「Start Broadcast」** をタップします。
 
 ### ステップ 2: 位置とフィットを調整する
 
