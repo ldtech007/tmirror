@@ -22,11 +22,13 @@ TMirror verbindet sich in fünf Schritten und braucht etwa 1 Minute. Der kostenl
 
 Gehe auf dem iPhone zu **Einstellungen → Personal Hotspot** und schalte **"Allow Others to Join"** ein.
 
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="Schritt 1: Personal Hotspot einschalten und anderen erlauben beizutreten" loading="lazy">
+
 ### Schritt 2: Tesla-WLAN verbinden & Verbunden-bleiben prüfen
 
 Verbinde das WLAN deines Teslas mit diesem iPhone-Hotspot und aktiviere **"Remain Connected in Drive"**, damit die Verbindung während der Fahrt nicht abbricht. Das ist ein Muss – ohne diese Einstellung bricht das WLAN ab, sobald du auf Drive schaltest.
 
-<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="So geht's, Schritte 1 und 2: Personal Hotspot einschalten, dann Tesla-WLAN verbinden und Remain Connected in Drive aktivieren" loading="lazy">
+<img class="guide-shot" src="/how-connect-2-tesla-wifi.jpg" alt="Schritt 2: Tesla-WLAN verbinden und Remain Connected in Drive aktivieren" loading="lazy">
 
 ### Schritt 3: Proxy-Schalter in TMirror einschalten
 
