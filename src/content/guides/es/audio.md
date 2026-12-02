@@ -16,7 +16,7 @@ TMirror lleva audio sincronizado con la imagen, pero el sonido puede detenerse e
 
 ### Paso 1: Revisa el interruptor de audio en el navegador de Tesla
 
-En el navegador de Tesla, abre el panel de control y revisa el interruptor de audio del sonido duplicado. Puede estar apagado sin que la imagen se vea afectada.
+En la pantalla principal de TMirror, revisa que muestre **Audio On**: tócalo para activar o desactivar el sonido duplicado. En el navegador de Tesla, abre el panel de control y revisa también el interruptor de audio ahí. Puede estar apagado sin que la imagen se vea afectada.
 
 ### Paso 2: Revisa el volumen de tu teléfono
 
@@ -36,4 +36,4 @@ Normalmente se cayó el hotspot, el teléfono se bloqueó o cambiaste de app. Vu
 
 ### ¿Hay un botón de silencio en TMirror?
 
-El interruptor de audio está en el panel de control del navegador de Tesla: activa o desactiva ahí el sonido duplicado.
+Sí: el botón **Audio On** de la pantalla principal de TMirror activa o desactiva el sonido duplicado, y el panel de control del navegador de Tesla tiene su propio interruptor de audio.
