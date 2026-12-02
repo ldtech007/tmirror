@@ -1,39 +1,57 @@
 ---
 title: "첫 설정: 핫스팟 + Start Mirroring"
-scenario: "설정 • 3단계"
+scenario: "설정 • 5단계"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "설정은 세 단계뿐입니다. 핫스팟, Start Mirroring, 주소 열기. Tesla가 핫스팟에 연결되지 않으면 아래 확인 사항을 따라가세요."
+dek: "다섯 단계로 Tesla에 연결 — 약 1분. 핫스팟, Tesla Wi-Fi, Proxy 켜기, https://tmirror.top 열기, 그리고 Start Mirroring과 브로드캐스트 확인."
 meta:
   - "⏱ 3분 읽기"
+  - "5단계"
   - "여기서 시작"
 cardTitle: "첫 설정."
-cardDek: "세 단계: 핫스팟, Start Mirroring, 주소 열기."
+cardDek: "다섯 단계: 핫스팟, Tesla Wi-Fi, Proxy 켜기, tmirror.top, Start Broadcast."
 updated: "2026-12-02"
 ---
 
-TMirror의 모든 것은 세 단계로 귀결됩니다. 이 세 단계를 한 번 제대로 해 두면 다른 모든 가이드는 그저 "똑같이 한 뒤, 무언가를 재생한다"는 내용일 뿐입니다.
+TMirror 연결은 다섯 단계, 약 1분이면 됩니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다 — 화면이 라이브가 된 뒤에야 카운트가 시작됩니다.
 
-### 단계 1: Personal Hotspot 켜기
+<img class="guide-shot" src="/how-home.jpg" alt="TMirror 홈 화면: Proxy 스위치, Personal Hotspot Active, 주소 https://tmirror.top" loading="lazy">
+<p class="caption-note">TMirror 앱 스크린샷.</p>
 
-iPhone에서 **Personal Hotspot**을 켜고 Tesla를 연결하세요. Tesla와 휴대폰이 **같은** 핫스팟에 있어야 합니다 — 연결의 전부입니다.
+### 단계 1: iPhone Personal Hotspot 켜기
 
-### 단계 2: Start Mirroring 탭하기
+iPhone의 **설정 → Personal Hotspot**에서 **“Allow Others to Join”**을 켜세요.
 
-TMirror를 열고 **Start Mirroring**을 탭하세요. 앱에 주소가 표시됩니다.
+### 단계 2: Tesla Wi-Fi 연결 및 연결 유지 확인
 
-### 단계 3: Tesla 브라우저에서 주소 열기
+Tesla의 Wi-Fi를 이 iPhone 핫스팟에 연결하고, 운전 중에 끊기지 않도록 **“Remain Connected in Drive”**를 체크하세요. 이건 필수입니다 — 없으면 Drive로 변속할 때 Wi-Fi가 끊깁니다.
 
-Tesla 내장 브라우저에서 **앱에 표시된 주소**를 적힌 대로 정확히 여세요. 휴대폰 화면이 차량 디스플레이에 나타납니다.
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="연결 방법 1단계와 2단계: Personal Hotspot을 켜고 Tesla Wi-Fi에 연결한 뒤 Remain Connected in Drive를 체크하기" loading="lazy">
 
-> 알아두면 좋아요: 주소는 정확히 입력하세요. 한 글자만 틀려도 페이지가 로드되지 않습니다. Tesla가 핫스팟에 아예 연결되지 않는다면 확인하세요. 핫스팟이 켜져 있는지, Tesla의 Wi-Fi가 켜져 있는지, Tesla가 휴대폰 가까이에 있는지 확인하고, 핫스팟을 껐다가 다시 켜 보세요.
+### 단계 3: TMirror에서 Proxy 스위치 켜기
+
+TMirror 홈 화면의 **Proxy** 스위치를 켜세요. 처음 사용할 때 VPN 권한을 묻는 메시지가 나오면 **Allow**를 탭하고, **“Proxy & Hotspot Ready”**가 표시될 때까지 기다리세요.
+
+### 단계 4: Tesla 브라우저에서 https://tmirror.top 열기
+
+Tesla 브라우저에 **https://tmirror.top**을 입력하고, 다음에 바로 열 수 있도록 별 아이콘을 탭해 북마크하세요. 주소는 항상 같고 절대 바뀌지 않습니다.
+
+<img class="guide-shot" src="/how-connect-2-proxy-address.jpg" alt="연결 방법 3단계와 4단계: Proxy 스위치를 켜고 Tesla 브라우저에서 https://tmirror.top 열기" loading="lazy">
+
+### 단계 5: Start Mirroring을 탭하고 브로드캐스트 확인하기
+
+**Start Mirroring**을 탭한 뒤 iOS 팝업에서 **“Start Broadcast”**를 탭하세요. **Screen Broadcast** 아래에서 **TMirror**이 선택되어 있는지 확인하세요. 라이브가 되면 홈으로 돌아가 지도나 영상 앱을 여세요.
+
+<img class="guide-shot" src="/how-connect-3-broadcast.jpg" alt="연결 방법 5단계: Start Mirroring을 탭한 뒤 iOS Screen Broadcast 팝업에서 Start Broadcast 탭하기" loading="lazy">
+
+> 알아두면 좋아요: **로컬 네트워크 직접 스트리밍 — 화면과 오디오가 클라우드 서버를 전혀 거치지 않습니다.** Tesla 페이지가 로드되지 않으면 Tesla가 이 iPhone 핫스팟에 연결되어 있는지, **Proxy** 스위치가 켜져 있는지 확인하세요. Drive로 변속할 때 끊긴다면 Tesla Wi-Fi 설정에서 **“Remain Connected in Drive”**를 확인하세요.
 
 ## 자주 묻는 질문
 
 ### Tesla가 제 핫스팟을 찾지 못합니다. 무엇을 확인해야 하나요?
 
-순서대로 확인하세요. Personal Hotspot이 켜져 있는지, Tesla의 Wi-Fi가 켜져 있는지, 휴대폰이 차량 가까이에 있는지 확인하고, 핫스팟을 다시 시작하고, TMirror를 다시 시작한 뒤 Start Mirroring을 다시 탭하세요.
+순서대로 확인하세요. Personal Hotspot이 켜져 있고 **“Allow Others to Join”**이 켜져 있는지, Tesla의 Wi-Fi가 그 핫스팟에 연결되어 있는지, **“Remain Connected in Drive”**가 체크되어 있는지, 휴대폰이 차량 가까이에 있는지 확인하고, 핫스팟을 다시 시작한 뒤 다시 시도하세요.
 
 ### 매번 이렇게 해야 하나요?
 
-네 — 핫스팟, Start Mirroring, 주소 열기를 매 세션마다 해야 합니다. 한 번 해 보면 1분도 걸리지 않습니다.
+네 — 다섯 단계는 한 번 해 보면 1분 정도면 됩니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다.
