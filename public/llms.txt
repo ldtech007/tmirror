@@ -64,7 +64,8 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 - View maps on the big screen: https://tmirror.ldtiger.com/guides/maps/
 - Music & podcasts in the car: https://tmirror.ldtiger.com/guides/music/
 - Browse the web on the Tesla display: https://tmirror.ldtiger.com/guides/browsing/
-- First setup: hotspot + Start Mirroring: https://tmirror.ldtiger.com/guides/setup/
+- Mirror your iPhone to Tesla in 5 steps: https://tmirror.ldtiger.com/guides/setup/
+- Tesla has no CarPlay — mirror your iPhone instead: https://tmirror.ldtiger.com/guides/carplay/
 - No sound? Check the audio toggle: https://tmirror.ldtiger.com/guides/audio/
 - Address won't open / won't connect: https://tmirror.ldtiger.com/guides/troubleshooting/
 - Adjust layout & the on-screen clock: https://tmirror.ldtiger.com/guides/layout/
