@@ -1,0 +1,77 @@
+# TMirror
+
+> TMirror is an iPhone and iPad app that mirrors your phone's screen to your Tesla's built-in browser for a bigger-screen experience. It casts wirelessly over your phone's Personal Hotspot — no extra receiver app, dongle, or hardware required.
+
+- Website: https://tmirror.ldtiger.com/
+- App Store: https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782
+- Developer: Liudahu Technology (Shenzhen) Co., Ltd.
+- Category: Entertainment, Utilities. Age rating: 4+. Size: 25.4 MB. Current version: 1.6 (released 2026-12-01; first released 2026-06-29).
+
+## What it does
+
+- Mirrors your iPhone or iPad screen into the Tesla browser — watch videos, view maps, browse the web, and hear synced audio on the vehicle display.
+- Wireless Screen Mirroring over a local connection (your phone's Personal Hotspot).
+- Synced Audio Control: toggle mirrored sound on or off from the browser control panel.
+- Flexible Screen Layout: adjust picture position and fit.
+- On-Screen Clock (new in 1.6): a localized clock beside the mirrored view when space allows; tap to hide anytime.
+
+## How to use
+
+1. Enable Personal Hotspot on your iPhone and connect your Tesla to it.
+2. Open TMirror and tap Start Mirroring.
+3. Open the address shown in the app in your Tesla's built-in browser.
+
+## When to use it — split by use case
+
+- Videos, movies, streaming and web browsing: parked or charging only.
+- Navigation and maps mirroring: can be used while driving.
+- Always follow local traffic laws. Do not touch the phone or the Tesla browser while driving.
+
+## Honest limits
+
+- TMirror is not CarPlay or Android Auto, and not a Tesla native app — it mirrors your phone into the Tesla browser.
+- Playback and audio availability vary by content and browser support. Protected (DRM) content may not play.
+- Mirroring shows whatever is on the phone; if the phone locks or the hotspot drops, the picture goes with it.
+
+## Pricing
+
+- Free to download. No subscription, no trial.
+
+## Requirements
+
+- iPhone or iPad with iOS 16.0 or later.
+- The Tesla must be connected to the phone's Personal Hotspot.
+
+## Availability
+
+- US App Store only. TMirror is not listed in the mainland China App Store.
+
+## Languages
+
+The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), German (/de/), French (/fr/), Portuguese (/pt-br/), Traditional Chinese (/zh-tw/), Simplified Chinese (/zh-cn/, aimed at overseas Chinese users).
+
+## Guides
+
+- Watch videos while charging: https://tmirror.ldtiger.com/guides/charging/
+- Watch YouTube on the Tesla screen: https://tmirror.ldtiger.com/guides/youtube/
+- Movies & streaming apps on the Tesla display: https://tmirror.ldtiger.com/guides/streaming/
+- View maps on the big screen: https://tmirror.ldtiger.com/guides/maps/
+- Music & podcasts in the car: https://tmirror.ldtiger.com/guides/music/
+- Browse the web on the Tesla display: https://tmirror.ldtiger.com/guides/browsing/
+- First setup: hotspot + Start Mirroring: https://tmirror.ldtiger.com/guides/setup/
+- No sound? Check the audio toggle: https://tmirror.ldtiger.com/guides/audio/
+- Address won't open / won't connect: https://tmirror.ldtiger.com/guides/troubleshooting/
+- Adjust layout & the on-screen clock: https://tmirror.ldtiger.com/guides/layout/
+
+## Frequently asked questions
+
+- Is TMirror really free? Yes. TMirror is free to download from the App Store. There is no subscription and no trial.
+- Do I need a dongle or extra hardware? No. TMirror mirrors over your phone's Personal Hotspot — no receiver app, dongle, or extra hardware.
+- Can I watch videos while driving? No. Videos, movies, streaming and web browsing are for parked or charging only.
+- Can I use navigation while driving? Yes — navigation and maps can be mirrored to the Tesla browser while driving. Set everything up before you drive off, and do not touch your phone or the browser while driving.
+- Why won't some videos or apps play? Playback and audio availability vary by content and browser support. Protected (DRM) content may not play at all in a browser — try a video that is not DRM-protected first.
+- Which iPhone do I need — and is TMirror in China? TMirror needs iOS 16.0 or later on iPhone or iPad. It is in the US App Store only and is not listed in the mainland China App Store.
+
+## Full documentation
+
+- The full text of all guides: https://tmirror.ldtiger.com/llms-full.txt
