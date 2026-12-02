@@ -18,13 +18,13 @@ Garé à une borne avec du temps devant vous ? TMirror transforme l'écran de la
 
 Garez la voiture. Activez le **Personal Hotspot** sur votre iPhone et connectez votre Tesla à celui-ci.
 
-### Étape 2 : Touchez Start Mirroring
+### Étape 2 : Activez Proxy, ouvrez tmirror.top
 
-Ouvrez TMirror et touchez **Start Mirroring**. L'app vous indique une adresse à ouvrir.
+Dans TMirror, activez l'interrupteur **Proxy** jusqu'à ce qu'il affiche **« Proxy & Hotspot Ready »**. Dans le navigateur intégré de la Tesla, ouvrez **https://tmirror.top** et ajoutez-le aux favoris pour la prochaine fois.
 
-### Étape 3 : Ouvrez l'adresse dans le navigateur de la Tesla
+### Étape 3 : Touchez Start Mirroring et confirmez
 
-Dans le navigateur intégré de la Tesla, ouvrez l'**adresse affichée dans l'app**. L'écran de votre téléphone apparaît sur l'écran du véhicule.
+Touchez **Start Mirroring**, puis touchez **« Start Broadcast »** dans la fenêtre contextuelle iOS. L'écran de votre téléphone apparaît sur l'écran du véhicule.
 
 ### Étape 4 : Lancez une vidéo sur votre téléphone
 
