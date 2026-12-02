@@ -1,0 +1,136 @@
+// TMirror 內容站繁體中文（zh-TW）字串。
+//
+// 由 src/i18n/en.ts 翻譯而來，只翻譯 VALUES——鍵、結構、匯出形式與英文版完全一致。
+//
+// 保持原樣、不翻譯：TMirror、Tesla、Start Mirroring、Personal Hotspot、
+// App Store、iOS 16.0+、Free、tmirror.ldtiger.com，以及 <strong> / <br/> 標籤和
+// guideCountTemplate 裡的 {shown} / {total} 佔位符。
+//
+// 用法區分（2026-12-02 使用者更正）：
+// - 影片、電影、串流、網頁瀏覽：僅限停車或充電時。
+// - 導航、地圖鏡像：開車時也可以使用。
+// - 一律遵守當地交通法規，開車時不要碰手機或 Tesla 瀏覽器。
+
+export const dict = {
+  // Page defaults (Layout falls back to these when a page passes no title).
+  defaultTitle: "TMirror - Tesla Screen Mirror",
+  defaultDescription: "把 iPhone 或 iPad 的畫面鏡像到 Tesla 內建瀏覽器——充電時看影片，開車時用導航。不用傳輸器，不用額外硬體，Free。",
+  // Header nav + footer.
+  navLogoAlt: "TMirror App 圖示",
+  navGuides: "指南",
+  navHow: "使用方式",
+  navPricing: "Free",
+  navGetApp: "下載 App",
+  footerTagline: "TMirror - Tesla Screen Mirror • 把 iPhone 鏡像到 Tesla • tmirror.ldtiger.com",
+  footerDownload: "在 App Store 下載",
+  footerPrivacy: "隱私權政策",
+  footerTerms: "服務條款",
+  // App Store buttons (hero, pricing panel, guide CTA) share these two.
+  appStoreAria: "在 App Store 下載 TMirror",
+  ctaDownloadSmall: "在",
+  ctaDownloadStrong: "App Store 下載",
+  // Hero.
+  heroIconAlt: "TMirror App 圖示",
+  heroPill: "iPhone → Tesla 瀏覽器 • 不用傳輸器",
+  heroTitle: "TMirror",
+  heroAppStoreName: "App Store: “TMirror: Tesla Screen Mirror”",
+  heroLead: "把 iPhone 或 iPad 的畫面鏡像到 Tesla 內建瀏覽器，大螢幕體驗更好。充電時看影片，開車時把導航留在大螢幕上。",
+  heroCtaGuides: "查看指南 ↓",
+  heroMetaFree: "Free",
+  heroMetaIos: "iOS 16.0+",
+  heroMetaHotspot: "僅限 Personal Hotspot",
+  heroMetaDriving: "開車時看地圖",
+  parkedNoteBefore: "影片、電影與網頁瀏覽僅限",
+  parkedNoteStrong: "停車或充電時",
+  parkedNoteAfter: "使用。導航與地圖開車時也可以鏡像——請遵守當地交通法規，開車時不要碰手機或 Tesla 瀏覽器。",
+  // Hero visual: phone + Tesla browser mock built from the real screenshots.
+  demoAriaLabel: "TMirror 示範，根據 App Store 截圖還原：手機鏡像到 Tesla 瀏覽器",
+  demoShotCap: "手機上的畫面，出現在 Tesla 顯示器上——透過 Personal Hotspot。",
+  demoStep1Title: "開啟 Personal Hotspot",
+  demoStep1Text: "在 iPhone 上開啟 Personal Hotspot，並讓 Tesla 連上它。",
+  demoStep2Title: "Start Mirroring",
+  demoStep2Text: "開啟 TMirror，點一下 Start Mirroring。",
+  demoStep3Title: "開啟該網址",
+  demoStep3Text: "在 Tesla 內建瀏覽器中，開啟 App 內顯示的網址。",
+  demoCaptionNote: "根據 TMirror 的 App Store 截圖還原：手機透過 Personal Hotspot 鏡像到 Tesla 瀏覽器——不用接收端 App、不用傳輸器、不用額外硬體。",
+  // How it works.
+  howKicker: "使用方式",
+  howTitle: "三個步驟。<br/>然後就上大螢幕了。",
+  howSub: "TMirror 透過本機連線——手機的 Personal Hotspot——無線投放畫面。不用額外接收端 App、傳輸器或硬體。",
+  step1Title: "開啟 Personal Hotspot",
+  step1Text: "在 iPhone 上開啟 <strong>Personal Hotspot</strong>，讓 Tesla 連上它——也就是手機建立的 Personal Hotspot。",
+  step2Title: "點一下 Start Mirroring",
+  step2Text: "開啟 TMirror，點一下 <strong>“Start Mirroring”</strong>。App 會顯示一個網址，請在 Tesla 瀏覽器中開啟它。",
+  step3Title: "在 Tesla 瀏覽器中開啟該網址",
+  step3Text: "在 Tesla 內建瀏覽器中，開啟 <strong>App 內顯示的網址</strong>。手機畫面就會出現在車內顯示器上，並同步播放聲音。",
+  resultTitle: "實際效果",
+  resultShot1Caption: "充電電影院——停車時在 Tesla 顯示器上看影片。",
+  resultShot2Caption: "聲音控制——在瀏覽器面板切換鏡像聲音。",
+  // Honest-limits note-box.
+  noteTitle: "TMirror 能做什麼、不能做什麼——說清楚",
+  noteBullet1: "影片、電影、串流與網頁瀏覽僅限<strong>停車或充電時</strong>使用。",
+  noteBullet2: "<strong>導航與地圖開車時也可以鏡像</strong>——但開車時不要碰手機或 Tesla 瀏覽器，並遵守當地交通法規。",
+  noteBullet3: "TMirror <strong>不是 CarPlay 或 Android Auto</strong>，也不是 Tesla 原生 App——它只是把手機畫面鏡像到 Tesla 瀏覽器。",
+  noteBullet4: "<strong>受保護（DRM）的內容可能無法播放</strong>——播放與聲音是否可用，依內容與瀏覽器支援而定。",
+  noteBullet5: "鏡像顯示的是<strong>手機上的所有內容</strong>——Tesla 瀏覽器只是顯示器。手機一鎖定或 Personal Hotspot 一斷線，畫面就跟著消失。",
+  // Guides section.
+  guidesKicker: "使用指南",
+  guidesTitle: "指南，照你<br/>實際的用法寫",
+  guidesSub: "充電電影院、YouTube、串流、地圖、音樂、瀏覽，用的都是同樣的三個步驟——開啟 Personal Hotspot、點 Start Mirroring、開啟網址。其他指南則說明聲音、版面配置、螢幕時鐘，以及連不上時該檢查什麼。",
+  filterAll: "全部指南",
+  filterVideo: "影片",
+  filterEveryday: "日常",
+  filterCustomise: "自訂",
+  filterHelp: "協助",
+  showMore: "顯示更多指南",
+  guideCountTemplate: "共 {total} 篇指南，顯示 {shown} 篇",
+  guideCountEmpty: "這個分類還沒有指南。",
+  newBadge: "新",
+  readGuide: "閱讀指南 →",
+  // Free section — TMirror has no subscription, no trial, no paywall.
+  pricingKicker: "Free",
+  pricingTitle: "Free。<br/>沒有訂閱。",
+  freePanelTitle: "你能得到什麼",
+  freePanelText: "TMirror 可在 App Store Free 下載，沒有訂閱、沒有試用——整個 App 都是 Free 的。",
+  fact1Value: "Free",
+  fact1Label: "下載——沒有訂閱、沒有試用",
+  fact2Value: "無傳輸器",
+  fact2Label: "不用接收端 App、不用額外硬體——僅需 Personal Hotspot",
+  fact3Value: "iOS 16.0+",
+  fact3Label: "iPhone 或 iPad，v1.6，25.4 MB",
+  freeCheck1: "無線鏡像到 Tesla 瀏覽器",
+  freeCheck2: "在瀏覽器面板同步控制聲音",
+  freeCheck3: "可調整版面配置與螢幕時鐘（v1.6 新增）",
+  tryPanelTitle: "下載 TMirror",
+  tryPanelText: "需要 iOS 16.0 或以上版本。Free——在 App Store 搜尋 “TMirror: Tesla Screen Mirror”，或點一下下方按鈕。",
+  tryCheck1: "<strong>Free</strong>——沒有訂閱、沒有試用",
+  tryCheck2: "透過手機的 <strong>Personal Hotspot</strong> 連線",
+  tryCheck3: "影片在<strong>停車或充電時</strong>看；開車時看地圖",
+  searchHint: "在 App Store 搜尋 “TMirror: Tesla Screen Mirror” • tmirror.ldtiger.com",
+  // Guide page.
+  guideBack: "← 所有指南",
+  wechatTipTitle: "請在 Safari 中開啟以下載",
+  wechatTipText: "微信無法開啟 App Store。點一下右上角的 ···，再點「在 Safari 中開啟」，然後點下載。",
+  wechatTipClose: "知道了",
+  guideCtaTitle: "下次充電時試試看",
+  guideCtaText: "Free • iOS 16.0+ • 無傳輸器",
+  guideKeepReading: "繼續閱讀",
+  // Homepage FAQ.
+  faqTitle: "常見問題",
+  faqQ1: "TMirror 真的免費嗎？",
+  faqA1: "是的。TMirror 可在 App Store Free 下載，沒有訂閱、沒有試用。",
+  faqQ2: "我需要傳輸器或額外硬體嗎？",
+  faqA2: "不用。TMirror 透過手機的 Personal Hotspot 鏡像——不用接收端 App、不用傳輸器、不用額外硬體。Tesla 連上 Personal Hotspot 後，在 Tesla 瀏覽器中開啟 App 內顯示的網址即可。",
+  faqQ3: "開車時可以看影片嗎？",
+  faqA3: "不行。影片、電影、串流與網頁瀏覽僅限停車或充電時使用。開車時絕對不要看影片。",
+  faqQ4: "開車時可以使用導航嗎？",
+  faqA4: "可以——導航與地圖開車時可以鏡像到 Tesla 瀏覽器。開車前先全部設定好，開車時不要碰手機或瀏覽器，並遵守當地交通法規。",
+  faqQ5: "為什麼有些影片或 App 無法播放？",
+  faqA5: "播放與聲音是否可用，依內容與瀏覽器支援而定。受保護（DRM）的內容在瀏覽器中可能完全無法播放——請先試一部沒有 DRM 保護的影片，確認連線正常。",
+  faqQ6: "需要哪一款 iPhone——TMirror 在中國有上架嗎？",
+  faqA6: "TMirror 需要 iPhone 或 iPad 搭載 iOS 16.0 或以上版本。僅在美國 App Store 上架，中國大陸 App Store 沒有上架。",
+};
+
+export type Dict = typeof dict;
+
+export default dict;
