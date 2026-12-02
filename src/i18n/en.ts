@@ -1,0 +1,136 @@
+// English strings for the TMirror content site (the source language).
+// Same structure as the Astro + Markdown site this was cloned from, re-skinned.
+// Product terms stay EXACTLY as-is in every language: TMirror, Tesla,
+// Start Mirroring, Personal Hotspot, App Store, iOS 16.0+, Free.
+//
+// Use-case split (user correction, 2026-12-02 — overrides the App Store's
+// blanket parked-only line, which covers video only):
+// - Videos / movies / streaming / web browsing: parked or charging only.
+// - Navigation / maps mirroring: can be used while driving.
+// - Always: follow local traffic laws, do not touch the phone or the
+//   Tesla browser while driving.
+
+export const dict = {
+  // Page defaults (Layout falls back to these when a page passes no title).
+  defaultTitle: "TMirror - Tesla Screen Mirror",
+  defaultDescription: "Mirror your iPhone or iPad to your Tesla's built-in browser — videos while charging, navigation while driving. No dongle, no extra hardware. Free.",
+  // Header nav + footer.
+  navLogoAlt: "TMirror app icon",
+  navGuides: "Guides",
+  navHow: "How it works",
+  navPricing: "Free",
+  navGetApp: "Get the app",
+  footerTagline: "TMirror - Tesla Screen Mirror • Mirror iPhone to Tesla • tmirror.ldtiger.com",
+  footerDownload: "Download on the App Store",
+  footerPrivacy: "Privacy Policy",
+  footerTerms: "Terms of Service",
+  // App Store buttons (hero, pricing panel, guide CTA) share these two.
+  appStoreAria: "Download TMirror on the App Store",
+  ctaDownloadSmall: "Download on the",
+  ctaDownloadStrong: "App Store",
+  // Hero.
+  heroIconAlt: "TMirror app icon",
+  heroPill: "iPhone → Tesla browser • No dongle",
+  heroTitle: "TMirror",
+  heroAppStoreName: "App Store: “TMirror: Tesla Screen Mirror”",
+  heroLead: "Mirror your iPhone or iPad screen to your Tesla's built-in browser for a bigger-screen experience. Watch videos while charging, keep navigation on the big screen while driving.",
+  heroCtaGuides: "See the guides ↓",
+  heroMetaFree: "Free",
+  heroMetaIos: "iOS 16.0+",
+  heroMetaHotspot: "Personal Hotspot only",
+  heroMetaDriving: "Maps while driving",
+  parkedNoteBefore: "Videos, movies and web browsing are for ",
+  parkedNoteStrong: "parked or charging only",
+  parkedNoteAfter: ". Navigation and maps can be mirrored while driving — follow local traffic laws and do not touch your phone or the Tesla browser while driving.",
+  // Hero visual: phone + Tesla browser mock built from the real screenshots.
+  demoAriaLabel: "TMirror demo recreated from the App Store screenshots: phone mirroring to the Tesla browser",
+  demoShotCap: "Your phone's screen, on the Tesla display — via Personal Hotspot.",
+  demoStep1Title: "Hotspot on",
+  demoStep1Text: "Enable Personal Hotspot on your iPhone and connect your Tesla to it.",
+  demoStep2Title: "Start Mirroring",
+  demoStep2Text: "Open TMirror and tap Start Mirroring.",
+  demoStep3Title: "Open the address",
+  demoStep3Text: "Open the address shown in the app in your Tesla's built-in browser.",
+  demoCaptionNote: "Recreated from TMirror's App Store screenshots: the phone mirrors over Personal Hotspot into the Tesla browser — no receiver app, dongle, or extra hardware.",
+  // How it works.
+  howKicker: "How it works",
+  howTitle: "Three steps.<br/>Then it's on the big screen.",
+  howSub: "TMirror casts your screen wirelessly over a local connection — your phone's Personal Hotspot. No extra receiver app, dongle, or hardware required.",
+  step1Title: "Enable Personal Hotspot",
+  step1Text: "Turn on <strong>Personal Hotspot</strong> on your iPhone and connect your Tesla to it — the same hotspot your phone creates.",
+  step2Title: "Tap Start Mirroring",
+  step2Text: "Open TMirror and tap <strong>“Start Mirroring”</strong>. The app shows you an address to open in the Tesla browser.",
+  step3Title: "Open the address in the Tesla browser",
+  step3Text: "In your Tesla's built-in browser, open the <strong>address shown in the app</strong>. Your phone's screen appears on the vehicle display, with synced audio.",
+  resultTitle: "See it in action",
+  resultShot1Caption: "Charging cinema — video on the Tesla display while parked.",
+  resultShot2Caption: "Audio control — toggle mirrored sound from the browser panel.",
+  // Honest-limits note-box.
+  noteTitle: "What TMirror can and can't do — plainly",
+  noteBullet1: "Videos, movies, streaming and web browsing are for <strong>parked or charging only</strong>.",
+  noteBullet2: "<strong>Navigation and maps can be mirrored while driving</strong> — but do not touch your phone or the Tesla browser while driving, and follow local traffic laws.",
+  noteBullet3: "TMirror is <strong>not CarPlay or Android Auto</strong> and not a Tesla native app — it mirrors your phone into the Tesla browser.",
+  noteBullet4: "<strong>Protected (DRM) content may not play</strong> — playback and audio availability vary by content and browser support.",
+  noteBullet5: "Mirroring shows <strong>whatever is on your phone</strong> — the Tesla browser is the display. If the phone locks or the hotspot drops, the picture goes with it.",
+  // Guides section.
+  guidesKicker: "How-to guides",
+  guidesTitle: "Guides for how<br/>you actually use it",
+  guidesSub: "Charging cinema, YouTube, streaming, maps, music and browsing all use the same three steps — hotspot, Start Mirroring, open the address. The other guides cover sound, layout, the on-screen clock, and what to check when it won't connect.",
+  filterAll: "All guides",
+  filterVideo: "Video",
+  filterEveryday: "Everyday",
+  filterCustomise: "Customise",
+  filterHelp: "Help",
+  showMore: "Show more guides",
+  guideCountTemplate: "Showing {shown} of {total} guides",
+  guideCountEmpty: "No guides in this category yet.",
+  newBadge: "New",
+  readGuide: "Read the guide →",
+  // Free section (replaces the old pricing section — TMirror has no
+  // subscription, no trial, no paywall).
+  pricingKicker: "Free",
+  pricingTitle: "Free.<br/>No subscription.",
+  freePanelTitle: "What you get",
+  freePanelText: "TMirror is free to download from the App Store. There is no subscription and no trial — the whole app is the free app.",
+  fact1Value: "Free",
+  fact1Label: "to download — no subscription, no trial",
+  fact2Value: "No dongle",
+  fact2Label: "no receiver app, no extra hardware — Personal Hotspot only",
+  fact3Value: "iOS 16.0+",
+  fact3Label: "iPhone or iPad, v1.6, 25.4 MB",
+  freeCheck1: "Wireless mirroring into the Tesla browser",
+  freeCheck2: "Synced audio control from the browser panel",
+  freeCheck3: "Adjustable layout and on-screen clock (new in v1.6)",
+  tryPanelTitle: "Get TMirror",
+  tryPanelText: "Requires iOS 16.0 or later. Free on the App Store — search “TMirror: Tesla Screen Mirror” or tap below.",
+  tryCheck1: "<strong>Free</strong> — no subscription, no trial",
+  tryCheck2: "Works over your phone's <strong>Personal Hotspot</strong>",
+  tryCheck3: "Videos while <strong>parked or charging</strong>; maps while driving",
+  searchHint: "Search “TMirror: Tesla Screen Mirror” on the App Store • tmirror.ldtiger.com",
+  // Guide page.
+  guideBack: "← All guides",
+  wechatTipTitle: "Open in Safari to download",
+  wechatTipText: "WeChat can't open the App Store. Tap ··· at the top right, then “Open in Safari”, then tap Download.",
+  wechatTipClose: "Got it",
+  guideCtaTitle: "Try it next time you charge",
+  guideCtaText: "Free • iOS 16.0+ • No dongle",
+  guideKeepReading: "Keep reading",
+  // Homepage FAQ.
+  faqTitle: "Frequently asked questions",
+  faqQ1: "Is TMirror really free?",
+  faqA1: "Yes. TMirror is free to download from the App Store. There is no subscription and no trial.",
+  faqQ2: "Do I need a dongle or extra hardware?",
+  faqA2: "No. TMirror mirrors over your phone's Personal Hotspot — no receiver app, dongle, or extra hardware. Your Tesla connects to the hotspot, and you open the address from the app in the Tesla browser.",
+  faqQ3: "Can I watch videos while driving?",
+  faqA3: "No. Videos, movies, streaming and web browsing are for parked or charging only. Never watch video while driving.",
+  faqQ4: "Can I use navigation while driving?",
+  faqA4: "Yes — navigation and maps can be mirrored to the Tesla browser while driving. Set everything up before you drive off, and do not touch your phone or the browser while driving. Follow local traffic laws.",
+  faqQ5: "Why won't some videos or apps play?",
+  faqA5: "Playback and audio availability vary by content and browser support. Protected (DRM) content may not play at all in a browser — try a video that is not DRM-protected first to check the connection works.",
+  faqQ6: "Which iPhone do I need — and is TMirror in China?",
+  faqA6: "TMirror needs iOS 16.0 or later on iPhone or iPad. It is in the US App Store only and is not listed in the mainland China App Store.",
+};
+
+export type Dict = typeof dict;
+
+export default dict;
