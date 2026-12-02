@@ -16,7 +16,7 @@ The mirrored picture does not have to fill the Tesla display edge to edge. TMirr
 
 ### Step 1: Start mirroring
 
-Enable **Personal Hotspot**, connect your Tesla, open TMirror, tap **Start Mirroring**, and open the **address shown in the app** in the Tesla browser.
+Follow the 5 setup steps: **Personal Hotspot** on, Tesla Wi-Fi connected, **Proxy** switch on, open **https://tmirror.top** in the Tesla browser, then tap **Start Mirroring** and **"Start Broadcast"**.
 
 ### Step 2: Adjust position and fit
 
