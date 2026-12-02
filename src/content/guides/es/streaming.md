@@ -21,11 +21,15 @@ TMirror puede mostrar una app de streaming en la pantalla de Tesla, pero no pued
 
 Activa **Personal Hotspot** en tu iPhone y conecta tu Tesla a esa red.
 
-### Paso 2: Toca Start Mirroring
+### Paso 2: Activa Proxy y abre tmirror.top
 
-Abre TMirror y toca **Start Mirroring**, y luego abre la **dirección que muestra la app** en el navegador integrado de Tesla.
+En TMirror, activa el interruptor **Proxy** hasta que muestre **"Proxy & Hotspot Ready"**. En el navegador integrado de Tesla, abre **https://tmirror.top** y guárdalo en favoritos.
 
-### Paso 3: Reproduce algo en tu teléfono
+### Paso 3: Toca Start Mirroring y confirma
+
+Toca **Start Mirroring** y luego toca **"Start Broadcast"** en la ventana emergente de iOS. La pantalla de tu teléfono aparece en la pantalla del auto.
+
+### Paso 4: Reproduce algo en tu teléfono
 
 Inicia la reproducción en tu app de streaming en el teléfono. Si se reproduce en el teléfono pero queda en negro en la pantalla de Tesla, ese servicio está bloqueando la reproducción en el navegador.
 
