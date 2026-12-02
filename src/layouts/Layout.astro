@@ -1,0 +1,145 @@
+---
+import '../styles.css';
+import { LANGS, langByCode } from '../i18n/langs.ts';
+import { getDict } from '../i18n/index.ts';
+
+const { lang = 'en', title, description, alternates = [], jsonLdExtra = [] } = Astro.props;
+const info = langByCode(lang);
+const dict = getDict(lang);
+const pageTitle = title ?? dict.defaultTitle;
+const pageDescription = description ?? dict.defaultDescription;
+const prefix = info.path ? `/${info.path}` : '';
+const SITE_URL = 'https://tmirror.ldtiger.com';
+// Canonical = this page's own URL; x-default points at the English version.
+const currentHref = alternates.find((a) => a.lang === lang)?.href ?? (prefix ? `${prefix}/` : '/');
+const enHref = alternates.find((a) => a.lang === 'en')?.href ?? '/';
+const canonicalUrl = `${SITE_URL}${currentHref}`;
+const ogImage = `${SITE_URL}/og-image.png`;
+const APP_STORE_URL = 'https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782';
+const OG_LOCALES: Record<string, string> = {
+  en: 'en_US', ja: 'ja_JP', ko: 'ko_KR', es: 'es_ES', de: 'de_DE',
+  fr: 'fr_FR', 'pt-br': 'pt_BR', 'zh-tw': 'zh_TW', 'zh-cn': 'zh_CN',
+};
+const ogLocale = OG_LOCALES[lang] ?? 'en_US';
+const ogLocaleAlternates = LANGS.filter((l) => l.code !== lang).map((l) => OG_LOCALES[l.code]);
+// JSON-LD: no aggregateRating — TMirror has 0 ratings so far; rating must never be invented.
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'TMirror',
+  applicationCategory: 'EntertainmentApplication',
+  operatingSystem: 'iOS 16.0 or later',
+  url: canonicalUrl,
+  downloadUrl: APP_STORE_URL,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  description: pageDescription,
+};
+---
+<!doctype html>
+<html lang={info.htmlLang}>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{pageTitle}</title>
+<meta name="description" content={pageDescription} />
+<link rel="icon" type="image/png" href="/app-icon.png" />
+<link rel="canonical" href={canonicalUrl} />
+<link rel="alternate" hreflang="x-default" href={`${SITE_URL}${enHref}`} />
+{alternates.map((a) => (
+  <link rel="alternate" hreflang={langByCode(a.lang).hreflang} href={`${SITE_URL}${a.href}`} />
+))}
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={pageDescription} />
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:locale" content={ogLocale} />
+{ogLocaleAlternates.map((loc) => (
+  <meta property="og:locale:alternate" content={loc} />
+))}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={pageDescription} />
+<meta name="twitter:image" content={ogImage} />
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+{/* Page-specific structured data (guide FAQPage/HowTo, homepage FAQPage).
+    Invisible: JSON-LD only, no layout change. No aggregateRating anywhere —
+    TMirror has 0 ratings so far; rating must never be invented. */}
+{jsonLdExtra.filter(Boolean).map((o) => (
+  <script type="application/ld+json" set:html={JSON.stringify(o)} />
+))}
+<script is:inline>
+(function(){try{
+  // First visit only: a stored choice always wins, and this never runs again.
+  if(localStorage.getItem('tmirror-lang'))return;
+  var nav=(navigator.language||(navigator.languages&&navigator.languages[0])||'').toLowerCase();
+  var lang='en';
+  if(nav.indexOf('hant')!==-1)lang='zh-tw';
+  else if(nav.indexOf('hans')!==-1)lang='zh-cn';
+  else if(nav==='zh-tw'||nav==='zh-hk'||nav==='zh-mo')lang='zh-tw';
+  else if(nav==='zh-cn'||nav==='zh-sg'||nav==='zh')lang='zh-cn';
+  else if(nav==='pt-br')lang='pt-br';
+  else{var p=nav.split('-')[0];
+    if(p==='ja')lang='ja';else if(p==='ko')lang='ko';else if(p==='es')lang='es';
+    else if(p==='de')lang='de';else if(p==='fr')lang='fr';else if(p==='pt')lang='pt-br';}
+  if(lang==='en')return;
+  var path=location.pathname;
+  if(path==='/'||path===''){location.replace('/'+lang+'/');return;}
+  var m=path.match(/^\/guides\/([^\/]+)\/?$/);
+  if(m){location.replace('/'+lang+'/guides/'+m[1]+'/');}
+}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap nav">
+<a class="logo" href={`${prefix}/`}><img alt={dict.navLogoAlt} height="38" src="/app-icon.png" width="38"/> TMirror</a>
+<nav aria-label="Main" class="nav-links">
+<a href={`${prefix}/#guides`}>{dict.navGuides}</a>
+<a class="hide-m" href={`${prefix}/#how`}>{dict.navHow}</a>
+<a class="hide-m" href={`${prefix}/#pricing`}>{dict.navPricing}</a>
+<a class="btn btn-dark" href="https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782" rel="noopener" style="color:var(--bg)" target="_blank">{dict.navGetApp}</a>
+<details class="lang-switcher">
+<summary><span class="lang-label">{info.label}</span><span class="lang-code">{info.code.toUpperCase()}</span><span class="caret">▾</span></summary>
+<div class="lang-menu">
+{LANGS.map((l) => {
+  const alt = alternates.find((a) => a.lang === l.code);
+  const href = alt ? alt.href : (l.path ? `/${l.path}/` : '/');
+  return <a href={href} onclick={`localStorage.setItem('tmirror-lang','${l.code}')`} aria-current={l.code === lang ? 'page' : undefined}>{l.label}</a>;
+})}
+</div>
+</details>
+</nav>
+</div>
+</header>
+<main>
+<slot />
+</main>
+<footer>
+<div class="wrap foot">
+<span><strong style="color:var(--ink)">TMirror</strong> — {dict.footerTagline}</span>
+<span><a href="https://www.ldtiger.com/" rel="noopener" style="font-weight:600;color:var(--muted)" target="_blank">{dict.footerPrivacy}</a> · <a href="https://www.ldtiger.com/" rel="noopener" style="font-weight:600;color:var(--muted)" target="_blank">{dict.footerTerms}</a> · <a href="https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782" rel="noopener" style="font-weight:700;color:var(--brand)" target="_blank">{dict.footerDownload}</a></span>
+</div>
+</footer>
+<div class="wechat-tip" id="wechatTip" role="dialog" aria-modal="true">
+  <div class="wechat-tip-card">
+    <h3>{dict.wechatTipTitle}</h3>
+    <p>{dict.wechatTipText}</p>
+    <button class="btn btn-dark" type="button" data-close>{dict.wechatTipClose}</button>
+  </div>
+</div>
+<script is:inline>
+(function(){
+  if(!/MicroMessenger/i.test(navigator.userAgent)) return;
+  var tip = document.getElementById('wechatTip');
+  if(!tip) return;
+  document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); tip.classList.add('open'); });
+  });
+  tip.addEventListener('click', function(e){
+    if(e.target === tip || e.target.closest('[data-close]')) tip.classList.remove('open');
+  });
+})();
+</script>
+</body>
+</html>
