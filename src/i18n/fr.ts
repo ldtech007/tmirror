@@ -76,7 +76,7 @@ export const dict = {
   localStreamNote: "Diffusion directe sur le réseau local — votre écran et votre son ne passent par aucun serveur cloud.",
   resultTitle: "Voir en action",
   resultShot1Caption: "Cinéma en charge — une vidéo sur l'écran de la Tesla pendant que la voiture est garée.",
-  resultShot2Caption: "Contrôle audio — activez ou coupez le son dupliqué depuis le panneau du navigateur.",
+  resultShot2Caption: "Contrôle audio — l’interrupteur Audio On de l’écran d’accueil active ou coupe le son dupliqué.",
   // Encadré « limites honnêtes ».
   noteTitle: "Ce que TMirror peut et ne peut pas faire — en clair",
   noteBullet1: "Les vidéos, les films, le streaming et la navigation web sont réservés aux moments où la voiture est <strong>garée ou en charge</strong>.",
