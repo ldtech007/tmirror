@@ -1,0 +1,396 @@
+# TMirror
+
+> TMirror is an iPhone and iPad app that mirrors your phone's screen to your Tesla's built-in browser for a bigger-screen experience. It casts wirelessly over your phone's Personal Hotspot — no extra receiver app, dongle, or hardware required.
+
+- Website: https://tmirror.ldtiger.com/
+- App Store: https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782
+- Developer: Liudahu Technology (Shenzhen) Co., Ltd.
+- Category: Entertainment, Utilities. Age rating: 4+. Size: 25.4 MB. Current version: 1.6 (released 2026-12-01; first released 2026-06-29).
+
+## What it does
+
+- Mirrors your iPhone or iPad screen into the Tesla browser — watch videos, view maps, browse the web, and hear synced audio on the vehicle display.
+- Wireless Screen Mirroring over a local connection (your phone's Personal Hotspot).
+- Synced Audio Control: toggle mirrored sound on or off from the browser control panel.
+- Flexible Screen Layout: adjust picture position and fit.
+- On-Screen Clock (new in 1.6): a localized clock beside the mirrored view when space allows; tap to hide anytime.
+
+## How to use
+
+1. Enable Personal Hotspot on your iPhone and connect your Tesla to it.
+2. Open TMirror and tap Start Mirroring.
+3. Open the address shown in the app in your Tesla's built-in browser.
+
+## When to use it — split by use case
+
+- Videos, movies, streaming and web browsing: parked or charging only.
+- Navigation and maps mirroring: can be used while driving.
+- Always follow local traffic laws. Do not touch the phone or the Tesla browser while driving.
+
+## Honest limits
+
+- TMirror is not CarPlay or Android Auto, and not a Tesla native app — it mirrors your phone into the Tesla browser.
+- Playback and audio availability vary by content and browser support. Protected (DRM) content may not play.
+- Mirroring shows whatever is on the phone; if the phone locks or the hotspot drops, the picture goes with it.
+
+## Pricing
+
+- Free to download. No subscription, no trial.
+
+## Requirements
+
+- iPhone or iPad with iOS 16.0 or later.
+- The Tesla must be connected to the phone's Personal Hotspot.
+
+## Availability
+
+- US App Store only. TMirror is not listed in the mainland China App Store.
+
+## Languages
+
+The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), German (/de/), French (/fr/), Portuguese (/pt-br/), Traditional Chinese (/zh-tw/), Simplified Chinese (/zh-cn/, aimed at overseas Chinese users).
+
+## Guides
+
+- Watch videos while charging: https://tmirror.ldtiger.com/guides/charging/
+- Watch YouTube on the Tesla screen: https://tmirror.ldtiger.com/guides/youtube/
+- Movies & streaming apps on the Tesla display: https://tmirror.ldtiger.com/guides/streaming/
+- View maps on the big screen: https://tmirror.ldtiger.com/guides/maps/
+- Music & podcasts in the car: https://tmirror.ldtiger.com/guides/music/
+- Browse the web on the Tesla display: https://tmirror.ldtiger.com/guides/browsing/
+- First setup: hotspot + Start Mirroring: https://tmirror.ldtiger.com/guides/setup/
+- No sound? Check the audio toggle: https://tmirror.ldtiger.com/guides/audio/
+- Address won't open / won't connect: https://tmirror.ldtiger.com/guides/troubleshooting/
+- Adjust layout & the on-screen clock: https://tmirror.ldtiger.com/guides/layout/
+
+## Frequently asked questions
+
+- Is TMirror really free? Yes. TMirror is free to download from the App Store. There is no subscription and no trial.
+- Do I need a dongle or extra hardware? No. TMirror mirrors over your phone's Personal Hotspot — no receiver app, dongle, or extra hardware.
+- Can I watch videos while driving? No. Videos, movies, streaming and web browsing are for parked or charging only.
+- Can I use navigation while driving? Yes — navigation and maps can be mirrored to the Tesla browser while driving. Set everything up before you drive off, and do not touch your phone or the browser while driving.
+- Why won't some videos or apps play? Playback and audio availability vary by content and browser support. Protected (DRM) content may not play at all in a browser — try a video that is not DRM-protected first.
+- Which iPhone do I need — and is TMirror in China? TMirror needs iOS 16.0 or later on iPhone or iPad. It is in the US App Store only and is not listed in the mainland China App Store.
+
+## Full documentation
+
+- The full text of all guides: https://tmirror.ldtiger.com/llms-full.txt
+
+
+---
+
+# Full guide texts
+
+
+## No sound? Check the audio toggle
+
+https://tmirror.ldtiger.com/guides/audio/
+
+TMirror carries synced audio with the picture, but sound has three places it can be stopped: the browser control panel, the phone's volume, and the content itself. Work through them in order.
+
+### Step 1: Check the audio toggle in the Tesla browser
+
+In the Tesla browser, open the control panel and check the audio toggle for mirrored sound. It can be off without the picture being affected.
+
+### Step 2: Check your phone's volume
+
+Turn your phone's volume up. If the phone is muted or at zero, the Tesla display will be silent too — the sound comes from the phone.
+
+### Step 3: Try different content
+
+Play something else. Audio availability varies by content and browser support, and protected (DRM) content may not carry audio at all. If a non-DRM video has sound and one app does not, the app is the limit.
+
+> Good to know: if the picture freezes too, the problem is the connection, not the sound — see the troubleshooting guide and check the hotspot first.
+
+## FAQ
+
+### Sound worked, then stopped. What happened?
+
+Usually the hotspot dropped, the phone locked, or you switched apps. Reconnect the hotspot and tap Start Mirroring again.
+
+### Is there a mute button in TMirror?
+
+The audio toggle lives in the Tesla browser's control panel — toggle mirrored sound on or off there.
+
+
+## Browse the web on the Tesla display
+
+https://tmirror.ldtiger.com/guides/browsing/
+
+Waiting in the car? Mirror your phone's browser to the Tesla display and read, shop, or look things up on a bigger screen — while parked or charging. Web browsing for entertainment is a parked-only use, like video.
+
+### Step 1: Connect the hotspot
+
+Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+
+### Step 3: Browse on your phone
+
+Browse on your phone — the page appears on the Tesla display. Scroll, tap, and type on the phone; the Tesla browser is only the display.
+
+> Good to know: browsing is for **parked or charging only**. Some sites and videos may not behave the same in the Tesla browser as on your phone — playback and features vary by content and browser support.
+
+## FAQ
+
+### Is this the Tesla browser or my phone's browser?
+
+Your phone's browser. TMirror mirrors your phone's screen into the Tesla browser — the Tesla browser is only the display.
+
+### Can I browse while driving?
+
+No. Web browsing for entertainment is parked or charging only. Navigation and maps are the exception — those can be mirrored while driving.
+
+
+## Watch videos while charging
+
+https://tmirror.ldtiger.com/guides/charging/
+
+Parked at a charger with time to kill? TMirror turns the Tesla display into a bigger screen for whatever is playing on your phone — no dongle, no extra hardware, just your phone's Personal Hotspot.
+
+### Step 1: Park and connect the hotspot
+
+Park the car. Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**. The app shows you an address to open.
+
+### Step 3: Open the address in the Tesla browser
+
+In the Tesla's built-in browser, open the **address shown in the app**. Your phone's screen appears on the vehicle display.
+
+### Step 4: Play a video on your phone
+
+Play the video on your phone. Use your phone to pause, skip, or change videos — the Tesla display just shows what your phone shows.
+
+> Good to know: video is for **parked or charging only**. Set everything up while parked, and never watch video while driving. Protected (DRM) content may not play — try a video that is not DRM-protected first.
+
+## FAQ
+
+### Can I watch videos while driving?
+
+No. Videos, movies and streaming are for parked or charging only.
+
+### Why is there no sound?
+
+Open the browser control panel in the Tesla browser and check the audio toggle, and turn your phone's volume up. Sound depends on the content and the browser.
+
+
+## Adjust layout & the on-screen clock
+
+https://tmirror.ldtiger.com/guides/layout/
+
+The mirrored picture does not have to fill the Tesla display edge to edge. TMirror lets you adjust the picture position and fit, and v1.6 adds a localized on-screen clock beside the mirrored view.
+
+### Step 1: Start mirroring
+
+Enable **Personal Hotspot**, connect your Tesla, open TMirror, tap **Start Mirroring**, and open the **address shown in the app** in the Tesla browser.
+
+### Step 2: Adjust position and fit
+
+Adjust the picture position and fit to match your viewing preference — for example, to leave room beside the picture or to fill more of the display.
+
+### Step 3: Use the on-screen clock
+
+The clock (new in v1.6) shows the local time beside the mirrored view when space allows. Tap the clock to hide it anytime; it comes back when there is room again.
+
+> Good to know: the clock only appears **when space allows** — if the picture fills the whole display, there is nowhere to put it. Shrink or move the picture and it appears.
+
+## FAQ
+
+### I don't see the clock. Where is it?
+
+It appears beside the mirrored view only when there is space. Adjust the layout so the picture leaves room, and check you are on v1.6.
+
+### Can I hide the clock?
+
+Yes — tap it to hide it anytime.
+
+
+## View maps on the big screen
+
+https://tmirror.ldtiger.com/guides/maps/
+
+Maps are the driving use case. Unlike video, **navigation and maps can be mirrored while driving** — the Tesla display shows your phone's navigation while you keep your eyes on the road. The rule is simple: set everything up before you drive off, then don't touch it.
+
+### Step 1: Set your destination first
+
+Before driving, enable **Personal Hotspot** on your iPhone, connect your Tesla to it, and enter your destination in your maps app on your phone.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+
+### Step 3: Drive — hands off the phone
+
+Start navigation on your phone. Directions appear on the Tesla display. Do not touch your phone or the Tesla browser while driving, and follow local traffic laws.
+
+> Good to know: the Tesla browser is the display — your phone is doing the navigating. If the phone locks, the hotspot drops, or you switch away from the maps app, the directions go with it. Keep the phone awake and on the maps app.
+
+## FAQ
+
+### Can I really use maps while driving?
+
+Yes. Navigation and maps mirroring can be used while driving. Video, movies, streaming and browsing entertainment cannot — those are parked or charging only.
+
+### Can I type a new destination while driving?
+
+No. Pull over and park first, then type. Never interact with the phone or the browser while the car is moving.
+
+
+## Music & podcasts in the car
+
+https://tmirror.ldtiger.com/guides/music/
+
+Music and podcasts are the easy everyday case: start playback on your phone and it comes through on the Tesla display with synced audio. Set your playlist before you drive, and let it play.
+
+### Step 1: Connect the hotspot
+
+Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+
+### Step 3: Play music or a podcast on your phone
+
+Start playback on your phone. Audio plays through with the mirrored screen — adjust the audio from the browser control panel or your phone's volume.
+
+> Good to know: pick your playlist or episode **before you drive**, and don't touch the phone while driving. Audio availability varies by content and browser support, so if one app is silent, try another.
+
+## FAQ
+
+### Can music play while I drive?
+
+Yes — audio keeps playing while you drive. Just don't interact with the phone or the browser while the car is moving.
+
+### The music is playing on my phone but I hear nothing in the car. What do I check?
+
+Check the audio toggle in the Tesla browser's control panel first, then your phone's volume, then whether that app's audio is allowed in a browser at all.
+
+
+## First setup: hotspot + Start Mirroring
+
+https://tmirror.ldtiger.com/guides/setup/
+
+Everything in TMirror comes back to three steps. Get these right once and every other guide is just “do the same, then play something”.
+
+### Step 1: Enable Personal Hotspot
+
+On your iPhone, turn on **Personal Hotspot** and connect your Tesla to it. The Tesla and the phone must be on the **same** hotspot — that is the whole connection.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**. The app shows you an address.
+
+### Step 3: Open the address in the Tesla browser
+
+In your Tesla's built-in browser, open the **address shown in the app** exactly as written. Your phone's screen appears on the vehicle display.
+
+> Good to know: type the address exactly — one wrong character and the page will not load. If the Tesla will not join the hotspot at all, check: hotspot is on, the Tesla's Wi-Fi is on, the Tesla is close to the phone, and try turning the hotspot off and on again.
+
+## FAQ
+
+### The Tesla can't see my hotspot. What do I check?
+
+Check in order: Personal Hotspot is on; the Tesla's Wi-Fi is on; the phone is near the car; restart the hotspot; restart TMirror and tap Start Mirroring again.
+
+### Do I need to do this every time?
+
+Yes — hotspot, Start Mirroring, open the address, every session. It takes under a minute once you have done it.
+
+
+## Movies & streaming apps on the Tesla display
+
+https://tmirror.ldtiger.com/guides/streaming/
+
+TMirror can show a streaming app on the Tesla display, but it cannot promise every service will play. Streaming apps protect their content (DRM), and a browser — which is what the Tesla display is — may be refused playback. Read the box below before you settle in.
+
+> Good to know: **DRM honesty check.** Some streaming services will not play protected video through a browser mirror at all. That is the service and the browser, not a TMirror bug. Before a movie night, test with a video that is **not DRM-protected** — if that plays, your connection works and the service is the limit.
+
+### Step 1: Connect the hotspot
+
+Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+
+### Step 3: Play something on your phone
+
+Start playback in your streaming app on your phone. If it plays on the phone but stays black on the Tesla display, that service is blocking browser playback.
+
+## FAQ
+
+### Does Netflix work through TMirror?
+
+Not guaranteed. Netflix and some other services use DRM that may block playback in the Tesla browser. Try it — but do not buy TMirror expecting any one service to work.
+
+### The video plays on my phone but not on the Tesla display. Is TMirror broken?
+
+Probably not. First check a non-DRM video: if that mirrors fine, the connection works and the app's DRM is blocking the stream.
+
+
+## Address won't open / won't connect
+
+https://tmirror.ldtiger.com/guides/troubleshooting/
+
+A blank page or a picture that never appears is almost never the app itself — it is the hotspot, or the address. Check in this order and stop at the first one that fixes it.
+
+### Step 1: Is the hotspot on — and is the Tesla on it?
+
+Check **Personal Hotspot** is on, and that the Tesla is connected to that same hotspot. If the Tesla is on another Wi-Fi network, the address will not load.
+
+### Step 2: Did you type the address exactly?
+
+Open the Tesla browser and type the **address shown in the app** exactly — every character, including dots. A single typo is the most common cause.
+
+### Step 3: Restart mirroring
+
+In TMirror, stop and tap **Start Mirroring** again, then reload the address in the Tesla browser. Also try turning the hotspot off and on again.
+
+> Good to know: keep the phone awake and near the car while you test. If the phone locks or walks away from the car with the hotspot, the picture drops.
+
+## FAQ
+
+### The address loads but the screen is black. Is it connected?
+
+Probably yes — a black screen with a loaded page usually means the content is protected (DRM) or the app on your phone is showing a black frame. Try a non-DRM video to test the connection.
+
+### It worked yesterday and not today. What changed?
+
+Usually the hotspot password, a phone update, or the Tesla joining a different network. Re-check Step 1 first.
+
+
+## Watch YouTube on the Tesla screen
+
+https://tmirror.ldtiger.com/guides/youtube/
+
+YouTube on the phone screen is small; on the Tesla display it is a proper watch. TMirror mirrors your phone, so the YouTube app you already use is the one you see — while parked or charging.
+
+### Step 1: Connect the hotspot
+
+Enable **Personal Hotspot** on your iPhone and connect your Tesla to it.
+
+### Step 2: Tap Start Mirroring
+
+Open TMirror and tap **Start Mirroring**, then open the **address shown in the app** in the Tesla's built-in browser.
+
+### Step 3: Open YouTube on your phone
+
+Open the YouTube app on your phone and play a video. It appears on the Tesla display. Control playback — pause, skip, fullscreen — from your phone.
+
+> Good to know: YouTube is for **parked or charging only**. Video quality follows your hotspot connection, so a weak signal means a softer picture. Sound comes through with the picture — if it is silent, check the audio toggle in the browser control panel and your phone's volume.
+
+## FAQ
+
+### Do I need YouTube in the Tesla browser?
+
+No. You play YouTube on your phone; TMirror mirrors your phone's screen into the Tesla browser. The Tesla browser is only the display.
+
+### Can I watch YouTube while driving?
+
+No. Video is for parked or charging only — never while driving.
