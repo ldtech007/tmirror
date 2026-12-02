@@ -22,11 +22,13 @@ TMirror 5 步就能连上，大约 1 分钟。免费计时只在正在投屏时�
 
 打开 iPhone **设置 → Personal Hotspot**，开启 **“Allow Others to Join”**。
 
+<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="连接教学步骤 1：打开 Personal Hotspot，允许其他人加入" loading="lazy">
+
 ### 步骤 2：连上 Tesla Wi-Fi，勾选保持连接
 
 把 Tesla 的 Wi-Fi 连到这个 iPhone 热点上，并勾选 **“Remain Connected in Drive”**，开车时才不会断线。这一步一定要做——没有它，一挂 D 挡 Wi-Fi 就断。
 
-<img class="guide-shot" src="/how-connect-1-hotspot.jpg" alt="连接教学步骤 1 和 2：打开 Personal Hotspot，再连上 Tesla Wi-Fi 并勾选 Remain Connected in Drive" loading="lazy">
+<img class="guide-shot" src="/how-connect-2-tesla-wifi.jpg" alt="连接教学步骤 2：连上 Tesla Wi-Fi 并勾选 Remain Connected in Drive" loading="lazy">
 
 ### 步骤 3：在 TMirror 里打开 Proxy 开关
 
