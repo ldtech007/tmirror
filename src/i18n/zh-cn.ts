@@ -60,7 +60,6 @@ export const dict = {
   demoStep4Text: "在 TMirror 里点 Start Mirroring。",
   demoStep5Title: "Start Broadcast",
   demoStep5Text: "在 iOS 弹窗里点“Start Broadcast”——然后回到主屏幕，打开任意 App。",
-  demoCaptionNote: "根据 TMirror 的 App Store 截图还原：手机通过 Personal Hotspot 投屏到 Tesla 浏览器——不需要接收端 App、转接器或额外硬件。",
   // 使用方法。
   howKicker: "使用方法",
   howTitle: "五步。<br/>就上大屏了。",
