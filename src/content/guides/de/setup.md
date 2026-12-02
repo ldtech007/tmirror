@@ -1,5 +1,5 @@
 ---
-title: "Ersteinrichtung: Hotspot + Start Mirroring"
+title: "iPhone in 5 Schritten auf Tesla spiegeln"
 scenario: "Einrichtung • 5 Schritte"
 category: "help"
 pair: "iPhone → Tesla-Browser"
@@ -14,6 +14,8 @@ updated: "2026-12-02"
 ---
 
 TMirror verbindet sich in fünf Schritten und braucht etwa 1 Minute. Der kostenlose Timer läuft nur, während aktiv gespiegelt wird – die Uhr zählt erst, sobald das Bild live ist.
+
+Du suchst CarPlay? Tesla unterstützt kein CarPlay — hier geht es zur [CarPlay-Alternative](/de/guides/carplay/).
 
 <img class="guide-shot" src="/how-home.jpg" alt="TMirror-Startbildschirm: der Proxy-Schalter, Personal Hotspot Active und die Adresse https://tmirror.top" loading="lazy">
 <p class="caption-note">Screenshots aus der TMirror-App.</p>
