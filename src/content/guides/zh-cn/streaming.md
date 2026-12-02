@@ -21,11 +21,15 @@ TMirror 能把流媒体 App 显示在 Tesla 大屏上，但不能保证每个服
 
 在 iPhone 上打开 **Personal Hotspot**，把 Tesla 连上这个热点。
 
-### 步骤 2：点 Start Mirroring
+### 步骤 2：打开 Proxy，打开 tmirror.top
 
-打开 TMirror，点 **Start Mirroring**，再在 Tesla 车载浏览器里打开 **App 上显示的地址**。
+在 TMirror 里打开 **Proxy** 开关，等它显示 **“Proxy & Hotspot Ready”**。在 Tesla 车载浏览器里打开 **https://tmirror.top**，加入收藏。
 
-### 步骤 3：在手机上播点东西
+### 步骤 3：点 Start Mirroring 并确认
+
+点 **Start Mirroring**，再在 iOS 弹窗里点 **“Start Broadcast”**。手机画面就出现在车机大屏上了。
+
+### 步骤 4：在手机上播点东西
 
 在手机上的流媒体 App 里开始播放。如果手机上能播、Tesla 大屏上黑屏，就是这个服务在阻止浏览器播放。
 
