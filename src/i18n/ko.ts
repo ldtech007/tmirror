@@ -1,0 +1,138 @@
+// TMirror 콘텐츠 사이트 한국어 문자열 (영어 원본 src/i18n/en.ts를 번역한 것).
+// 값만 번역했어요. 키와 구조, export 형태는 영어 원본과 동일합니다.
+// <strong> / <br/> 태그가 들어 있는 문자열은 set:html로 렌더링돼요 —
+// 태그를 그대로 두고 태그 주변의 텍스트만 번역했어요.
+// 제품·앱 용어는 모든 언어에서 정확히 그대로 유지해요:
+// TMirror, Tesla, Start Mirroring, Personal Hotspot, App Store,
+// iOS 16.0+, Free, tmirror.ldtiger.com.
+//
+// 사용 구분 (2026-12-02 사용자 교정 — 영상에만 적용되는 App Store의
+// 일괄 주차 전용 문구보다 우선해요):
+// - 영상 / 영화 / 스트리밍 / 웹 브라우징: 주차 또는 충전 중일 때만.
+// - 내비게이션 / 지도 미러링: 운전 중에도 사용할 수 있어요.
+// - 항상: 현지 교통 법규를 따르고 운전 중에는 휴대폰이나
+//   Tesla 브라우저를 만지지 마세요.
+
+export const dict = {
+  // 페이지 기본값 (페이지가 제목을 넘기지 않을 때 Layout이 이 값을 사용해요).
+  defaultTitle: "TMirror - Tesla Screen Mirror",
+  defaultDescription: "iPhone 또는 iPad 화면을 Tesla 내장 브라우저에 미러링하세요 — 충전 중에는 영상, 운전 중에는 내비게이션. 동글이나 별도 하드웨어가 필요 없습니다. 무료.",
+  // 헤더 내비게이션 + 푸터.
+  navLogoAlt: "TMirror 앱 아이콘",
+  navGuides: "가이드",
+  navHow: "사용 방법",
+  navPricing: "무료",
+  navGetApp: "앱 다운로드",
+  footerTagline: "TMirror - Tesla Screen Mirror • iPhone을 Tesla에 미러링 • tmirror.ldtiger.com",
+  footerDownload: "App Store에서 다운로드",
+  footerPrivacy: "개인정보처리방침",
+  footerTerms: "이용약관",
+  // App Store 버튼 (히어로, 무료 패널, 가이드 CTA가 이 두 개를 공유해요).
+  appStoreAria: "App Store에서 TMirror 다운로드",
+  ctaDownloadSmall: "App Store에서",
+  ctaDownloadStrong: "다운로드",
+  // 히어로.
+  heroIconAlt: "TMirror 앱 아이콘",
+  heroPill: "iPhone → Tesla 브라우저 • 동글 없음",
+  heroTitle: "TMirror",
+  heroAppStoreName: "App Store: “TMirror: Tesla Screen Mirror”",
+  heroLead: "iPhone 또는 iPad 화면을 Tesla 내장 브라우저에 미러링해 더 큰 화면으로 즐기세요. 충전 중에는 영상을 보고, 운전 중에는 내비게이션을 큰 화면에 띄우세요.",
+  heroCtaGuides: "가이드 보기 ↓",
+  heroMetaFree: "Free",
+  heroMetaIos: "iOS 16.0+",
+  heroMetaHotspot: "Personal Hotspot만 사용",
+  heroMetaDriving: "운전 중에는 지도",
+  parkedNoteBefore: "영상, 영화, 웹 브라우징은 ",
+  parkedNoteStrong: "주차 또는 충전 중일 때만",
+  parkedNoteAfter: " 이용할 수 있습니다. 내비게이션과 지도는 운전 중에도 미러링할 수 있습니다 — 현지 교통 법규를 따르고 운전 중에는 휴대폰이나 Tesla 브라우저를 만지지 마세요.",
+  // 히어로 비주얼: 실제 스크린샷을 바탕으로 만든 휴대폰 + Tesla 브라우저 모형.
+  demoAriaLabel: "App Store 스크린샷을 바탕으로 재현한 TMirror 데모: 휴대폰 미러링이 Tesla 브라우저에 표시됩니다",
+  demoShotCap: "휴대폰 화면이 Tesla 디스플레이에 — Personal Hotspot을 통해.",
+  demoStep1Title: "핫스팟 켜기",
+  demoStep1Text: "iPhone에서 Personal Hotspot을 켜고 Tesla를 연결하세요.",
+  demoStep2Title: "Start Mirroring",
+  demoStep2Text: "TMirror를 열고 Start Mirroring을 탭하세요.",
+  demoStep3Title: "주소 열기",
+  demoStep3Text: "Tesla 내장 브라우저에서 앱에 표시된 주소를 여세요.",
+  demoCaptionNote: "TMirror의 App Store 스크린샷을 바탕으로 재현했습니다. 휴대폰이 Personal Hotspot을 통해 Tesla 브라우저로 미러링됩니다 — 수신 앱, 동글, 별도 하드웨어가 필요 없습니다.",
+  // 사용 방법.
+  howKicker: "사용 방법",
+  howTitle: "세 단계.<br/>그리고 큰 화면으로.",
+  howSub: "TMirror는 로컬 연결, 즉 휴대폰의 Personal Hotspot을 통해 화면을 무선으로 전송합니다. 별도의 수신 앱, 동글, 하드웨어가 필요 없습니다.",
+  step1Title: "Personal Hotspot 켜기",
+  step1Text: "iPhone에서 <strong>Personal Hotspot</strong>을 켜고 Tesla를 연결하세요 — 휴대폰이 만드는 핫스팟과 같은 핫스팟입니다.",
+  step2Title: "Start Mirroring 탭하기",
+  step2Text: "TMirror를 열고 <strong>“Start Mirroring”</strong>을 탭하세요. 앱에 Tesla 브라우저에서 열 주소를 표시합니다.",
+  step3Title: "Tesla 브라우저에서 주소 열기",
+  step3Text: "Tesla 내장 브라우저에서 <strong>앱에 표시된 주소</strong>를 여세요. 휴대폰 화면이 차량 디스플레이에 나타나고 오디오도 함께 동기화됩니다.",
+  resultTitle: "실제 사용 화면",
+  resultShot1Caption: "충전 중 영화관 — 주차 중에 Tesla 디스플레이에서 영상을 봅니다.",
+  resultShot2Caption: "오디오 조절 — 브라우저 패널에서 미러링 사운드를 켜고 끌 수 있습니다.",
+  // 솔직한 한계 안내 박스.
+  noteTitle: "TMirror가 할 수 있는 일과 없는 일 — 있는 그대로",
+  noteBullet1: "영상, 영화, 스트리밍, 웹 브라우징은 <strong>주차 또는 충전 중일 때만</strong> 이용할 수 있습니다.",
+  noteBullet2: "<strong>내비게이션과 지도는 운전 중에도 미러링할 수 있습니다</strong> — 단, 운전 중에는 휴대폰이나 Tesla 브라우저를 만지지 말고 현지 교통 법규를 따르세요.",
+  noteBullet3: "TMirror는 <strong>CarPlay나 Android Auto가 아니며</strong> Tesla 전용 앱도 아닙니다 — 휴대폰 화면을 Tesla 브라우저에 미러링하는 앱입니다.",
+  noteBullet4: "<strong>보호된(DRM) 콘텐츠는 재생되지 않을 수 있습니다</strong> — 재생 및 오디오 지원 여부는 콘텐츠와 브라우저 지원에 따라 다릅니다.",
+  noteBullet5: "미러링은 <strong>휴대폰에 보이는 그대로</strong>를 보여줍니다 — Tesla 브라우저는 디스플레이일 뿐입니다. 휴대폰이 잠기거나 핫스팟이 끊기면 화면도 함께 사라집니다.",
+  // 가이드 섹션.
+  guidesKicker: "사용 가이드",
+  guidesTitle: "실제 사용 방식에<br/>맞춘 가이드",
+  guidesSub: "충전 중 영화, YouTube, 스트리밍, 지도, 음악, 브라우징 모두 같은 세 단계로 사용합니다 — 핫스팟, Start Mirroring, 주소 열기. 다른 가이드에서는 사운드, 레이아웃, 화면 시계, 연결이 안 될 때 확인할 사항을 다룹니다.",
+  filterAll: "전체 가이드",
+  filterVideo: "영상",
+  filterEveryday: "일상",
+  filterCustomise: "꾸미기",
+  filterHelp: "도움말",
+  showMore: "가이드 더 보기",
+  guideCountTemplate: "{total}개 가이드 중 {shown}개 표시 중",
+  guideCountEmpty: "이 카테고리에는 아직 가이드가 없습니다.",
+  newBadge: "신규",
+  readGuide: "가이드 읽기 →",
+  // 무료 섹션 (TMirror에는 구독도 체험 기간도 페이월도 없습니다).
+  pricingKicker: "무료",
+  pricingTitle: "무료.<br/>구독이 없습니다.",
+  freePanelTitle: "제공 내용",
+  freePanelText: "TMirror는 App Store에서 무료로 다운로드할 수 있습니다. 구독도 체험 기간도 없습니다 — 앱 전체가 무료 앱입니다.",
+  fact1Value: "Free",
+  fact1Label: "다운로드 무료 — 구독 없음, 체험 기간 없음",
+  fact2Value: "동글 없음",
+  fact2Label: "수신 앱 없음, 별도 하드웨어 없음 — Personal Hotspot만 사용",
+  fact3Value: "iOS 16.0+",
+  fact3Label: "iPhone 또는 iPad, v1.6, 25.4 MB",
+  freeCheck1: "Tesla 브라우저로 무선 미러링",
+  freeCheck2: "브라우저 패널에서 동기화된 오디오 조절",
+  freeCheck3: "조절 가능한 레이아웃과 화면 시계(v1.6 신규)",
+  tryPanelTitle: "TMirror 다운로드",
+  tryPanelText: "iOS 16.0 이상이 필요합니다. App Store에서 무료 — “TMirror: Tesla Screen Mirror”를 검색하거나 아래를 탭하세요.",
+  tryCheck1: "<strong>Free</strong> — 구독 없음, 체험 기간 없음",
+  tryCheck2: "휴대폰의 <strong>Personal Hotspot</strong>으로 동작합니다",
+  tryCheck3: "<strong>주차 또는 충전 중</strong>에는 영상, 운전 중에는 지도",
+  searchHint: "App Store에서 “TMirror: Tesla Screen Mirror” 검색 • tmirror.ldtiger.com",
+  // 가이드 페이지.
+  guideBack: "← 전체 가이드",
+  wechatTipTitle: "Safari에서 열어 다운로드",
+  wechatTipText: "위챗에서는 App Store를 열 수 없습니다. 오른쪽 위의 ···를 탭한 뒤 “Safari에서 열기”를 선택하고 다운로드하세요.",
+  wechatTipClose: "확인",
+  guideCtaTitle: "다음에 충전할 때 써 보세요",
+  guideCtaText: "Free • iOS 16.0+ • 동글 없음",
+  guideKeepReading: "계속 읽기",
+  // 홈페이지 FAQ.
+  faqTitle: "자주 묻는 질문",
+  faqQ1: "TMirror는 정말 무료인가요?",
+  faqA1: "네. TMirror는 App Store에서 무료로 다운로드할 수 있습니다. 구독도 체험 기간도 없습니다.",
+  faqQ2: "동글이나 별도 하드웨어가 필요한가요?",
+  faqA2: "아니요. TMirror는 휴대폰의 Personal Hotspot으로 미러링합니다 — 수신 앱, 동글, 별도 하드웨어가 필요 없습니다. Tesla가 핫스팟에 연결되고, 앱에 표시된 주소를 Tesla 브라우저에서 열면 됩니다.",
+  faqQ3: "운전 중에 영상을 볼 수 있나요?",
+  faqA3: "아니요. 영상, 영화, 스트리밍, 웹 브라우징은 주차 또는 충전 중일 때만 이용할 수 있습니다. 운전 중에는 절대로 영상을 보지 마세요.",
+  faqQ4: "운전 중에 내비게이션을 사용할 수 있나요?",
+  faqA4: "네 — 내비게이션과 지도는 운전 중에 Tesla 브라우저에 미러링할 수 있습니다. 출발하기 전에 모든 설정을 마치고, 운전 중에는 휴대폰이나 브라우저를 만지지 마세요. 현지 교통 법규를 따르세요.",
+  faqQ5: "일부 영상이나 앱이 재생되지 않는 이유는 무엇인가요?",
+  faqA5: "재생 및 오디오 지원 여부는 콘텐츠와 브라우저 지원에 따라 다릅니다. 보호된(DRM) 콘텐츠는 브라우저에서 전혀 재생되지 않을 수 있습니다 — 먼저 DRM이 적용되지 않은 영상으로 연결이 되는지 확인해 보세요.",
+  faqQ6: "어떤 iPhone이 필요하고, 중국에서도 사용할 수 있나요?",
+  faqA6: "iPhone 또는 iPad에서 iOS 16.0 이상이 필요합니다. 미국 App Store에만 있으며, 중국 본토 App Store에는 없습니다.",
+};
+
+export type Dict = typeof dict;
+
+export default dict;
