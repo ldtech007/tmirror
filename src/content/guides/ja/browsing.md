@@ -18,11 +18,15 @@ updated: "2026-12-02"
 
 iPhone で **Personal Hotspot** をオンにして、Tesla をそれに接続します。
 
-### ステップ 2: Start Mirroring をタップする
+### ステップ 2: Proxy をオンにして tmirror.top を開く
 
-TMirror を開いて **Start Mirroring** をタップし、Tesla の内蔵ブラウザで **アプリに表示されたアドレス**を開きます。
+TMirror で **Proxy** スイッチをオンにして **「Proxy & Hotspot Ready」** と表示されるまで待ちます。Tesla の内蔵ブラウザで **https://tmirror.top** を開いてブックマークします。
 
-### ステップ 3: スマートフォンでブラウジングする
+### ステップ 3: Start Mirroring をタップして確認する
+
+**Start Mirroring** をタップし、iOS のポップアップで **「Start Broadcast」** をタップします。スマートフォンの画面が車のディスプレイに表示されます。
+
+### ステップ 4: スマートフォンでブラウジングする
 
 スマートフォンでブラウジングすると、ページが Tesla のディスプレイに表示されます。スクロール、タップ、入力はスマートフォンで行います。Tesla ブラウザはあくまでディスプレイです。
 
