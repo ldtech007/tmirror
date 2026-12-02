@@ -58,7 +58,6 @@ export const dict = {
   demoStep4Text: "Touchez Start Mirroring dans TMirror.",
   demoStep5Title: "Start Broadcast",
   demoStep5Text: "Touchez « Start Broadcast » dans la fenêtre contextuelle iOS — puis revenez à l'accueil et ouvrez n'importe quelle app.",
-  demoCaptionNote: "Recréé à partir des captures de l'App Store de TMirror : le téléphone se duplique via le Partage de connexion dans le navigateur de la Tesla — sans app réceptrice, sans dongle ni matériel supplémentaire.",
   // Comment ça marche.
   howKicker: "Comment ça marche",
   howTitle: "Cinq étapes.<br/>Puis c'est sur le grand écran.",
