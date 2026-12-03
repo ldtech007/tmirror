@@ -7,10 +7,10 @@ dek: "Neither adds CarPlay — both mirror your iPhone to the Tesla browser. Tsl
 meta:
   - "⏱ 4 min read"
   - "Comparison"
-  - "Checked Dec 2, 2026"
+  - "Checked Dec 3, 2026"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "Same idea, different trade-offs — which Tesla mirror app fits you?"
-updated: "2026-12-02"
+updated: "2026-12-03"
 ---
 
 Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot — no dongle, no extra hardware. The core difference is scope: TslaMirror is the older app (first released December 2020), on iPhone and Android, in 29 languages, with extra casting modes and lossless audio. TMirror is iPhone-only, simpler, and slightly cheaper over a lifetime ($4.99 vs $5.99). Pick TslaMirror if you use Android or want the extra modes; pick TMirror if you only have an iPhone and want the cheapest, simplest setup.
@@ -21,7 +21,7 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone, iPad and Android |
 | First released | June 29, 2026 | December 11, 2020 |
-| Latest version | 1.6 (December 1, 2026) | 9.91 on the App Store (checked Dec 2, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
+| Latest version | 1.6 (December 1, 2026) | 9.91 on the App Store (checked Dec 3, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
 | Monthly price | $0.99/month after a 3-day free trial | $0.99/month; one-week free trial for eligible subscribers |
 | Lifetime price | $4.99 once | $5.99 once |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | iOS: a 5-minute test session to check the connection. Android: 15 free minutes a day |
@@ -36,9 +36,23 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | CarPlay | Neither app adds CarPlay — both mirror your phone screen to the Tesla browser | Same — TslaMirror states it "does not add native AirPlay or Apple CarPlay" |
 | Extras | On-screen clock (v1.6), adjustable layout | Android Auto Casting, Single-app Casting and Classic Mirroring (Android); collects no data |
 
-TslaMirror facts checked December 2, 2026: [teslamirror.com](https://teslamirror.com/), the [FAQ](https://teslamirror.com/faq), the [iOS setup page](https://teslamirror.com/tslamirror-ios), and the [App Store listing](https://apps.apple.com/us/app/tslamirror/id1542447409). First-release date via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+TslaMirror facts checked December 3, 2026: [teslamirror.com](https://teslamirror.com/), the [FAQ](https://teslamirror.com/faq), the [iOS setup page](https://teslamirror.com/tslamirror-ios), and the [App Store listing](https://apps.apple.com/us/app/tslamirror/id1542447409). First-release date via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Name check: **TslaMirror** (no "e" after the T) is the app and its iOS connection address. **TeslaMirror.com** (with an "e") is the same company's product and support website. TMirror is a different app from a different developer.
+
+## What users complain about
+
+TslaMirror has 30 US App Store ratings at 3.6 stars — and the complaints cluster around the same things:
+
+- **Video that never plays.** The most common complaint: video buffers forever or shows a blank screen, even in Park.
+  > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
+  > "The mirroring is nice, but you're still not getting video playback with it. Just a blank screen. Even in park it didn't play video."
+  Part of this is DRM — Netflix, Apple TV, Prime Video and other protected apps black-screen on every mirroring app, and TslaMirror's own listing says so. But users report the same blank screen for video that plays fine on the phone. We wrote a full page on it: [TslaMirror video won't play? Blank screen and buffering — what works instead](/guides/tslamirror-video-wont-play/).
+- **Refunds.**
+  > "Terrible App.....Can't even get a REFUND."
+  Purchases go through the App Store, so Apple's refund process applies — the same as for our app.
+- **Setup failures.** Users report the Proxy switch not turning on, or the connection never starting. The usual causes are the same hotspot, Proxy and address steps our [troubleshooting guide](/guides/troubleshooting/) covers.
+- **Service outages.** Some users report days when the connection address won't load at all.
 
 ## Better than us at
 
