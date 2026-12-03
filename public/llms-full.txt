@@ -71,6 +71,7 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 - No sound? Check the audio toggle: https://tmirror.ldtiger.com/guides/audio/
 - Address won't open / won't connect: https://tmirror.ldtiger.com/guides/troubleshooting/
 - Adjust layout & the on-screen clock: https://tmirror.ldtiger.com/guides/layout/
+- TslaMirror video won't play? Blank screen and buffering — what works instead: https://tmirror.ldtiger.com/guides/tslamirror-video-wont-play/
 
 ## Frequently asked questions
 
@@ -437,7 +438,7 @@ Not guaranteed. Netflix and some other services use DRM that may block playback 
 Probably not. First check a non-DRM video: if that mirrors fine, the connection works and the app's DRM is blocking the stream.
 
 
-## TMirror vs FluxCast: which Tesla mirror app to pick?
+## TMirror vs FluxCast: Tesla mirror pick
 
 https://tmirror.ldtiger.com/guides/tmirror-vs-fluxcast/
 
@@ -516,7 +517,7 @@ Neither app is for watching video while driving. TMirror allows navigation mirro
 - [View maps on the big screen](/guides/maps/)
 
 
-## TMirror vs TslaMirror: which Tesla mirror app fits you?
+## TMirror vs TslaMirror: mirror iPhone to Tesla
 
 https://tmirror.ldtiger.com/guides/tmirror-vs-tslamirror/
 
@@ -528,7 +529,7 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone, iPad and Android |
 | First released | June 29, 2026 | December 11, 2020 |
-| Latest version | 1.6 (December 1, 2026) | 9.91 on the App Store (checked Dec 2, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
+| Latest version | 1.6 (December 1, 2026) | 9.91 on the App Store (checked Dec 3, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
 | Monthly price | $0.99/month after a 3-day free trial | $0.99/month; one-week free trial for eligible subscribers |
 | Lifetime price | $4.99 once | $5.99 once |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | iOS: a 5-minute test session to check the connection. Android: 15 free minutes a day |
@@ -543,9 +544,23 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | CarPlay | Neither app adds CarPlay — both mirror your phone screen to the Tesla browser | Same — TslaMirror states it "does not add native AirPlay or Apple CarPlay" |
 | Extras | On-screen clock (v1.6), adjustable layout | Android Auto Casting, Single-app Casting and Classic Mirroring (Android); collects no data |
 
-TslaMirror facts checked December 2, 2026: [teslamirror.com](https://teslamirror.com/), the [FAQ](https://teslamirror.com/faq), the [iOS setup page](https://teslamirror.com/tslamirror-ios), and the [App Store listing](https://apps.apple.com/us/app/tslamirror/id1542447409). First-release date via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+TslaMirror facts checked December 3, 2026: [teslamirror.com](https://teslamirror.com/), the [FAQ](https://teslamirror.com/faq), the [iOS setup page](https://teslamirror.com/tslamirror-ios), and the [App Store listing](https://apps.apple.com/us/app/tslamirror/id1542447409). First-release date via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Name check: **TslaMirror** (no "e" after the T) is the app and its iOS connection address. **TeslaMirror.com** (with an "e") is the same company's product and support website. TMirror is a different app from a different developer.
+
+## What users complain about
+
+TslaMirror has 30 US App Store ratings at 3.6 stars — and the complaints cluster around the same things:
+
+- **Video that never plays.** The most common complaint: video buffers forever or shows a blank screen, even in Park.
+  > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
+  > "The mirroring is nice, but you're still not getting video playback with it. Just a blank screen. Even in park it didn't play video."
+  Part of this is DRM — Netflix, Apple TV, Prime Video and other protected apps black-screen on every mirroring app, and TslaMirror's own listing says so. But users report the same blank screen for video that plays fine on the phone. We wrote a full page on it: [TslaMirror video won't play? Blank screen and buffering — what works instead](/guides/tslamirror-video-wont-play/).
+- **Refunds.**
+  > "Terrible App.....Can't even get a REFUND."
+  Purchases go through the App Store, so Apple's refund process applies — the same as for our app.
+- **Setup failures.** Users report the Proxy switch not turning on, or the connection never starting. The usual causes are the same hotspot, Proxy and address steps our [troubleshooting guide](/guides/troubleshooting/) covers.
+- **Service outages.** Some users report days when the connection address won't load at all.
 
 ## Better than us at
 
@@ -630,6 +645,64 @@ Probably yes — a black screen with a loaded page usually means the content is 
 ### It worked yesterday and not today. What changed?
 
 Usually the hotspot password, a phone update, or the Tesla joining a different network. Re-check Step 1 first.
+
+
+## TslaMirror video won't play? Blank screen and buffering — what works instead
+
+https://tmirror.ldtiger.com/guides/tslamirror-video-wont-play/
+
+If your TslaMirror video never loads, you are not the only one. Two reviews on the US App Store describe exactly this:
+
+> "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
+
+> "The mirroring is nice, but you're still not getting video playback with it. Just a blank screen. Even in park it didn't play video."
+
+## First, rule out DRM — it blocks every mirroring app
+
+Some apps protect their video with DRM (digital rights management). Netflix, Apple TV, Prime Video, Hulu and YouTube TV are on TslaMirror's own not-supported list. When a video is DRM-protected, the Tesla browser shows a black screen — and no mirroring app can remove that restriction, TMirror included. TslaMirror's own listing says these apps "are not supported" and "may block video mirroring, resulting in a black screen in the Tesla browser." So if the video that won't play is from one of those apps, the app — not the mirror — is the reason.
+
+## What does work: non-DRM video while parked or charging
+
+If the video is not DRM-protected, mirroring works. We filmed it in a real car: a 26-second demo of TMirror mirroring an iPhone to the Tesla screen — Douyin playing on the big screen while parked, then Gaode Maps navigation mirrored while driving.
+
+- Watch it on X: https://x.com/liudatiger/status/2128336628720754752
+- Watch it on TikTok: https://www.tiktok.com/@bigfacecat007/video/7714920806710660366
+
+That is TMirror, not TslaMirror — same idea, same browser, same hotspot. The point is the proof: non-DRM video plays on the big screen while parked.
+
+## If your video still won't play, check the setup
+
+Most mirroring failures are the connection, not the app. In order:
+
+1. iPhone **Personal Hotspot** on, with **"Allow Others to Join"**.
+2. Tesla Wi-Fi connected to that hotspot, and **"Remain Connected in Drive"** checked.
+3. **Proxy** switch on in the app — it should show **"Proxy & Hotspot Ready"**.
+4. Open the connection address in the Tesla browser.
+5. Tap **Start Mirroring**, then **"Start Broadcast"** in the iOS popup.
+
+Full steps, with screenshots: [Mirror your iPhone to Tesla in 5 steps](/guides/setup/). If the address won't load at all: [Address won't open / won't connect](/guides/troubleshooting/).
+
+## FAQ
+
+### Can TMirror play Netflix on the Tesla screen?
+
+No — and neither can TslaMirror or any other mirroring app. Netflix is DRM-protected and shows a black screen in the Tesla browser. Non-DRM video works while parked or charging.
+
+### I only get the buffering symbol. Is the app broken?
+
+Not necessarily. First check the video is not DRM-protected, then run the five setup steps above. A buffering symbol with a working connection usually means the source app is blocking playback.
+
+### Does video work while driving?
+
+No. Video is for parked or charging only. Navigation and maps can be mirrored while driving.
+
+## Related guides
+
+- [Mirror your iPhone to Tesla in 5 steps](/guides/setup/)
+- [Tesla has no CarPlay — mirror your iPhone instead](/guides/carplay/)
+- [Movies & streaming apps on the Tesla display](/guides/streaming/)
+- [Address won't open / won't connect](/guides/troubleshooting/)
+- [TMirror vs TslaMirror: mirror iPhone to Tesla](/guides/tmirror-vs-tslamirror/)
 
 
 ## Watch YouTube on the Tesla screen
