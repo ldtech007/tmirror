@@ -10,7 +10,7 @@ meta:
   - "Vérifié le 2 déc. 2026"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "La même idée, des compromis différents — laquelle vous convient ?"
-updated: "2026-12-02"
+updated: "2026-12-03"
 ---
 
 Ni TMirror ni TslaMirror n'ajoutent CarPlay à une Tesla. Les deux reflètent l'écran de votre iPhone sur le navigateur de la Tesla via le partage de connexion du téléphone. La différence clé, c'est l'étendue : TslaMirror est l'app la plus ancienne (2020), sur iPhone et Android, en 29 langues, avec des modes de diffusion et de l'audio sans perte. TMirror est réservée à l'iPhone, plus simple et moins chère (4,99 $ contre 5,99 $). Choisissez TslaMirror si vous utilisez Android ou si vous voulez les modes supplémentaires ; choisissez TMirror si vous n'avez qu'un iPhone, pour le plus simple.
@@ -36,9 +36,26 @@ Ni TMirror ni TslaMirror n'ajoutent CarPlay à une Tesla. Les deux reflètent l'
 | CarPlay | Aucune des deux apps n'ajoute CarPlay — les deux reflètent l'écran du téléphone sur le navigateur Tesla | Pareil — TslaMirror précise qu'elle « does not add native AirPlay or Apple CarPlay » |
 | Extras | Horloge à l'écran (v1.6), mise en page ajustable | Android Auto Casting, Single-app Casting et Classic Mirroring (Android) ; ne collecte aucune donnée |
 
-Faits TslaMirror vérifiés le 2 décembre 2026 : [teslamirror.com](https://teslamirror.com/), la [FAQ](https://teslamirror.com/faq), la [page de configuration iOS](https://teslamirror.com/tslamirror-ios) et l'[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Date de première sortie via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Faits TMirror tirés de ce site et de l'[App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+Faits TslaMirror vérifiés le 3 décembre 2026 : [teslamirror.com](https://teslamirror.com/), la [FAQ](https://teslamirror.com/faq), la [page de configuration iOS](https://teslamirror.com/tslamirror-ios) et l'[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Date de première sortie via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Faits TMirror tirés de ce site et de l'[App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Attention au nom : **TslaMirror** (sans « e » après le T) est l'app et son adresse de connexion iOS. **TeslaMirror.com** (avec un « e ») est le site produit et support de la même entreprise. TMirror est une autre app, d'un autre développeur.
+
+## Ce dont se plaignent les utilisateurs
+
+TslaMirror compte 30 avis sur l'App Store américain, avec 3,6 étoiles — et les plaintes reviennent toujours sur les mêmes points :
+
+- **La vidéo qui ne se lance jamais.** La plainte la plus fréquente : la vidéo reste bloquée en chargement ou n'affiche qu'un écran noir, même à l'arrêt.
+  > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
+  > Traduction : « J'avais espoir, mais la vidéo ne se lance pas. Elle marche très bien sur mon iPhone, mais elle ne charge pas et ne s'affiche pas sur l'écran de la Tesla. Juste le symbole de chargement. Très déçu. »
+  > "The mirroring is nice, but you're still not getting video playback with it. Just a blank screen. Even in park it didn't play video."
+  > Traduction : « La recopie est bien, mais on n'obtient toujours pas de lecture vidéo avec. Juste un écran noir. Même à l'arrêt, aucune vidéo ne se lançait. »
+  Une partie vient du DRM : Netflix, Apple TV, Prime Video et les autres apps protégées affichent un écran noir sur toutes les apps de recopie, et TslaMirror l'écrit lui-même dans sa fiche. Mais les utilisateurs signalent le même écran noir pour des vidéos qui marchent très bien sur le téléphone. Nous avons consacré une page entière à ce sujet : [La vidéo TslaMirror ne se lance pas ? Écran noir et mise en mémoire tampon : ce qui fonctionne à la place](/fr/guides/tslamirror-video-wont-play/).
+- **Remboursements.**
+  > "Terrible App.....Can't even get a REFUND."
+  > Traduction : « App horrible… Impossible même d'obtenir un remboursement. »
+  Les achats passent par l'App Store, donc c'est la procédure de remboursement d'Apple qui s'applique — comme pour notre app.
+- **Échecs de configuration.** Des utilisateurs disent que l'interrupteur Proxy ne s'allume pas, ou que la connexion ne démarre jamais. Les causes habituelles sont les mêmes étapes de hotspot, de Proxy et d'adresse que couvre notre [guide de dépannage](/fr/guides/troubleshooting/).
+- **Pannes.** Certains utilisateurs rapportent des jours où l'adresse de connexion ne charge pas du tout.
 
 ## Ce qu'ils font mieux que nous
 
