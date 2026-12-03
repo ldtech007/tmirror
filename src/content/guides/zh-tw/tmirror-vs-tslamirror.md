@@ -7,10 +7,10 @@ dek: "兩個都不會加上 CarPlay——都是把 iPhone 鏡像到 Tesla 瀏覽
 meta:
   - "⏱ 4 分鐘讀完"
   - "比較"
-  - "2026 年 12 月 2 日核對"
+  - "2026 年 12 月 3 日核對"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "同樣的想法，不同的取捨——哪個適合你？"
-updated: "2026-12-02"
+updated: "2026-12-03"
 ---
 
 TMirror 和 TslaMirror 都不會給 Tesla 加上 CarPlay。兩者都是透過手機個人熱點，把 iPhone 畫面鏡像到 Tesla 內建瀏覽器——不需要 dongle、不需要額外硬體。核心差別是覆蓋範圍：TslaMirror 是老牌 App（2020 年 12 月起），支援 iPhone 與 Android、29 種語言，還有額外的投放模式與無損音訊。TMirror 只支援 iPhone、更簡單，買斷也便宜一點（$4.99 對 $5.99）。用 Android 或想要額外模式的人選 TslaMirror；只有 iPhone、想要最便宜最簡單的人選 TMirror。
@@ -21,7 +21,7 @@ TMirror 和 TslaMirror 都不會給 Tesla 加上 CarPlay。兩者都是透過手
 | --- | --- | --- |
 | 平台 | iPhone 與 iPad | iPhone、iPad 與 Android |
 | 首次上架 | 2026 年 6 月 29 日 | 2020 年 12 月 11 日 |
-| 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上為 9.91（2026 年 12 月 2 日核對）。官網更新日誌列出 9.90（build 218），2026 年 11 月 24 日 |
+| 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上為 9.91（2026 年 12 月 3 日核對）。官網更新日誌列出 9.90（build 218），2026 年 11 月 24 日 |
 | 月費 | 3 天免費試用後 $0.99/月 | $0.99/月。符合資格者有一週免費試用 |
 | 買斷 | $4.99 一次 | $5.99 一次 |
 | 免費額度 | 首日 10 分鐘，之後每天 5 分鐘——計時只在真正鏡像時走 | iOS：5 分鐘測試連線。Android：每天 15 分鐘免費 |
@@ -36,9 +36,26 @@ TMirror 和 TslaMirror 都不會給 Tesla 加上 CarPlay。兩者都是透過手
 | CarPlay | 兩個 App 都不會加上 CarPlay——只是把手機畫面鏡像到 Tesla 瀏覽器 | 相同——TslaMirror 明確寫著「does not add native AirPlay or Apple CarPlay」 |
 | 其他 | 螢幕時鐘（v1.6）、可調版面 | Android Auto Casting、Single-app Casting、Classic Mirroring（Android）。不收集資料 |
 
-TslaMirror 事實於 2026 年 12 月 2 日核對：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS 設定頁](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。首次上架日期來自 [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409)。TMirror 事實來自本站與 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。
+TslaMirror 事實於 2026 年 12 月 3 日核對：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS 設定頁](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。首次上架日期來自 [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409)。TMirror 事實來自本站與 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。
 
 > 名稱提醒：**TslaMirror**（T 後面沒有 e）是 App 名稱與 iOS 連線網址。**TeslaMirror.com**（有 e）是同一家公司的產品與支援網站。TMirror 是另一家開發者的另一個 App。
+
+## 用戶都在抱怨什麼
+
+TslaMirror 在美國 App Store 有 30 則評分、3.6 顆星，抱怨集中在同樣的幾件事上：
+
+- **影片一直放不出來。** 最常見的抱怨：影片一直緩衝，或者只剩黑屏，停車時也一樣。
+  > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
+  > 譯文：本來挺期待的，結果影片放不出來。在我 iPhone 上放得好好的，到了特斯拉螢幕上就是載入不出來，只剩一個緩衝符號。太失望了。
+  > "The mirroring is nice, but you're still not getting video playback with it. Just a blank screen. Even in park it didn't play video."
+  > 譯文：投屏本身不錯，但影片還是放不出來，只剩黑屏。停車時也沒放出來。
+  一部分原因是 DRM——Netflix、Apple TV、Prime Video 等受保護的 App 在任何投屏 App 上都會黑屏，TslaMirror 自己的頁面上也這麼寫。但用戶反映，在手機上能正常播放的影片也會出現同樣的黑屏。我們專門寫了一頁：[TslaMirror 影片放不出來？黑屏和一直緩衝——能用的辦法](/zh-tw/guides/tslamirror-video-wont-play/)。
+- **退款。**
+  > "Terrible App.....Can't even get a REFUND."
+  > 譯文：爛 App……連退款都退不回來。
+  購買走 App Store，所以適用蘋果的退款流程——跟我們的 App 一樣。
+- **設定失敗。** 有用戶反映 Proxy 開關打不開，或者連線根本啟動不了。常見原因還是熱點、Proxy、位址這幾步，我們的[故障排查](/zh-tw/guides/troubleshooting/)裡都有。
+- **服務中斷。** 有用戶反映某些日子連線位址完全打不開。
 
 ## 對方比我們好的地方
 
