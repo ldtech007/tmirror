@@ -10,7 +10,7 @@ meta:
   - "Verificado em 2 dez 2026"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "A mesma ideia, com vantagens diferentes — qual combina com você?"
-updated: "2026-12-02"
+updated: "2026-12-03"
 ---
 
 Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a tela do seu iPhone no navegador embutido do Tesla usando o hotspot do telefone. A diferença central é o alcance: o TslaMirror é o app mais antigo (2020), está no iPhone e no Android, em 29 idiomas, com extras e áudio sem perdas. O TMirror é só para iPhone, mais simples e barato ($4.99 contra $5.99). Escolha o TslaMirror se usa Android ou quer os modos extras; escolha o TMirror se só tem iPhone e quer o mais barato.
@@ -36,9 +36,26 @@ Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a 
 | CarPlay | Nenhum dos apps adiciona CarPlay — os dois espelham a tela do telefone no navegador do Tesla | Igual — o TslaMirror diz que "does not add native AirPlay or Apple CarPlay" |
 | Extras | Relógio na tela (v1.6), layout ajustável | Android Auto Casting, Single-app Casting e Classic Mirroring (Android); não coleta dados |
 
-Fatos do TslaMirror verificados em 2 de dezembro de 2026: [teslamirror.com](https://teslamirror.com/), o [FAQ](https://teslamirror.com/faq), a [página de configuração do iOS](https://teslamirror.com/tslamirror-ios) e a [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Data do primeiro lançamento via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Fatos do TMirror deste site e da [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+Fatos do TslaMirror verificados em 3 de dezembro de 2026: [teslamirror.com](https://teslamirror.com/), o [FAQ](https://teslamirror.com/faq), a [página de configuração do iOS](https://teslamirror.com/tslamirror-ios) e a [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Data do primeiro lançamento via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Fatos do TMirror deste site e da [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Atenção ao nome: **TslaMirror** (sem "e" depois do T) é o app e seu endereço de conexão no iOS. **TeslaMirror.com** (com "e") é o site de produto e suporte da mesma empresa. O TMirror é outro app, de outro desenvolvedor.
+
+## Do que os usuários reclamam
+
+O TslaMirror tem 30 avaliações na App Store dos EUA, com 3,6 estrelas — e as reclamações se concentram sempre nos mesmos pontos:
+
+- **O vídeo nunca reproduz.** A reclamação mais comum: o vídeo fica carregando para sempre ou mostra só uma tela preta, mesmo estacionado.
+  > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
+  > Tradução: «Tinha esperança, mas o vídeo não reproduz. No meu iPhone funciona bem, mas na tela do Tesla não carrega nem aparece. Só mostra o símbolo de carregamento. Muito decepcionante.»
+  > "The mirroring is nice, but you're still not getting video playback with it. Just a blank screen. Even in park it didn't play video."
+  > Tradução: «O espelhamento é bom, mas você continua sem reprodução de vídeo. Só uma tela preta. Nem estacionado o vídeo tocou.»
+  Parte disso é DRM — Netflix, Apple TV, Prime Video e outros apps protegidos mostram tela preta em qualquer app de espelhamento, e o próprio TslaMirror diz isso na sua página. Mas os usuários relatam a mesma tela preta com vídeos que funcionam bem no telefone. Escrevemos uma página inteira sobre isso: [O vídeo do TslaMirror não reproduz? Tela preta e buffering — o que funciona no lugar](/pt-br/guides/tslamirror-video-wont-play/).
+- **Reembolsos.**
+  > "Terrible App.....Can't even get a REFUND."
+  > Tradução: «App terrível… Nem consigo um reembolso.»
+  As compras passam pela App Store, então vale o processo de reembolso da Apple — o mesmo que para o nosso app.
+- **Falhas na configuração.** Usuários relatam que o interruptor do Proxy não liga, ou que a conexão nunca começa. As causas usuais são os mesmos passos de hotspot, Proxy e endereço que o nosso [guia de solução de problemas](/pt-br/guides/troubleshooting/) cobre.
+- **Quedas do serviço.** Alguns usuários relatam dias em que o endereço de conexão não carrega de jeito nenhum.
 
 ## No que eles são melhores que nós
 
