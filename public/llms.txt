@@ -71,6 +71,7 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 - No sound? Check the audio toggle: https://tmirror.ldtiger.com/guides/audio/
 - Address won't open / won't connect: https://tmirror.ldtiger.com/guides/troubleshooting/
 - Adjust layout & the on-screen clock: https://tmirror.ldtiger.com/guides/layout/
+- TslaMirror video won't play? Blank screen and buffering — what works instead: https://tmirror.ldtiger.com/guides/tslamirror-video-wont-play/
 
 ## Frequently asked questions
 
