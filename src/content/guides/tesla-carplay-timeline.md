@@ -3,7 +3,7 @@ title: "Tesla CarPlay 2026: the timeline so far"
 scenario: "CarPlay • Timeline"
 category: "help"
 pair: "Tesla → CarPlay"
-dek: "No Tesla ships with CarPlay yet. Here is everything actually reported — Bloomberg's testing story, the missed target, the developer demo, and the latest rumor — with what is confirmed and what is not."
+dek: "No Tesla ships with CarPlay yet. Everything actually reported — Bloomberg's testing story, the missed target, the developer demo, and the latest rumor."
 meta:
   - "⏱ 4 min read"
   - "Timeline"
