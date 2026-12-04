@@ -1,9 +1,9 @@
 ---
-title: "¿El video de TslaMirror no se reproduce? Pantalla en negro y buffering: qué funciona en su lugar"
+title: "¿El video de TslaMirror no se reproduce?"
 scenario: "Solución • Ayuda"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "Usuarios de TslaMirror reportan videos que se quedan cargando para siempre o muestran solo una pantalla en negro, incluso aparcado. Las apps con DRM muestran pantalla en negro en todas las apps de duplicación. El video sin DRM funciona aparcado o cargando: aquí tienes qué probar, con una demo real en el coche."
+dek: "Los videos de TslaMirror cargan sin fin o quedan en negro, incluso aparcado. Las apps con DRM muestran negro en todas partes."
 meta:
   - "⏱ 3 min de lectura"
   - "Solución"
