@@ -3,7 +3,7 @@ title: "Layout & Bildschirmuhr anpassen"
 scenario: "Layout • v1.6"
 category: "customise"
 pair: "iPhone → Tesla-Browser"
-dek: "Bewege und passe das gespiegelte Bild nach deinen Wünschen an und nutze die Bildschirmuhr, die es seit v1.6 gibt – tippe darauf, um sie jederzeit auszublenden."
+dek: "Bewege und passe das gespiegelte Bild nach deinen Wünschen an und nutze die Bildschirmuhr seit v1.6 — tippe darauf, um sie auszublenden."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "v1.6"
