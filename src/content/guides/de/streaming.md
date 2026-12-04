@@ -3,7 +3,7 @@ title: "YouTube im Tesla ansehen, während er lädt"
 scenario: "Streaming • Geparkt"
 category: "video"
 pair: "iPhone → Tesla-Browser"
-dek: "Spiegle eine Streaming-App auf das Tesla-Display, während du geparkt bist oder lädst – mit einer ehrlichen Warnung vorab: Manche Dienste blockieren die Wiedergabe, also teste zuerst mit einem Video ohne DRM-Schutz."
+dek: "Spiegle eine Streaming-App auf das Tesla-Display, während du geparkt bist oder lädst. Achtung: Manche Dienste blockieren die Wiedergabe."
 meta:
   - "⏱ 3 Min. Lesezeit"
   - "Nur geparkt"
