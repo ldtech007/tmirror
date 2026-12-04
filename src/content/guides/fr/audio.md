@@ -3,7 +3,7 @@ title: "Pas de son ? Vérifiez le réglage audio"
 scenario: "Audio • Aide"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Une image sans son vient en général du réglage audio dans le panneau de contrôle du navigateur de la Tesla, du volume de votre téléphone ou du contenu lui-même. Vérifiez dans cet ordre."
+dek: "Une image sans son vient en général du réglage audio du navigateur de la Tesla, du volume du téléphone ou du contenu. Vérifiez dans cet ordre."
 meta:
   - "⏱ 2 min de lecture"
   - "Son"
