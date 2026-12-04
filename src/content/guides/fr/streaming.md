@@ -3,7 +3,7 @@ title: "Regarder YouTube dans votre Tesla en charge"
 scenario: "Streaming • Garé"
 category: "video"
 pair: "iPhone → navigateur Tesla"
-dek: "Dupliquez une app de streaming sur l'écran de la Tesla pendant que la voiture est garée ou en charge — avec un avertissement honnête d'abord : certains services bloquent la lecture, alors testez avec une vidéo non protégée par DRM."
+dek: "Dupliquez une app de streaming sur l'écran de la Tesla, voiture garée ou en charge. Avertissement : certains services bloquent la lecture."
 meta:
   - "⏱ 3 min de lecture"
   - "Garé uniquement"
