@@ -3,7 +3,7 @@ title: "Veja mapas na tela grande"
 scenario: "Mapas • Dirigindo"
 category: "everyday"
 pair: "iPhone → Tesla browser"
-dek: "Espelhe a navegação do celular no navegador do Tesla — o único uso que funciona dirigindo. Defina o destino antes de sair e não toque no celular em movimento."
+dek: "Espelhe a navegação do celular no navegador do Tesla — o único uso que funciona dirigindo. Defina o destino antes de sair."
 meta:
   - "⏱ 3 min de leitura"
   - "Pode dirigindo"
