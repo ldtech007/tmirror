@@ -1,9 +1,9 @@
 ---
-title: "Apps de duplicación de pantalla de Tesla comparadas 2026"
+title: "Apps de duplicación de Tesla comparadas 2026"
 scenario: "Comparación • Apps de duplicación"
 category: "help"
 pair: "iPhone → Navegador de Tesla"
-dek: "Siete apps que ponen tu teléfono en la pantalla de Tesla — niveles gratuitos, valoraciones del App Store, soporte de Android y DRM, revisados el 4 de diciembre de 2026."
+dek: "Siete apps que ponen tu teléfono en la pantalla de Tesla — niveles gratuitos, valoraciones, Android y DRM, revisados el 4 de diciembre de 2026."
 meta:
   - "⏱ 5 min de lectura"
   - "Comparación"
