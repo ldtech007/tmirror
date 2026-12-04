@@ -3,7 +3,7 @@ title: "L'adresse ne s'ouvre pas / ne se connecte pas"
 scenario: "Dépannage • Aide"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Si la page ne se charge pas ou si l'image n'apparaît jamais, la cause est presque toujours le partage de connexion, l'interrupteur Proxy ou l'adresse. Vérifiez dans cet ordre."
+dek: "Si la page ne se charge pas ou si l'image n'apparaît jamais, la cause est presque toujours le partage de connexion, le Proxy ou l'adresse."
 meta:
   - "⏱ 3 min de lecture"
   - "Dépannage"
