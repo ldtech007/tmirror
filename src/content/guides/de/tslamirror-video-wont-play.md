@@ -1,9 +1,9 @@
 ---
-title: "TslaMirror-Video spielt nicht ab? Schwarzer Bildschirm und Puffern — was stattdessen funktioniert"
+title: "TslaMirror-Video schwarz? Was stattdessen hilft"
 scenario: "Reparieren • Hilfe"
 category: "help"
 pair: "iPhone → Tesla-Browser"
-dek: "TslaMirror-Nutzer berichten von Videos, die endlos puffern oder nur einen schwarzen Bildschirm zeigen — selbst im Parkmodus. DRM-geschützte Apps zeigen bei jeder Spiegelungs-App einen schwarzen Bildschirm. Video ohne DRM funktioniert im Stand oder beim Laden: Hier steht, was hilft — mit einer echten Demo aus dem Auto."
+dek: "TslaMirror-Videos puffern endlos oder zeigen nur schwarz — selbst im Parkmodus. DRM-Apps zeigen überall schwarz; Video ohne DRM funktioniert."
 meta:
   - "⏱ 3 Min. Lesezeit"
   - "Reparieren"
