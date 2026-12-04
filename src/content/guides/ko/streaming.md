@@ -1,5 +1,5 @@
 ---
-title: "Tesla 디스플레이에서 영화와 스트리밍 앱 보기"
+title: "충전 중에 Tesla에서 YouTube 보기"
 scenario: "스트리밍 • 주차 중"
 category: "video"
 pair: "iPhone → Tesla browser"
@@ -12,6 +12,8 @@ cardTitle: "스트리밍, 솔직하게."
 cardDek: "일부 서비스는 재생을 차단합니다. 먼저 DRM이 적용되지 않은 영상으로 테스트하세요."
 updated: "2026-12-02"
 ---
+
+네, 주차 중이거나 충전 중일 때 가능합니다. TMirror로 iPhone을 Tesla 디스플레이에 미러링한 뒤, 휴대폰에서 YouTube나 다른 영상 앱을 재생하세요. Netflix 등 일부 서비스는 DRM 때문에 재생이 차단될 수 있으니, 먼저 DRM이 적용되지 않은 영상으로 테스트하세요.
 
 TMirror로 스트리밍 앱을 Tesla 디스플레이에 띄울 수는 있지만, 모든 서비스가 재생된다고 약속할 수는 없습니다. 스트리밍 앱은 콘텐츠를 보호(DRM)하고, Tesla 디스플레이가 곧 브라우저이기 때문에 재생이 거부될 수 있습니다. 자리에 앉기 전에 아래 박스를 먼저 읽어 주세요.
 
