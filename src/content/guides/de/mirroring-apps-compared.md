@@ -1,9 +1,9 @@
 ---
-title: "Tesla-Bildschirmspiegelungs-Apps im Vergleich 2026"
+title: "Tesla-Spiegel-Apps im Vergleich 2026"
 scenario: "Vergleich • Spiegel-Apps"
 category: "help"
 pair: "iPhone → Tesla-Browser"
-dek: "Sieben Apps, die dein Handy auf den Tesla-Bildschirm bringen — kostenlose Stufen, App-Store-Bewertungen, Android-Unterstützung und DRM, geprüft am 4. Dezember 2026."
+dek: "Sieben Apps, die dein Handy auf den Tesla-Bildschirm bringen — kostenlose Stufen, App-Store-Bewertungen, Android und DRM, geprüft am 4. Dezember 2026."
 meta:
   - "⏱ 5 Min. Lesezeit"
   - "Vergleich"
