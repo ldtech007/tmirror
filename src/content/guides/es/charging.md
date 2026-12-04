@@ -3,7 +3,7 @@ title: "Ver videos mientras cargas"
 scenario: "Estacionado • Cargando"
 category: "video"
 pair: "iPhone → Tesla browser"
-dek: "Conecta el auto, duplica tu teléfono y mira en la pantalla de Tesla mientras el auto carga. El video es solo para cuando el auto está estacionado o cargando, nunca mientras conduces."
+dek: "Conecta el auto, duplica tu teléfono y mira en la pantalla de Tesla al cargar. Video solo con el auto estacionado o cargando, nunca conduciendo."
 meta:
   - "⏱ 3 min de lectura"
   - "Solo estacionado"
