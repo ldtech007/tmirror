@@ -1,5 +1,5 @@
 ---
-title: "在 Tesla 大屏上看电影和流媒体 App"
+title: "充电时在 Tesla 上看 YouTube"
 scenario: "流媒体 • 停车时"
 category: "video"
 pair: "iPhone → Tesla browser"
@@ -12,6 +12,8 @@ cardTitle: "流媒体，实话实说。"
 cardDek: "有些服务会阻止播放。先用不受 DRM 保护的视频测试。"
 updated: "2026-12-02"
 ---
+
+可以——停车或充电时。先用 TMirror 把 iPhone 投到 Tesla 大屏上，再在手机上播放 YouTube 或其他视频 App。Netflix 等部分服务可能因 DRM 阻止播放，请先用不受 DRM 保护的视频测试。
 
 TMirror 能把流媒体 App 显示在 Tesla 大屏上，但不能保证每个服务都能播。流媒体 App 会保护内容（DRM），而 Tesla 大屏本质上是个浏览器，可能会被拒绝播放。坐下来之前，先看下面这段。
 
