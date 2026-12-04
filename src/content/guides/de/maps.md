@@ -3,7 +3,7 @@ title: "Karten auf dem großen Bildschirm ansehen"
 scenario: "Karten • Fahrt"
 category: "everyday"
 pair: "iPhone → Tesla-Browser"
-dek: "Spiegle die Navigation deines Handys auf den Tesla-Browser – der eine Anwendungsfall, der auch während der Fahrt funktioniert. Lege das Ziel vor der Abfahrt fest und fasse das Handy unterwegs nicht an."
+dek: "Spiegle die Navigation deines Handys auf den Tesla-Browser — der eine Fall, der auch während der Fahrt funktioniert. Lege das Ziel vor der Abfahrt fest."
 meta:
   - "⏱ 3 Min. Lesezeit"
   - "Fahren OK"
