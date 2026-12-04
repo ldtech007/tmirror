@@ -3,7 +3,7 @@ title: "Ver YouTube en la pantalla de Tesla"
 scenario: "YouTube • Estacionado"
 category: "video"
 pair: "iPhone → Tesla browser"
-dek: "Duplica la app de YouTube de tu teléfono en la pantalla de Tesla mientras el auto está estacionado o cargando, y controla la reproducción desde tu teléfono."
+dek: "Duplica la app de YouTube de tu teléfono en la pantalla de Tesla mientras el auto está estacionado o cargando, y controla todo desde tu teléfono."
 meta:
   - "⏱ 3 min de lectura"
   - "Solo estacionado"
