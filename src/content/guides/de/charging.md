@@ -3,7 +3,7 @@ title: "Videos schauen beim Laden"
 scenario: "Geparkt • Lädt"
 category: "video"
 pair: "iPhone → Tesla-Browser"
-dek: "Einstecken, Handy spiegeln und auf dem Tesla-Display schauen, während das Auto lädt. Video ist nur für geparkt oder beim Laden gedacht – niemals während der Fahrt."
+dek: "Einstecken, Handy spiegeln und auf dem Tesla-Display schauen, während das Auto lädt. Video nur im Stand oder beim Laden — niemals während der Fahrt."
 meta:
   - "⏱ 3 Min. Lesezeit"
   - "Nur geparkt"
