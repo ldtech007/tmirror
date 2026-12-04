@@ -1,9 +1,9 @@
 ---
-title: "CarPlay vs app de espelhamento vs adaptador: opções para Tesla comparadas"
+title: "CarPlay vs espelhamento vs adaptador para Tesla"
 scenario: "Comparação • Opções de CarPlay"
 category: "help"
 pair: "Tesla → Seu celular"
-dek: "Quatro formas de colocar seu celular na tela do Tesla — CarPlay nativo, adaptador de hardware, app de espelhamento ou o navegador embutido — e o que cada uma realmente faz."
+dek: "Quatro formas de colocar seu celular na tela do Tesla — CarPlay nativo, adaptador, app de espelhamento ou navegador — e o que cada uma faz."
 meta:
   - "⏱ 4 min de leitura"
   - "Comparação"
