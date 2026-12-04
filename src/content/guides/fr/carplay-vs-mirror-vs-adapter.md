@@ -1,9 +1,9 @@
 ---
-title: "CarPlay vs app de duplication vs adaptateur : les options Tesla comparées"
+title: "CarPlay vs duplication vs adaptateur pour Tesla"
 scenario: "Comparaison • Options CarPlay"
 category: "help"
 pair: "Tesla → Votre téléphone"
-dek: "Quatre façons de mettre votre téléphone sur l'écran Tesla — CarPlay natif, un adaptateur matériel, une app de duplication ou le navigateur intégré — et ce que chacune fait vraiment."
+dek: "Quatre façons de mettre votre téléphone sur l'écran Tesla — CarPlay natif, adaptateur, app de duplication ou navigateur — et ce que chacune fait vraiment."
 meta:
   - "⏱ 4 min de lecture"
   - "Comparaison"
