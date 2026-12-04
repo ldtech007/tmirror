@@ -3,7 +3,7 @@ title: "Tesla CarPlay 2026: a linha do tempo até agora"
 scenario: "CarPlay • Linha do tempo"
 category: "help"
 pair: "Tesla → CarPlay"
-dek: "Nenhum Tesla sai de fábrica com CarPlay ainda. Aqui está tudo o que foi de fato noticiado — a reportagem da Bloomberg sobre os testes, a meta perdida, a demonstração dos desenvolvedores e o rumor mais recente — com o que está confirmado e o que não está."
+dek: "Nenhum Tesla sai de fábrica com CarPlay ainda. Tudo o que foi noticiado — testes da Bloomberg, meta perdida, demo, rumor mais recente."
 meta:
   - "⏱ 4 min de leitura"
   - "Linha do tempo"
