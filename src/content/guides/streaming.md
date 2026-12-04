@@ -1,5 +1,5 @@
 ---
-title: "Movies & streaming apps on the Tesla display"
+title: "Watch YouTube in your Tesla while charging"
 scenario: "Streaming • Parked"
 category: "video"
 pair: "iPhone → Tesla browser"
@@ -12,6 +12,8 @@ cardTitle: "Streaming, honestly."
 cardDek: "Some services block playback. Test with a non-DRM video first."
 updated: "2026-12-02"
 ---
+
+Yes — while parked or charging. Mirror your iPhone to the Tesla display with TMirror, then play YouTube or another video app on your phone. Netflix and some services may block playback with DRM, so test with a non-DRM video first.
 
 TMirror can show a streaming app on the Tesla display, but it cannot promise every service will play. Streaming apps protect their content (DRM), and a browser — which is what the Tesla display is — may be refused playback. Read the box below before you settle in.
 
