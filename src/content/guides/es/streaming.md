@@ -3,7 +3,7 @@ title: "Mira YouTube en tu Tesla mientras carga"
 scenario: "Streaming • Estacionado"
 category: "video"
 pair: "iPhone → Tesla browser"
-dek: "Duplica una app de streaming en la pantalla de Tesla mientras el auto está estacionado o cargando, con una advertencia honesta primero: algunos servicios bloquean la reproducción, así que prueba con un video sin DRM."
+dek: "Duplica una app de streaming en la pantalla de Tesla, con el auto estacionado o cargando. Advertencia: algunos servicios bloquean la reproducción."
 meta:
   - "⏱ 3 min de lectura"
   - "Solo estacionado"
