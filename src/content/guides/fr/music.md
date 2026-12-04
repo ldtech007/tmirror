@@ -3,7 +3,7 @@ title: "Musique et podcasts dans la voiture"
 scenario: "Musique • Quotidien"
 category: "everyday"
 pair: "iPhone → navigateur Tesla"
-dek: "Lancez de la musique ou un podcast sur votre téléphone et écoutez-le sur l'écran de la Tesla avec le son synchronisé. Choisissez votre playlist avant de conduire."
+dek: "Lancez de la musique ou un podcast sur votre téléphone et écoutez-le sur l'écran de la Tesla, son synchronisé. Choisissez votre playlist avant de conduire."
 meta:
   - "⏱ 2 min de lecture"
   - "Audio"
