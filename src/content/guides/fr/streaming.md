@@ -1,5 +1,5 @@
 ---
-title: "Films et apps de streaming sur l'écran de la Tesla"
+title: "Regarder YouTube dans votre Tesla en charge"
 scenario: "Streaming • Garé"
 category: "video"
 pair: "iPhone → navigateur Tesla"
@@ -12,6 +12,8 @@ cardTitle: "Le streaming, en toute honnêteté."
 cardDek: "Certains services bloquent la lecture. Testez d'abord avec une vidéo non protégée par DRM."
 updated: "2026-12-02"
 ---
+
+Oui, quand la voiture est garée ou en charge. Dupliquez votre iPhone sur l'écran de la Tesla avec TMirror, puis lancez YouTube ou une autre app vidéo sur votre téléphone. Netflix et certains services peuvent bloquer la lecture avec des DRM : testez d'abord avec une vidéo non protégée par DRM.
 
 TMirror peut afficher une app de streaming sur l'écran de la Tesla, mais il ne peut pas garantir que chaque service se lira. Les apps de streaming protègent leurs contenus (DRM), et un navigateur — ce qu'est l'écran de la Tesla — peut se voir refuser la lecture. Lisez l'encadré ci-dessous avant de vous installer.
 
