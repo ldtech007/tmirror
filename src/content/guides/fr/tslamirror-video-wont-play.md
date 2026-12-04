@@ -1,9 +1,9 @@
 ---
-title: "La vidéo TslaMirror ne se lance pas ? Écran noir et mise en mémoire tampon : ce qui fonctionne à la place"
+title: "La vidéo TslaMirror ne se lance pas ?"
 scenario: "Dépannage • Aide"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Des utilisateurs de TslaMirror signalent des vidéos bloquées en chargement ou un simple écran noir, même à l'arrêt. Les apps protégées par DRM affichent un écran noir sur toutes les apps de recopie. La vidéo sans DRM fonctionne à l'arrêt ou en charge : voici quoi essayer, avec une démo réelle en voiture."
+dek: "Les vidéos TslaMirror restent bloquées en chargement ou sur un écran noir, même à l'arrêt. Les apps DRM affichent un écran noir partout."
 meta:
   - "⏱ 3 min de lecture"
   - "Dépannage"
