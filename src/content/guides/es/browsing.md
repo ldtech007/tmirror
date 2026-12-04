@@ -3,7 +3,7 @@ title: "Navegar por internet en la pantalla de Tesla"
 scenario: "Web • Estacionado"
 category: "everyday"
 pair: "iPhone → Tesla browser"
-dek: "Duplica el navegador de tu teléfono en la pantalla de Tesla mientras el auto está estacionado o cargando: una pantalla más grande para leer, comprar o buscar algo."
+dek: "Duplica el navegador de tu teléfono en la pantalla de Tesla mientras el auto está estacionado o cargando: una pantalla más grande para leer o comprar."
 meta:
   - "⏱ 2 min de lectura"
   - "Solo estacionado"
