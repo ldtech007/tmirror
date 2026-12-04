@@ -3,7 +3,7 @@ title: "Apps de duplication d'écran Tesla comparées 2026"
 scenario: "Comparaison • Apps de duplication"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Sept apps qui mettent votre téléphone sur l'écran Tesla — offres gratuites, notes de l'App Store, prise en charge d'Android et DRM, vérifiés le 4 décembre 2026."
+dek: "Sept apps qui mettent votre téléphone sur l'écran Tesla — offres gratuites, notes de l'App Store, Android et DRM, vérifiés le 4 décembre 2026."
 meta:
   - "⏱ 5 min de lecture"
   - "Comparaison"
