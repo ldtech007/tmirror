@@ -3,7 +3,7 @@ title: "Tesla CarPlay 2026: die Zeitachse bis heute"
 scenario: "CarPlay • Zeitachse"
 category: "help"
 pair: "Tesla → CarPlay"
-dek: "Noch hat kein Tesla CarPlay an Bord. Hier ist alles, was tatsächlich berichtet wurde — Bloombergs Testbericht, das verpasste Ziel, die Entwickler-Demo und das neueste Gerücht — mit dem Hinweis, was bestätigt ist und was nicht."
+dek: "Noch hat kein Tesla CarPlay an Bord. Was tatsächlich berichtet wurde — Bloombergs Test, verpasstes Ziel, Entwickler-Demo, neuestes Gerücht."
 meta:
   - "⏱ 4 Min. Lesezeit"
   - "Zeitachse"
