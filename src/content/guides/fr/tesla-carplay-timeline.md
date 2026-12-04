@@ -3,7 +3,7 @@ title: "Tesla CarPlay 2026 : la chronologie jusqu'ici"
 scenario: "CarPlay • Chronologie"
 category: "help"
 pair: "Tesla → CarPlay"
-dek: "Aucune Tesla n'est encore équipée de CarPlay. Voici tout ce qui a réellement été rapporté — l'article de Bloomberg sur les tests, l'objectif manqué, la démo des développeurs et la dernière rumeur — en distinguant ce qui est confirmé de ce qui ne l'est pas."
+dek: "Aucune Tesla n'est encore équipée de CarPlay. Tout ce qui a été rapporté — tests de Bloomberg, objectif manqué, démo, rumeur — confirmé ou non."
 meta:
   - "⏱ 4 min de lecture"
   - "Chronologie"
