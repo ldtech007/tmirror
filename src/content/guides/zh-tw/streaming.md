@@ -1,5 +1,5 @@
 ---
-title: "在 Tesla 顯示器上看電影與串流 App"
+title: "充電時在 Tesla 上看 YouTube"
 scenario: "串流 • 停車時"
 category: "video"
 pair: "iPhone → Tesla browser"
@@ -12,6 +12,8 @@ cardTitle: "串流，老實說。"
 cardDek: "有些服務會擋播放。請先用沒有 DRM 保護的影片測試。"
 updated: "2026-12-02"
 ---
+
+可以——停車或充電時。先用 TMirror 把 iPhone 鏡像到 Tesla 顯示器，再在手機上播放 YouTube 或其他影片 App。Netflix 等部分服務可能因 DRM 擋下播放，請先用沒有 DRM 保護的影片測試。
 
 TMirror 可以把串流 App 顯示在 Tesla 顯示器上，但不能保證每個服務都能播放。串流 App 會保護自己的內容（DRM），而 Tesla 顯示器本質上是瀏覽器，可能會被拒絕播放。坐下來看之前，請先讀下面這段話。
 
