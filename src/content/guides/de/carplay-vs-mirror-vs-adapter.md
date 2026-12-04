@@ -1,9 +1,9 @@
 ---
-title: "CarPlay vs. Spiegel-App vs. Adapter: Tesla-Optionen im Vergleich"
+title: "CarPlay vs. Spiegel-App vs. Adapter für Tesla"
 scenario: "Vergleich • CarPlay-Optionen"
 category: "help"
 pair: "Tesla → Dein Handy"
-dek: "Vier Wege, dein Handy auf den Tesla-Bildschirm zu bringen — natives CarPlay, ein Hardware-Adapter, eine Spiegel-App oder der eingebaute Browser — und was jeder davon wirklich kann."
+dek: "Vier Wege, dein Handy auf den Tesla-Bildschirm zu bringen — natives CarPlay, Adapter, Spiegel-App oder Browser — und was jeder kann."
 meta:
   - "⏱ 4 Min. Lesezeit"
   - "Vergleich"
