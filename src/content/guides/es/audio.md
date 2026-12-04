@@ -3,7 +3,7 @@ title: "¿Sin sonido? Revisa el interruptor de audio"
 scenario: "Audio • Ayuda"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "Imagen sin sonido suele ser el interruptor de audio en el panel de control del navegador de Tesla, el volumen de tu teléfono o el contenido mismo. Revisa en este orden."
+dek: "Imagen sin sonido suele ser el interruptor de audio del navegador de Tesla, el volumen de tu teléfono o el contenido mismo. Revisa en este orden."
 meta:
   - "⏱ 2 min de lectura"
   - "Sonido"
