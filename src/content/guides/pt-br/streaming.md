@@ -1,5 +1,5 @@
 ---
-title: "Filmes e apps de streaming na tela do Tesla"
+title: "Assista ao YouTube no seu Tesla carregando"
 scenario: "Streaming • Estacionado"
 category: "video"
 pair: "iPhone → Tesla browser"
@@ -12,6 +12,8 @@ cardTitle: "Streaming, com honestidade."
 cardDek: "Alguns serviços bloqueiam a reprodução. Teste primeiro com um vídeo sem DRM."
 updated: "2026-12-02"
 ---
+
+Sim, enquanto estiver estacionado ou carregando. Espelhe seu iPhone na tela do Tesla com o TMirror e depois reproduza o YouTube ou outro app de vídeo no celular. A Netflix e alguns serviços podem bloquear a reprodução com DRM, então teste primeiro com um vídeo sem DRM.
 
 O TMirror pode mostrar um app de streaming na tela do Tesla, mas não pode garantir que todos os serviços vão reproduzir. Os apps de streaming protegem o conteúdo (DRM), e um navegador — que é o que a tela do Tesla é — pode ter a reprodução recusada. Leia o quadro abaixo antes de se acomodar.
 
