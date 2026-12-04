@@ -1,9 +1,9 @@
 ---
-title: "CarPlay vs mirror app vs adapter: Tesla options compared"
+title: "CarPlay vs mirror app vs adapter for Tesla"
 scenario: "Comparison • CarPlay options"
 category: "help"
 pair: "Tesla → Your phone"
-dek: "Four ways to get your phone on the Tesla screen — native CarPlay, a hardware adapter, a mirror app, or the built-in browser — and what each one actually does."
+dek: "Four ways to get your phone on the Tesla screen — native CarPlay, a hardware adapter, a mirror app, or the built-in browser — and what each actually does."
 meta:
   - "⏱ 4 min read"
   - "Comparison"
