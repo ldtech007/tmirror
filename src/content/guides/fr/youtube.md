@@ -3,7 +3,7 @@ title: "Regarder YouTube sur l'écran de la Tesla"
 scenario: "YouTube • Garé"
 category: "video"
 pair: "iPhone → navigateur Tesla"
-dek: "Dupliquez l'app YouTube de votre téléphone sur l'écran de la Tesla pendant que la voiture est garée ou en charge, et contrôlez la lecture depuis votre téléphone."
+dek: "Dupliquez l'app YouTube de votre téléphone sur l'écran de la Tesla pendant que la voiture est garée ou en charge, et contrôlez tout depuis votre téléphone."
 meta:
   - "⏱ 3 min de lecture"
   - "Garé uniquement"
