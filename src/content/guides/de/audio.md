@@ -3,7 +3,7 @@ title: "Kein Ton? Prüfe den Audio-Schalter"
 scenario: "Ton • Hilfe"
 category: "help"
 pair: "iPhone → Tesla-Browser"
-dek: "Bild ohne Ton liegt meist am Audio-Schalter im Bedienfeld des Tesla-Browsers, an der Lautstärke deines Handys oder am Inhalt selbst. Prüfe in dieser Reihenfolge."
+dek: "Bild ohne Ton liegt meist am Audio-Schalter im Tesla-Browser, an der Lautstärke deines Handys oder am Inhalt selbst. Prüfe in dieser Reihenfolge."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "Ton"
