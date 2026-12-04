@@ -1,9 +1,9 @@
 ---
-title: "O vídeo do TslaMirror não reproduz? Tela preta e buffering — o que funciona no lugar"
+title: "O vídeo do TslaMirror não reproduz?"
 scenario: "Corrigir • Ajuda"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "Usuários do TslaMirror relatam vídeos que ficam carregando para sempre ou mostram só uma tela preta, mesmo estacionado. Apps com DRM mostram tela preta em qualquer app de espelhamento. Vídeo sem DRM funciona estacionado ou carregando: veja o que tentar, com uma demonstração real no carro."
+dek: "Os vídeos do TslaMirror carregam para sempre ou ficam pretos, mesmo estacionado. Apps com DRM mostram tela preta em qualquer app."
 meta:
   - "⏱ 3 min de leitura"
   - "Corrigir"
