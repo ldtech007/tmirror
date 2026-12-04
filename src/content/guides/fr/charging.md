@@ -3,7 +3,7 @@ title: "Regarder des vidéos pendant la recharge"
 scenario: "Garé • En charge"
 category: "video"
 pair: "iPhone → navigateur Tesla"
-dek: "Branchez la voiture, dupliquez votre téléphone et regardez sur l'écran de la Tesla pendant la recharge. La vidéo est réservée aux moments où la voiture est garée ou en charge — jamais en conduisant."
+dek: "Branchez la voiture, dupliquez votre téléphone, regardez sur l'écran pendant la recharge. Vidéo : garée ou en charge, jamais en conduisant."
 meta:
   - "⏱ 3 min de lecture"
   - "Garé uniquement"
