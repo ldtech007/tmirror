@@ -3,7 +3,7 @@ title: "Voir les cartes sur le grand écran"
 scenario: "Cartes • En conduisant"
 category: "everyday"
 pair: "iPhone → navigateur Tesla"
-dek: "Dupliquez la navigation de votre téléphone sur le navigateur de la Tesla — le seul usage qui fonctionne en conduisant. Définissez la destination avant de partir, et ne touchez pas au téléphone en route."
+dek: "Dupliquez la navigation de votre téléphone sur le navigateur de la Tesla — le seul usage en conduisant. Définissez la destination avant de partir."
 meta:
   - "⏱ 3 min de lecture"
   - "En conduisant OK"
