@@ -3,7 +3,7 @@ title: "Adresse öffnet sich nicht / keine Verbindung"
 scenario: "Reparieren • Hilfe"
 category: "help"
 pair: "iPhone → Tesla-Browser"
-dek: "Wenn die Seite nicht lädt oder das Bild nie erscheint, liegt die Ursache fast immer am Hotspot, am Proxy-Schalter oder an der Adresse. Prüfe in dieser Reihenfolge."
+dek: "Wenn die Seite nicht lädt oder das Bild nie erscheint, liegt es fast immer am Hotspot, am Proxy-Schalter oder an der Adresse. Prüfe in dieser Reihenfolge."
 meta:
   - "⏱ 3 Min. Lesezeit"
   - "Reparieren"
