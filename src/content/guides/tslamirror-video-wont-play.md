@@ -1,9 +1,9 @@
 ---
-title: "TslaMirror video won't play? Blank screen and buffering — what works instead"
+title: "TslaMirror video won't play? What works instead"
 scenario: "Fix it • Help"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "TslaMirror users report video that buffers forever or shows a blank screen — even in Park. DRM-protected apps black-screen on every mirroring app. Non-DRM video works while parked or charging: here is what to try, with a real-car demo."
+dek: "TslaMirror video buffers forever or shows a blank screen — even in Park. DRM apps black-screen everywhere."
 meta:
   - "⏱ 3 min read"
   - "Fix it"
