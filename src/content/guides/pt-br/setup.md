@@ -3,7 +3,7 @@ title: "Espelhe seu iPhone no Tesla em 5 passos"
 scenario: "Configuração • 5 passos"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "Conecte-se ao Tesla em 5 passos — cerca de 1 minuto. Hotspot, Wi-Fi do Tesla, Proxy ligado, abra https://tmirror.top, depois Start Mirroring e confirme a transmissão."
+dek: "Conecte-se ao Tesla em 5 passos — cerca de 1 minuto: Hotspot, Wi-Fi do Tesla, Proxy ligado, abra https://tmirror.top, depois Start Mirroring."
 meta:
   - "⏱ 3 min de leitura"
   - "5 passos"
