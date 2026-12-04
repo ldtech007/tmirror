@@ -3,7 +3,7 @@ title: "Im Web auf dem Tesla-Display surfen"
 scenario: "Web • Geparkt"
 category: "everyday"
 pair: "iPhone → Tesla-Browser"
-dek: "Spiegle den Browser deines Handys auf das Tesla-Display, während du geparkt bist oder lädst – ein größerer Bildschirm zum Lesen, Einkaufen oder Nachschlagen."
+dek: "Spiegle den Browser deines Handys auf das Tesla-Display, während du geparkt bist oder lädst — ein größerer Bildschirm zum Lesen und Einkaufen."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "Nur geparkt"
