@@ -1,5 +1,5 @@
 ---
-title: "Apps de espelhamento de tela para Tesla comparados 2026"
+title: "Apps de espelhamento de Tesla comparados 2026"
 scenario: "Comparação • Apps de espelhamento"
 category: "help"
 pair: "iPhone → navegador do Tesla"
