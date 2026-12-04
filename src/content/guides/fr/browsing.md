@@ -3,7 +3,7 @@ title: "Naviguer sur le web sur l'écran de la Tesla"
 scenario: "Web • Garé"
 category: "everyday"
 pair: "iPhone → navigateur Tesla"
-dek: "Dupliquez le navigateur de votre téléphone sur l'écran de la Tesla pendant que la voiture est garée ou en charge — un écran plus grand pour lire, faire des achats ou chercher quelque chose."
+dek: "Dupliquez le navigateur de votre téléphone sur l'écran de la Tesla, voiture garée ou en charge — un écran plus grand pour lire ou acheter."
 meta:
   - "⏱ 2 min de lecture"
   - "Garé uniquement"
