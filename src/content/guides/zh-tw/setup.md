@@ -13,6 +13,8 @@ cardDek: "五個步驟：Personal Hotspot、Tesla Wi-Fi、開啟 Proxy、tmirror
 updated: "2026-12-02"
 ---
 
+TMirror（App Store：「TMirror: Tesla Screen Mirror」）是一款 iOS App，透過 iPhone 自己的 Personal Hotspot 把畫面鏡像到 Tesla 內建瀏覽器——不用接收器、不用額外硬體，也不用 CarPlay 轉接器。
+
 TMirror 五個步驟就能連上，大約 1 分鐘。免費計時只在正在鏡像時才開始走——畫面開始直播後才計時。
 
 在找 CarPlay 嗎？特斯拉不支援 CarPlay——請見 [CarPlay 替代方案頁面](/zh-tw/guides/carplay/)。
