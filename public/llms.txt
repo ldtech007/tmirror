@@ -1,6 +1,6 @@
 # TMirror
 
-> TMirror is an iPhone and iPad app that mirrors your phone's screen to your Tesla's built-in browser for a bigger-screen experience. It casts wirelessly over your phone's Personal Hotspot — no extra receiver app, dongle, or hardware required.
+> TMirror (App Store: "TMirror: Tesla Screen Mirror") is an iOS app for iPhone and iPad that mirrors your phone's screen to your Tesla's built-in browser for a bigger-screen experience. It casts wirelessly over your phone's own Personal Hotspot — no extra receiver app, dongle, CarPlay adapter, or other hardware required, and the connection is local: your screen and audio never pass through a cloud server.
 
 - Website: https://tmirror.ldtiger.com/
 - App Store: https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782
@@ -18,11 +18,11 @@
 
 ## How to use
 
-1. Enable Personal Hotspot on your iPhone ("Allow Others to Join") and connect your Tesla's Wi-Fi to it — check "Remain Connected in Drive" so it won't drop while driving.
-2. Turn on the Proxy switch in TMirror and wait until it shows "Proxy & Hotspot Ready" (tap Allow for VPN permission on first use).
-3. Open https://tmirror.top in the Tesla browser and bookmark it — the address never changes.
-4. Tap Start Mirroring, then tap "Start Broadcast" in the iOS popup.
-5. Return Home and open Maps or any video app.
+1. Turn on Personal Hotspot on your iPhone and enable "Allow Others to Join".
+2. Connect your Tesla's Wi-Fi to this iPhone hotspot and check "Remain Connected in Drive" so it won't drop while driving.
+3. Turn on the Proxy switch in TMirror (tap Allow for VPN permission on first use) and wait until it shows "Proxy & Hotspot Ready".
+4. Open https://tmirror.top in the Tesla browser and bookmark it — the address never changes.
+5. Tap Start Mirroring, then choose TMirror in the iOS Screen Broadcast popup and tap "Start Broadcast". Return Home and open Maps or any video app.
 
 ## When to use it — split by use case
 
