@@ -88,6 +88,11 @@ h2.title{font-size:clamp(32px,4.5vw,48px);font-weight:800;max-width:700px}
 .note-box h3{font-size:20px;margin-bottom:10px}
 .note-box ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;row-gap:10px}
 @media(max-width:800px){ .note-box ul{grid-template-columns:1fr} }
+.qa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.qa-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.qa-card h3{font-size:17px;margin:0 0 8px}
+.qa-card p{color:var(--muted);font-size:15px;margin:0}
+@media(max-width:800px){ .qa-grid{grid-template-columns:1fr} }
 
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 20px}
 .filter{border:1.5px solid #B7BFCF;background:var(--surface);border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:14px;touch-action:manipulation}
