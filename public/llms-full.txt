@@ -1,6 +1,6 @@
 # TMirror
 
-> TMirror is an iPhone and iPad app that mirrors your phone's screen to your Tesla's built-in browser for a bigger-screen experience. It casts wirelessly over your phone's Personal Hotspot — no extra receiver app, dongle, or hardware required.
+> TMirror (App Store: "TMirror: Tesla Screen Mirror") is an iOS app for iPhone and iPad that mirrors your phone's screen to your Tesla's built-in browser for a bigger-screen experience. It casts wirelessly over your phone's own Personal Hotspot — no extra receiver app, dongle, CarPlay adapter, or other hardware required, and the connection is local: your screen and audio never pass through a cloud server.
 
 - Website: https://tmirror.ldtiger.com/
 - App Store: https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782
@@ -18,11 +18,11 @@
 
 ## How to use
 
-1. Enable Personal Hotspot on your iPhone ("Allow Others to Join") and connect your Tesla's Wi-Fi to it — check "Remain Connected in Drive" so it won't drop while driving.
-2. Turn on the Proxy switch in TMirror and wait until it shows "Proxy & Hotspot Ready" (tap Allow for VPN permission on first use).
-3. Open https://tmirror.top in the Tesla browser and bookmark it — the address never changes.
-4. Tap Start Mirroring, then tap "Start Broadcast" in the iOS popup.
-5. Return Home and open Maps or any video app.
+1. Turn on Personal Hotspot on your iPhone and enable "Allow Others to Join".
+2. Connect your Tesla's Wi-Fi to this iPhone hotspot and check "Remain Connected in Drive" so it won't drop while driving.
+3. Turn on the Proxy switch in TMirror (tap Allow for VPN permission on first use) and wait until it shows "Proxy & Hotspot Ready".
+4. Open https://tmirror.top in the Tesla browser and bookmark it — the address never changes.
+5. Tap Start Mirroring, then choose TMirror in the iOS Screen Broadcast popup and tap "Start Broadcast". Return Home and open Maps or any video app.
 
 ## When to use it — split by use case
 
@@ -158,7 +158,7 @@ Your phone's browser. TMirror mirrors your phone's screen into the Tesla browser
 No. Web browsing for entertainment is parked or charging only. Navigation and maps are the exception — those can be mirrored while driving.
 
 
-## CarPlay vs mirror app vs adapter: Tesla options compared
+## CarPlay vs mirror app vs adapter for Tesla
 
 https://tmirror.ldtiger.com/guides/carplay-vs-mirror-vs-adapter/
 
@@ -314,6 +314,53 @@ No. Videos, movies and streaming are for parked or charging only.
 ### Why is there no sound?
 
 Open the browser control panel in the Tesla browser and check the audio toggle, and turn your phone's volume up. Sound depends on the content and the browser.
+
+
+## Does mirroring to a Tesla use mobile data?
+
+https://tmirror.ldtiger.com/guides/hotspot-data-usage/
+
+Short answer: **no**. When you mirror with TMirror, the picture travels directly between your iPhone and the Tesla over the Personal Hotspot link. It is not uploaded to a cloud server, and the stream itself does not touch your mobile data plan. But that is not the whole story — two other things can use data while you mirror.
+
+## What actually uses data
+
+**The apps on your phone.** Whatever plays on your phone is what appears on the big screen. Stream a video or music on your phone and that app uses mobile data exactly as it would without mirroring. Play something you already downloaded and it uses none.
+
+**The car itself.** To the Tesla, your phone's hotspot is simply Wi-Fi. While it is connected, the car can use it for its own traffic and map data — and, like any Wi-Fi connection, for software updates. On an unlimited plan you will never notice. On a limited plan, this is the one to watch.
+
+## How the connection works
+
+1. iPhone **Personal Hotspot** on, with **"Allow Others to Join"** enabled.
+2. Tesla Wi-Fi connected to that hotspot, and **"Remain Connected in Drive"** checked if you want navigation while driving.
+3. **Proxy** switch on in TMirror — it should show **"Proxy & Hotspot Ready"** (the first time, iOS asks for VPN permission).
+4. Open **https://tmirror.top** in the Tesla browser.
+5. Tap **Start Mirroring**, then **"Start Broadcast"** in the iOS popup.
+
+Everything after that stays on that local link: your phone does the work, the car is just the display.
+
+Full steps, with screenshots: [Mirror your iPhone to Tesla in 5 steps](/guides/setup/).
+
+> Good to know: **local means local.** Your screen is not sent to a server and not stored anywhere. Navigation mirroring can be used while driving; video and streaming are parked or charging only, and DRM-protected services may block playback in the browser.
+
+## FAQ
+
+### Does TMirror upload my screen to the cloud?
+
+No. The connection is direct — phone to car, over your own hotspot. There is no cloud server in between, and nothing is recorded.
+
+### Will my Tesla download a big update over my phone's hotspot?
+
+It can. A Tesla treats a phone hotspot like any other Wi-Fi, and software updates prefer Wi-Fi. If your plan is limited, glance at the car's software screen before a long session, or turn the hotspot off when you finish mirroring.
+
+### Does navigation mirroring use extra data?
+
+The mirror adds none. Your navigation app uses data the way it always does: live traffic and online maps use some; downloaded offline maps use none.
+
+## Related guides
+
+- [Mirror your iPhone to Tesla in 5 steps](/guides/setup/)
+- [View maps on the big screen](/guides/maps/)
+- [Watch YouTube in your Tesla while charging](/guides/streaming/)
 
 
 ## Adjust layout & the on-screen clock
@@ -495,6 +542,8 @@ Check the audio toggle in the Tesla browser's control panel first, then your pho
 
 https://tmirror.ldtiger.com/guides/setup/
 
+TMirror (App Store: “TMirror: Tesla Screen Mirror”) is an iOS app that mirrors your iPhone to your Tesla's built-in browser over your phone's own Personal Hotspot — no dongle, no receiver app, and no CarPlay adapter.
+
 TMirror connects in five steps and takes about 1 minute. The free timer only runs while actively mirroring — the clock only counts once the picture is live.
 
 Looking for CarPlay? Tesla doesn't support it — see the [CarPlay alternative page](/guides/carplay/).
@@ -545,9 +594,11 @@ Check in order: Personal Hotspot is on with **"Allow Others to Join"**; the Tesl
 Yes — the five steps take about a minute once you have done them, and the free timer only runs while actively mirroring.
 
 
-## Movies & streaming apps on the Tesla display
+## Watch YouTube in your Tesla while charging
 
 https://tmirror.ldtiger.com/guides/streaming/
+
+Yes — while parked or charging. Mirror your iPhone to the Tesla display with TMirror, then play YouTube or another video app on your phone. Netflix and some services may block playback with DRM, so test with a non-DRM video first.
 
 TMirror can show a streaming app on the Tesla display, but it cannot promise every service will play. Streaming apps protect their content (DRM), and a browser — which is what the Tesla display is — may be refused playback. Read the box below before you settle in.
 
@@ -885,7 +936,7 @@ Probably yes — a black screen with a loaded page usually means the content is 
 Usually the hotspot password, a phone update, or the Tesla joining a different network. Re-check Step 1 first.
 
 
-## TslaMirror video won't play? Blank screen and buffering — what works instead
+## TslaMirror video won't play? What works instead
 
 https://tmirror.ldtiger.com/guides/tslamirror-video-wont-play/
 
