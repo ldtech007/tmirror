@@ -13,6 +13,8 @@ cardDek: "Cinco passos: hotspot, Wi-Fi do Tesla, Proxy ligado, tmirror.top, Star
 updated: "2026-12-02"
 ---
 
+O TMirror (App Store: “TMirror: Tesla Screen Mirror”) é um app de iOS que espelha seu iPhone no navegador integrado do seu Tesla pelo Personal Hotspot do seu próprio telefone — sem dongle, sem app receptor e sem adaptador de CarPlay.
+
 O TMirror conecta em cinco passos e leva cerca de 1 minuto. O temporizador gratuito só roda durante o espelhamento ativo — o relógio só conta depois que a imagem está ao vivo.
 
 Procurando CarPlay? O Tesla não tem suporte a CarPlay — veja a [página alternativa ao CarPlay](/pt-br/guides/carplay/).
