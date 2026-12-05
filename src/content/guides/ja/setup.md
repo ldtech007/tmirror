@@ -13,6 +13,8 @@ cardDek: "5 ステップ：ホットスポット、Tesla Wi-Fi、Proxy オン、
 updated: "2026-12-02"
 ---
 
+TMirror（App Store：「TMirror: Tesla Screen Mirror」）は、iPhone を Tesla の内蔵ブラウザにミラーリングする iOS アプリです。接続は iPhone 自身の Personal Hotspot 経由で、ドングルもレシーバーアプリも CarPlay アダプターも不要です。
+
 TMirror の接続は 5 ステップで、約 1 分で完了します。無料タイマーは実際にミラーリングしている間だけ進みます。映像がライブになって初めてカウントが始まります。
 
 CarPlay をお探しですか？Tesla は CarPlay に対応していません — [CarPlay の代替ページ](/ja/guides/carplay/)をご覧ください。
