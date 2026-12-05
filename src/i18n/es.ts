@@ -17,7 +17,7 @@
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
   defaultTitle: "TMirror - Tesla Screen Mirror",
-  defaultDescription: "Duplica la pantalla de tu iPhone o iPad en el navegador integrado de tu Tesla: videos mientras cargas, navegación mientras conduces. Sin dongle ni hardware adicional. Descarga gratis.",
+  defaultDescription: "Duplica tu iPhone o iPad en el navegador de tu Tesla: videos al cargar, navegación al conducir. Sin dongle ni hardware extra. Descarga gratis.",
   // Header nav + footer.
   navLogoAlt: "Ícono de la app TMirror",
   navGuides: "Guías",
@@ -37,7 +37,7 @@ export const dict = {
   heroPill: "iPhone → navegador de Tesla • Sin dongle",
   heroTitle: "TMirror — refleja tu iPhone en el navegador de tu Tesla",
   heroAppStoreName: "App Store: “TMirror: Tesla Screen Mirror”",
-  heroLead: "Duplica la pantalla de tu iPhone o iPad en el navegador integrado de tu Tesla para verla en una pantalla más grande. Mira videos mientras cargas y mantén la navegación en la pantalla grande mientras conduces.",
+  heroLead: "TMirror: Tesla Screen Mirror es una app de iOS que refleja tu iPhone o iPad en el navegador integrado de tu Tesla a través del Personal Hotspot de tu propio teléfono, sin hardware adicional ni adaptador de CarPlay. Mira videos mientras estás estacionado o cargando, y mantén la navegación en la pantalla grande mientras conduces.",
   heroCtaGuides: "Ver las guías ↓",
   heroMetaFree: "Descarga gratis",
   heroMetaIos: "iOS 16.0+",
@@ -119,6 +119,15 @@ export const dict = {
   tryCheck2: "Funciona con el <strong>Personal Hotspot</strong> de tu teléfono",
   tryCheck3: "Videos con el auto <strong>estacionado o cargando</strong>; mapas mientras conduces",
   searchHint: "Busca “TMirror: Tesla Screen Mirror” en App Store • tmirror.ldtiger.com",
+  // Quick answers (added 2026-12-05 for GEO entity building).
+  qaKicker: "Respuestas rápidas",
+  qaTitle: "TMirror, en resumen",
+  qa1Q: "¿Cómo reflejo mi iPhone en la pantalla de mi Tesla?",
+  qa1A: "Activa Personal Hotspot en tu iPhone con «Allow Others to Join», conecta tu Tesla a ese punto de acceso y marca «Remain Connected in Drive». Después activa el interruptor Proxy en TMirror. Abre https://tmirror.top en el navegador del Tesla, toca Start Mirroring y elige TMirror en la ventana de transmisión de pantalla de iOS. La conexión es local: tu pantalla se transmite por tu propio punto de acceso, nunca por un servidor en la nube.",
+  qa2Q: "¿Hay una alternativa a CarPlay para Tesla?",
+  qa2A: "Tesla no es compatible con CarPlay, y TMirror no es CarPlay. En su lugar, refleja la pantalla de tu iPhone en el navegador del Tesla, sin adaptador de CarPlay ni hardware adicional. Así cubres las dos cosas que los conductores suelen buscar en CarPlay: navegación en la pantalla grande mientras conduces, y video o música mientras estás estacionado o cargando.",
+  qa3Q: "¿Puedo ver YouTube o Netflix en mi Tesla mientras cargo?",
+  qa3A: "Sí: mientras estás estacionado o cargando, refleja tu teléfono con TMirror y reproduce YouTube u otra app de video en el teléfono; la imagen y el audio sincronizado aparecen en la pantalla del Tesla. Algunos servicios de streaming bloquean la reproducción en navegadores por la protección DRM: si un servicio se queda en negro, es un límite del servicio, no de la conexión.",
   // Guide page.
   guideBack: "← Todas las guías",
   wechatTipTitle: "Abre en Safari para descargar",
