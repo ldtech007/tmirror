@@ -7,13 +7,13 @@ dek: "둘 다 CarPlay를 추가하지 않습니다. iPhone을 Tesla 브라우저
 meta:
   - "⏱ 4분 읽기"
   - "비교"
-  - "2026년 12월 2일 확인"
+  - "2026년 12월 6일 확인"
 cardTitle: "TMirror vs FluxCast"
 cardDek: "FluxCast는 콕핏과 차량 실시간 데이터, TMirror는 심플함. 당신에게 맞는 쪽은?"
-updated: "2026-12-02"
+updated: "2026-12-06"
 ---
 
-TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iPhone 화면을 개인 핫스팟을 통해 Tesla 내장 브라우저에 미러링합니다. 핵심 차이는 추가 기능입니다. FluxCast는 게이지가 있는 운전 콕핏과 배터리, 타이어 공기압 등 차량 실시간 데이터를 보여주는 대시보드를 추가하고, 300ms 미만의 지연 시간을 내세웁니다. TMirror는 더 간단하고 저렴한 선택지입니다 — 평생 이용권 $4.99, FluxCast Pro는 $6.99로 표시되어 있습니다 — 지도와 영상을 큰 화면으로 보고 싶은 분께 맞습니다. 게이지와 차량 실시간 데이터가 필요하면 FluxCast, 가장 심플하고 저렴하게 미러링하고 싶으면 TMirror가 맞습니다.
+TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iPhone 화면을 개인 핫스팟을 통해 Tesla 내장 브라우저에 미러링합니다. 핵심 차이는 추가 기능입니다. FluxCast는 게이지가 있는 운전 콕핏과 배터리, 타이어 공기압 등 차량 실시간 데이터를 보여주는 대시보드를 추가하고, 300ms 미만의 지연 시간을 내세웁니다. TMirror는 더 간단하고 저렴한 선택지입니다 — 평생 이용권 $4.99, FluxCast Pro는 $9.99로 표시되어 있습니다 — 지도와 영상을 큰 화면으로 보고 싶은 분께 맞습니다. 게이지와 차량 실시간 데이터가 필요하면 FluxCast, 가장 심플하고 저렴하게 미러링하고 싶으면 TMirror가 맞습니다.
 
 ## 비교표
 
@@ -21,12 +21,12 @@ TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iP
 | --- | --- | --- |
 | 플랫폼 | iPhone 및 iPad | iPhone 및 iPad |
 | 최신 버전 | 1.6 (2026년 12월 1일) | 1.6.1 (2026년 11월 16일) |
-| 요금 | 무료 다운로드. 3일 무료 체험 후 월 $0.99, 또는 평생 이용권 $4.99 일회성 | 무료 다운로드, 인앱 구매 있음. FluxCast Pro $6.99로 표시 |
+| 요금 | 무료 다운로드. 3일 무료 체험 후 월 $0.99, 또는 평생 이용권 $4.99 일회성 | 무료 다운로드, 인앱 구매 있음. FluxCast Pro $9.99로 표시 |
 | 무료 이용 | 첫날 10분, 이후 하루 5분. 타이머는 실제로 미러링할 때만 작동 | App Store 페이지에 명시되지 않음 |
 | 앱 크기 | 25.4 MB | 102.4 MB |
 | 필요 iOS | iOS 16.0 이상 | iOS 16.0 이상 |
 | 앱 언어 수 | 공개되지 않음 | 13개 언어 |
-| 미국 App Store 평점 | 평점 0개 | 공개된 평점 개요 없음 — "not received enough ratings or reviews to display an overview" |
+| 미국 App Store 평점 | 평점 0개 | 5점 만점 3.7점, 평가 3개 |
 | 연결 주소 | https://tmirror.top | https://cast.fluxmate.app 또는 http://192.0.0.2:8080 |
 | 영상 | 공개되지 않음 | H.265/H.264. 기본 720p, 최대 1080p/60fps. MCU2는 기본 MJPEG 540p |
 | 지연 시간 | 공개되지 않음 | 300ms 미만 (App Store 페이지 기준) |
@@ -36,7 +36,7 @@ TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iP
 | CarPlay | 두 앱 모두 CarPlay를 추가하지 않습니다. 스마트폰 화면을 Tesla 브라우저에 비출 뿐입니다 | 동일 — FluxCast는 "Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…"라고 명시 |
 | 기타 | 화면 위 시계 (v1.6), 레이아웃 조정 | Drive Cockpit (16개 테마의 계기판, 위젯, 지도 레이아웃). FluxMate Dashboard로 차량 실시간 데이터. 통신사 제한 우회용 VPN 바이패스 |
 
-FluxCast 사실은 2026년 12월 2일 [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547)에서 확인 (미국 목록도 같은 앱, 같은 버전). TMirror 사실은 이 사이트와 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782) 기준. FluxCast가 밝히지 않은 항목 — 무료 이용분 등 — 은 추측하지 않고 비워 두었습니다.
+FluxCast 사실은 2026년 12월 6일 [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547)에서 확인 (미국 목록도 같은 앱, 같은 버전). TMirror 사실은 이 사이트와 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782) 기준. FluxCast가 밝히지 않은 항목 — 무료 이용분 등 — 은 추측하지 않고 비워 두었습니다.
 
 ## 상대가 우리보다 나은 점
 
@@ -52,7 +52,7 @@ FluxCast 사실은 2026년 12월 2일 [App Store](https://apps.apple.com/tj/app/
 - 평점, 다운로드 수, 리뷰를 지어내지 않습니다. 미국 평점은 0개이며, 실제 사용자가 평가하기 전까지 0 그대로입니다.
 - 운전 콕핏, 게이지, 차량 실시간 데이터를 약속하지 않습니다. TMirror는 스마트폰을 미러링할 뿐입니다.
 - 측정하지 않은 지연 시간이나 해상도 수치를 공개하지 않습니다.
-- FluxCast의 무료 이용분이나 FluxCast Pro 포함 내용을 추측하지 않습니다. App Store 페이지에 $6.99 구매가 표시되어 있지만 무료 제한은 적혀 있지 않으므로, 해당 칸은 비워 두었습니다.
+- FluxCast의 무료 이용분이나 FluxCast Pro 포함 내용을 추측하지 않습니다. App Store 페이지에 $9.99 구매가 표시되어 있지만 무료 제한은 적혀 있지 않으므로, 해당 칸은 비워 두었습니다.
 
 ## 자주 묻는 질문
 
@@ -66,7 +66,7 @@ FluxCast 사실은 2026년 12월 2일 [App Store](https://apps.apple.com/tj/app/
 
 ### 어느 쪽이 더 저렴한가요?
 
-표시된 가격으로는 TMirror 평생 이용권 $4.99, FluxCast Pro $6.99입니다. 다만 App Store 페이지에 FluxCast 무료 이용분이나 Pro 포함 내용이 적혀 있지 않으므로, 가격만으로 판단하기 전에 무료 버전을 먼저 비교해 보세요. TMirror 월 요금은 3일 무료 체험 후 $0.99입니다.
+표시된 가격으로는 TMirror 평생 이용권 $4.99, FluxCast Pro $9.99입니다. 다만 App Store 페이지에 FluxCast 무료 이용분이나 Pro 포함 내용이 적혀 있지 않으므로, 가격만으로 판단하기 전에 무료 버전을 먼저 비교해 보세요. TMirror 월 요금은 3일 무료 체험 후 $0.99입니다.
 
 ### FluxCast는 Android에서 되나요?
 
