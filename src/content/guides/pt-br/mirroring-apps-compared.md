@@ -3,17 +3,19 @@ title: "Apps de espelhamento de Tesla comparados 2026"
 scenario: "Comparação • Apps de espelhamento"
 category: "help"
 pair: "iPhone → navegador do Tesla"
-dek: "Sete apps que colocam seu celular na tela do Tesla — planos grátis, avaliações na App Store, suporte a Android e DRM, verificados em 4 de dezembro de 2026."
+dek: "Sete apps que colocam seu celular na tela do Tesla — planos grátis, avaliações na App Store, suporte a Android e DRM, verificados em 7 de dezembro de 2026."
 meta:
   - "⏱ 5 min de leitura"
   - "Comparação"
-  - "Verificado em 4 dez 2026"
+  - "Verificado em 7 dez 2026"
 cardTitle: "Apps de espelhamento comparados 2026"
-cardDek: "Sete apps de espelhamento para Tesla — planos grátis, avaliações e DRM, verificados em 4 dez 2026."
-updated: "2026-12-04"
+cardDek: "Sete apps de espelhamento para Tesla — planos grátis, avaliações e DRM, verificados em 7 dez 2026."
+updated: "2026-12-07"
 ---
 
-Sete apps fazem basicamente o mesmo trabalho — colocar seu celular na tela do Tesla — mas diferem em plano grátis, histórico e honestidade sobre DRM. As avaliações são da App Store dos EUA, verificadas em 4 de dezembro de 2026, exceto o Relay (verificado em 3 de dezembro — a busca da App Store não o mostrou em 4 de dezembro, então o número dele é um dia mais antigo). A categoria inteira é pequena: o app para iPhone mais avaliado aqui tem 103 avaliações.
+Sim — dá para espelhar um iPhone na tela do Tesla, mas não com AirPlay nem CarPlay: o Tesla não aceita nenhum dos dois. Todos os métodos que funcionam colocam a imagem do celular no navegador embutido do carro, geralmente pelo hotspot pessoal do iPhone, e o vídeo rola com o carro estacionado. Os sete apps abaixo seguem a mesma receita; o que muda é o plano grátis, o histórico e a honestidade de cada um sobre os limites.
+
+Sete apps fazem basicamente o mesmo trabalho — colocar seu celular na tela do Tesla — mas diferem em plano grátis, histórico e honestidade sobre DRM. As avaliações são da App Store dos EUA, verificadas em 7 de dezembro de 2026. A categoria inteira é pequena: o app para iPhone mais avaliado aqui tem 103 avaliações.
 
 ## A comparação
 
@@ -71,7 +73,7 @@ Porque é novo — lançado em junho de 2026 — e quase ninguém o avaliou aind
 
 ### Com que frequência esta página é atualizada?
 
-Avaliações e versões foram verificadas em 4 de dezembro de 2026. Verificamos de novo todo mês, ou antes, se um app mudar o plano grátis ou receber uma atualização importante.
+Avaliações e versões foram verificadas em 7 de dezembro de 2026. Verificamos de novo todo mês, ou antes, se um app mudar o plano grátis ou receber uma atualização importante.
 
 ## Guias relacionados
 
