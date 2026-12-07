@@ -3,17 +3,19 @@ title: "Tesla screen mirroring apps compared 2026"
 scenario: "Comparison • Mirror apps"
 category: "help"
 pair: "iPhone → Tesla browser"
-dek: "Seven apps that put your phone on the Tesla screen — free tiers, App Store ratings, Android support and DRM, checked December 4, 2026."
+dek: "Seven apps that put your phone on the Tesla screen — free tiers, App Store ratings, Android support and DRM, checked December 7, 2026."
 meta:
   - "⏱ 5 min read"
   - "Comparison"
-  - "Checked Dec 4, 2026"
+  - "Checked Dec 7, 2026"
 cardTitle: "Mirror apps compared 2026"
-cardDek: "Seven Tesla mirror apps — free tiers, ratings and DRM, checked Dec 4, 2026."
-updated: "2026-12-04"
+cardDek: "Seven Tesla mirror apps — free tiers, ratings and DRM, checked Dec 7, 2026."
+updated: "2026-12-07"
 ---
 
-Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 4, 2026, except Relay (checked December 3 — the App Store search did not surface it on December 4, so its figure is one day older). The whole category is small: the most-rated iPhone app here has 103 ratings.
+Yes — you can mirror an iPhone to a Tesla screen, but not with AirPlay or CarPlay: Tesla supports neither. Every working method puts your phone's picture into the car's built-in browser, usually over your iPhone's Personal Hotspot, and it plays while the car is in Park. The seven apps below all follow that recipe; what differs is the free tier, the track record, and how honestly each one states the limits.
+
+Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 7, 2026. The whole category is small: the most-rated iPhone app here has 103 ratings.
 
 ## The comparison
 
@@ -71,7 +73,7 @@ Because it is new — first released June 2026 — and almost nobody has rated i
 
 ### How often is this page updated?
 
-Ratings and versions were checked December 4, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
+Ratings and versions were checked December 7, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
 
 ## Related guides
 
