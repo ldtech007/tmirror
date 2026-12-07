@@ -3,17 +3,19 @@ title: "Apps de duplication d'écran Tesla comparées 2026"
 scenario: "Comparaison • Apps de duplication"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Sept apps qui mettent votre téléphone sur l'écran Tesla — offres gratuites, notes de l'App Store, Android et DRM, vérifiés le 4 décembre 2026."
+dek: "Sept apps qui mettent votre téléphone sur l'écran Tesla — offres gratuites, notes de l'App Store, Android et DRM, vérifiés le 7 décembre 2026."
 meta:
   - "⏱ 5 min de lecture"
   - "Comparaison"
-  - "Vérifié le 4 déc. 2026"
+  - "Vérifié le 7 déc. 2026"
 cardTitle: "Apps de duplication comparées 2026"
-cardDek: "Sept apps de duplication Tesla — offres gratuites, notes et DRM, vérifiés le 4 déc. 2026."
-updated: "2026-12-04"
+cardDek: "Sept apps de duplication Tesla — offres gratuites, notes et DRM, vérifiés le 7 déc. 2026."
+updated: "2026-12-07"
 ---
 
-Sept apps font le même travail de base — mettre votre téléphone sur l'écran Tesla — mais elles diffèrent par leur offre gratuite, leur historique et leur honnêteté sur le DRM. Les notes proviennent de l'App Store américain, vérifiées le 4 décembre 2026, sauf Relay (vérifiée le 3 décembre — la recherche de l'App Store ne l'a pas fait apparaître le 4 décembre, donc son chiffre est d'un jour plus ancien). Toute la catégorie est petite : l'app iPhone la mieux notée ici compte 103 avis.
+Oui — on peut dupliquer un iPhone sur l'écran Tesla, mais pas avec AirPlay ni CarPlay : Tesla ne prend en charge ni l'un ni l'autre. Toutes les méthodes qui fonctionnent affichent l'image du téléphone dans le navigateur intégré de la voiture, le plus souvent via le partage de connexion de l'iPhone, et ça se regarde voiture garée. Les sept apps ci-dessous suivent toutes la même recette ; ce qui change, c'est l'offre gratuite, l'historique et l'honnêteté de chacune sur ses limites.
+
+Sept apps font le même travail de base — mettre votre téléphone sur l'écran Tesla — mais elles diffèrent par leur offre gratuite, leur historique et leur honnêteté sur le DRM. Les notes proviennent de l'App Store américain, vérifiées le 7 décembre 2026. Toute la catégorie est petite : l'app iPhone la mieux notée ici compte 103 avis.
 
 ## La comparaison
 
@@ -71,7 +73,7 @@ Parce qu'elle est nouvelle — sortie pour la première fois en juin 2026 — et
 
 ### À quelle fréquence cette page est-elle mise à jour ?
 
-Notes et versions ont été vérifiées le 4 décembre 2026. Nous revérifions chaque mois, ou plus tôt si une app change son offre gratuite ou reçoit une mise à jour majeure.
+Notes et versions ont été vérifiées le 7 décembre 2026. Nous revérifions chaque mois, ou plus tôt si une app change son offre gratuite ou reçoit une mise à jour majeure.
 
 ## Guides associés
 
