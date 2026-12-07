@@ -3,17 +3,19 @@ title: "Tesla-Spiegel-Apps im Vergleich 2026"
 scenario: "Vergleich • Spiegel-Apps"
 category: "help"
 pair: "iPhone → Tesla-Browser"
-dek: "Sieben Apps, die dein Handy auf den Tesla-Bildschirm bringen — kostenlose Stufen, App-Store-Bewertungen, Android und DRM, geprüft am 4. Dezember 2026."
+dek: "Sieben Apps, die dein Handy auf den Tesla-Bildschirm bringen — kostenlose Stufen, App-Store-Bewertungen, Android und DRM, geprüft am 7. Dezember 2026."
 meta:
   - "⏱ 5 Min. Lesezeit"
   - "Vergleich"
-  - "Geprüft am 4. Dez. 2026"
+  - "Geprüft am 7. Dez. 2026"
 cardTitle: "Spiegel-Apps im Vergleich 2026"
-cardDek: "Sieben Tesla-Spiegel-Apps — kostenlose Stufen, Bewertungen und DRM, geprüft am 4. Dez. 2026."
-updated: "2026-12-04"
+cardDek: "Sieben Tesla-Spiegel-Apps — kostenlose Stufen, Bewertungen und DRM, geprüft am 7. Dez. 2026."
+updated: "2026-12-07"
 ---
 
-Sieben Apps erledigen denselben Grundjob — dein Handy auf den Tesla-Bildschirm bringen — unterscheiden sich aber in kostenloser Stufe, Erfahrung und Ehrlichkeit über DRM. Die Bewertungen stammen aus dem US-App-Store, geprüft am 4. Dezember 2026, außer Relay (geprüft am 3. Dezember — die App-Store-Suche hat sie am 4. Dezember nicht angezeigt, daher ist ihre Zahl einen Tag älter). Die ganze Kategorie ist klein: Die am besten bewertete iPhone-App hier hat 103 Bewertungen.
+Ja — du kannst ein iPhone auf den Tesla-Bildschirm spiegeln, aber nicht mit AirPlay oder CarPlay: Tesla unterstützt beides nicht. Jede funktionierende Methode bringt das Bild deines Handys in den eingebauten Browser des Autos, meist über den Persönlichen Hotspot deines iPhones, und es läuft, während das Auto parkt. Die sieben Apps unten folgen alle diesem Rezept; was sich unterscheidet, sind die kostenlose Stufe, die Erfahrung und wie ehrlich jede App ihre Grenzen nennt.
+
+Sieben Apps erledigen denselben Grundjob — dein Handy auf den Tesla-Bildschirm bringen — unterscheiden sich aber in kostenloser Stufe, Erfahrung und Ehrlichkeit über DRM. Die Bewertungen stammen aus dem US-App-Store, geprüft am 7. Dezember 2026. Die ganze Kategorie ist klein: Die am besten bewertete iPhone-App hier hat 103 Bewertungen.
 
 ## Der Vergleich
 
@@ -71,7 +73,7 @@ Weil sie neu ist — erstmals veröffentlicht im Juni 2026 — und sie fast niem
 
 ### Wie oft wird diese Seite aktualisiert?
 
-Bewertungen und Versionen wurden am 4. Dezember 2026 geprüft. Wir prüfen monatlich erneut, oder früher, wenn eine App ihre kostenlose Stufe ändert oder ein größeres Update bekommt.
+Bewertungen und Versionen wurden am 7. Dezember 2026 geprüft. Wir prüfen monatlich erneut, oder früher, wenn eine App ihre kostenlose Stufe ändert oder ein größeres Update bekommt.
 
 ## Verwandte Anleitungen
 
