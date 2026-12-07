@@ -3,17 +3,19 @@ title: "Apps de duplicación de Tesla comparadas 2026"
 scenario: "Comparación • Apps de duplicación"
 category: "help"
 pair: "iPhone → Navegador de Tesla"
-dek: "Siete apps que ponen tu teléfono en la pantalla de Tesla — niveles gratuitos, valoraciones, Android y DRM, revisados el 4 de diciembre de 2026."
+dek: "Siete apps que ponen tu teléfono en la pantalla de Tesla — niveles gratuitos, valoraciones, Android y DRM, revisados el 7 de diciembre de 2026."
 meta:
   - "⏱ 5 min de lectura"
   - "Comparación"
-  - "Revisado el 4 dic 2026"
+  - "Revisado el 7 dic 2026"
 cardTitle: "Apps de duplicación comparadas 2026"
-cardDek: "Siete apps de duplicación para Tesla — niveles gratuitos, valoraciones y DRM, revisados el 4 dic 2026."
-updated: "2026-12-04"
+cardDek: "Siete apps de duplicación para Tesla — niveles gratuitos, valoraciones y DRM, revisados el 7 dic 2026."
+updated: "2026-12-07"
 ---
 
-Siete apps hacen el mismo trabajo básico — poner tu teléfono en la pantalla de Tesla — pero difieren en nivel gratuito, trayectoria y honestidad sobre el DRM. Las valoraciones son del App Store de EE. UU., revisadas el 4 de diciembre de 2026, excepto Relay (revisada el 3 de diciembre — la búsqueda del App Store no la mostró el 4 de diciembre, así que su cifra es un día más antigua). Toda la categoría es pequeña: la app de iPhone con más valoraciones aquí tiene 103.
+Sí — puedes duplicar un iPhone en la pantalla de Tesla, pero no con AirPlay ni CarPlay: Tesla no admite ninguno de los dos. Todos los métodos que funcionan ponen la imagen de tu teléfono en el navegador integrado del coche, normalmente a través del punto de acceso personal de tu iPhone, y se ven con el coche aparcado. Las siete apps de abajo siguen la misma receta; lo que cambia es el nivel gratuito, la trayectoria y lo honestas que son sobre sus límites.
+
+Siete apps hacen el mismo trabajo básico — poner tu teléfono en la pantalla de Tesla — pero difieren en nivel gratuito, trayectoria y honestidad sobre el DRM. Las valoraciones son del App Store de EE. UU., revisadas el 7 de diciembre de 2026. Toda la categoría es pequeña: la app de iPhone con más valoraciones aquí tiene 103.
 
 ## La comparación
 
@@ -71,7 +73,7 @@ Porque es nueva — lanzada por primera vez en junio de 2026 — y casi nadie la
 
 ### ¿Con qué frecuencia se actualiza esta página?
 
-Las valoraciones y versiones se revisaron el 4 de diciembre de 2026. Volvemos a revisar cada mes, o antes si una app cambia su nivel gratuito o recibe una actualización importante.
+Las valoraciones y versiones se revisaron el 7 de diciembre de 2026. Volvemos a revisar cada mes, o antes si una app cambia su nivel gratuito o recibe una actualización importante.
 
 ## Guías relacionadas
 
