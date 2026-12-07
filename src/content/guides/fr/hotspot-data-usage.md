@@ -1,5 +1,5 @@
 ---
-title: "La duplication vers une Tesla consomme-t-elle des données ?"
+title: "Duplication Tesla : combien de données ?"
 scenario: "Hotspot • Données"
 category: "help"
 pair: "iPhone → navigateur Tesla"
