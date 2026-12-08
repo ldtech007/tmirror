@@ -92,6 +92,52 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 # Full guide texts
 
 
+## Does TMirror work with Android?
+
+https://tmirror.ldtiger.com/guides/android/
+
+Short answer: **no**. TMirror is an iPhone app — it runs on iOS 16 or later and is distributed through the Apple App Store. There is no Android version, and an Android phone cannot install or run it.
+
+## Why there is no Android version
+
+TMirror mirrors your phone using the iOS Screen Broadcast feature — the same system feature behind screen recording on iPhone. That capability is part of iOS, so an Android phone has no equivalent the app could use. An Android version would be a different app, not a port.
+
+## What Android owners can do instead
+
+**Watch video while parked — no phone needed.** The Tesla's built-in Theater already plays YouTube, Netflix and other services on the big screen while parked or charging. No mirror app is required for that.
+
+**Navigation while driving.** The car's built-in navigation works as it is, and a phone mount keeps your Android maps in view. TMirror's mirror route is iPhone-only, so it cannot put your Android navigation on the Tesla screen.
+
+**A mirror app that supports Android.** TslaMirror, the oldest app in this category, has a full Android app as well as an iPhone one. We compared the mirror apps — including Android support and free tiers — in [Tesla screen mirroring apps compared 2026](/guides/mirroring-apps-compared/).
+
+> Tesla has said it wants to make it easy to project a phone onto the car screen, but there is no date for that. For iPhone owners, mirroring works today — no need to wait.
+
+## FAQ
+
+### Can I install TMirror from Google Play?
+
+No. TMirror is only on the Apple App Store, for iPhone. It is not on Google Play, and there is no APK to sideload.
+
+### I have both an iPhone and an Android phone. Can I use the iPhone?
+
+Yes. Mirror from the iPhone — the Tesla connects to that iPhone's Personal Hotspot, and the Android phone is not part of the setup.
+
+### Will there be an Android version later?
+
+There is no Android version today, and we cannot promise one. If that changes, this page will be updated.
+
+### Does the Tesla browser care which phone I use?
+
+The Tesla browser opens the same address either way. But the mirrored picture only appears while the TMirror app on an iPhone is broadcasting.
+
+## Related guides
+
+- [Tesla screen mirroring apps compared 2026](/guides/mirroring-apps-compared/)
+- [Mirror your iPhone to Tesla in 5 steps](/guides/setup/)
+- [Tesla has no CarPlay — mirror your iPhone instead](/guides/carplay/)
+- [Does mirroring to a Tesla use mobile data?](/guides/hotspot-data-usage/)
+
+
 ## No sound? Check the audio toggle
 
 https://tmirror.ldtiger.com/guides/audio/
@@ -433,7 +479,9 @@ No. Pull over and park first, then type. Never interact with the phone or the br
 
 https://tmirror.ldtiger.com/guides/mirroring-apps-compared/
 
-Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 4, 2026, except Relay (checked December 3 — the App Store search did not surface it on December 4, so its figure is one day older). The whole category is small: the most-rated iPhone app here has 103 ratings.
+Yes — you can mirror an iPhone to a Tesla screen, but not with AirPlay or CarPlay: Tesla supports neither. Every working method puts your phone's picture into the car's built-in browser, usually over your iPhone's Personal Hotspot, and it plays while the car is in Park. The seven apps below all follow that recipe; what differs is the free tier, the track record, and how honestly each one states the limits.
+
+Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 7, 2026. The whole category is small: the most-rated iPhone app here has 103 ratings.
 
 ## The comparison
 
@@ -491,7 +539,7 @@ Because it is new — first released June 2026 — and almost nobody has rated i
 
 ### How often is this page updated?
 
-Ratings and versions were checked December 4, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
+Ratings and versions were checked December 7, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
 
 ## Related guides
 
@@ -731,7 +779,7 @@ No. TMirror mirrors your iPhone screen to the Tesla browser — you see your pho
 
 https://tmirror.ldtiger.com/guides/tmirror-vs-fluxcast/
 
-Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $4.99 lifetime against FluxCast Pro listed at $6.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
+Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $4.99 lifetime against FluxCast Pro listed at $9.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
 
 ## How they compare
 
@@ -739,12 +787,12 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone and iPad |
 | Latest version | 1.6 (December 1, 2026) | 1.6.1 (November 16, 2026) |
-| Price | Free download; $0.99/month after a 3-day free trial, or $4.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $6.99 |
+| Price | Free download; $0.99/month after a 3-day free trial, or $4.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | Not stated on the App Store page |
 | App size | 25.4 MB | 102.4 MB |
 | iOS required | iOS 16.0 or later | iOS 16.0 or later |
 | App languages | Not published | 13 |
-| US App Store ratings | 0 ratings | No public rating overview — "not received enough ratings or reviews to display an overview" |
+| US App Store ratings | 0 ratings | 3.7 out of 5, from 3 ratings |
 | Connection address | https://tmirror.top | https://cast.fluxmate.app or http://192.0.0.2:8080 |
 | Video | Not published | H.265/H.264; 720p by default, up to 1080p at 60 fps; MCU2 uses MJPEG at 540p by default |
 | Latency | Not published | Under 300 ms (as stated on the App Store page) |
@@ -754,7 +802,7 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 | CarPlay | Neither app adds CarPlay — both mirror your phone screen to the Tesla browser | Same — FluxCast states "Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…" |
 | Extras | On-screen clock (v1.6), adjustable layout | Drive Cockpit (gauge cluster with 16 themes, widgets, map layouts); FluxMate Dashboard with live vehicle data; VPN bypass for carrier restrictions |
 
-FluxCast facts checked December 2, 2026, on the [App Store listing](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (US listing: same app, same version). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Where FluxCast does not state something — such as its free tier — the cell says so instead of guessing.
+FluxCast facts checked December 6, 2026, on the [App Store listing](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (US listing: same app, same version). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Where FluxCast does not state something — such as its free tier — the cell says so instead of guessing.
 
 ## Better than us at
 
@@ -770,7 +818,7 @@ FluxCast facts checked December 2, 2026, on the [App Store listing](https://apps
 - We will not invent ratings, download numbers or reviews. Our US rating count is 0, and it stays 0 until real users rate us.
 - We will not promise a driving cockpit, gauges or live vehicle data — TMirror mirrors your phone, nothing more.
 - We will not publish latency or resolution numbers we have not measured.
-- We will not guess at FluxCast's free tier or what FluxCast Pro covers — the App Store page lists the $6.99 purchase but does not spell out the free limits, so we leave that cell blank.
+- We will not guess at FluxCast's free tier or what FluxCast Pro covers — the App Store page lists the $9.99 purchase but does not spell out the free limits, so we leave that cell blank.
 
 ## FAQ
 
@@ -784,7 +832,7 @@ Yes. Both are free to download, so you can try FluxCast's cockpit and TMirror's 
 
 ### Which one is cheaper?
 
-On listed prices, TMirror's lifetime is $4.99 and FluxCast Pro is listed at $6.99 — but the App Store page does not spell out what FluxCast's free tier includes or what Pro covers, so compare the free versions first before judging on price alone. TMirror's monthly option is $0.99 after a 3-day free trial.
+On listed prices, TMirror's lifetime is $4.99 and FluxCast Pro is listed at $9.99 — but the App Store page does not spell out what FluxCast's free tier includes or what Pro covers, so compare the free versions first before judging on price alone. TMirror's monthly option is $0.99 after a 3-day free trial.
 
 ### Does FluxCast work on Android?
 
@@ -992,6 +1040,60 @@ No. Video is for parked or charging only. Navigation and maps can be mirrored wh
 - [Movies & streaming apps on the Tesla display](/guides/streaming/)
 - [Address won't open / won't connect](/guides/troubleshooting/)
 - [TMirror vs TslaMirror: mirror iPhone to Tesla](/guides/tmirror-vs-tslamirror/)
+
+
+## Waze on the Tesla screen
+
+https://tmirror.ldtiger.com/guides/waze-on-tesla/
+
+Waze doesn't run on a Tesla. There is no Waze app in the car, and Teslas don't have CarPlay or Android Auto. That leaves you with three options: the car's built-in navigation, a phone mount, or mirroring your phone to the Tesla browser with TMirror. This guide is about the third one — and it works while driving, because navigation is the one use case that does.
+
+> Tesla has said it wants to make it easy to project a phone onto the car screen, but there is no date for that. Mirroring works today — no need to wait.
+
+## Set it up in 5 steps
+
+1. **Set your destination in Waze first**, before you drive off. Everything should be ready before the car moves.
+2. Turn on **Personal Hotspot** on your iPhone, connect the Tesla to it, and check **"Remain Connected in Drive"** so the Wi-Fi doesn't drop while driving.
+3. In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"** (the first time, iOS asks for VPN permission).
+4. Open **https://tmirror.top** in the Tesla browser and bookmark it.
+5. Tap **Start Mirroring**, then **"Start Broadcast"** in the iOS popup. Waze appears on the Tesla display.
+
+Full steps, with screenshots: [Mirror your iPhone to Tesla in 5 steps](/guides/setup/).
+
+## What you get
+
+Live traffic, rerouting, and Waze's police and hazard alerts — all on the big screen, from the app running on your phone. Turn-by-turn voice prompts can play through the car speakers; see [Sound in the car](/guides/audio/).
+
+## Honest limits
+
+- **Don't touch your phone or the Tesla browser while driving.** Set the destination before you go, then leave it alone and follow local traffic laws.
+- **Your phone is doing the navigating.** If the phone locks, the hotspot drops, or you switch away from Waze, the directions leave the screen with it. Keep the phone awake and on Waze.
+- **The mirror adds no data use.** Waze itself uses mobile data the way it always does — live traffic and online maps use some; downloaded offline maps use none. Details: [Does mirroring use mobile data?](/guides/hotspot-data-usage/)
+
+## FAQ
+
+### Can I use Google Maps or Apple Maps the same way?
+
+Yes — the steps are identical. Open whichever navigation app you prefer on your phone and mirror it. See also [View maps on the big screen](/guides/maps/).
+
+### Do I need a CarPlay adapter for Waze?
+
+No. Mirroring needs no extra hardware: your phone and the Tesla browser are enough. A hardware adapter is a different route to the same screen — the trade-offs are in [CarPlay vs mirroring vs adapter](/guides/carplay-vs-mirror-vs-adapter/).
+
+### Does Waze work on the screen while parked, too?
+
+Yes. Navigation works parked as well as driving. The parked-only rule applies to video and streaming, not to maps.
+
+### Will Waze alerts still pop up while I drive?
+
+Yes, as long as Waze stays open on your phone. Alerts mirror exactly what your phone shows.
+
+## Related guides
+
+- [Mirror your iPhone to Tesla in 5 steps](/guides/setup/)
+- [View maps on the big screen](/guides/maps/)
+- [CarPlay vs mirroring vs adapter](/guides/carplay-vs-mirror-vs-adapter/)
+- [Does mirroring to a Tesla use mobile data?](/guides/hotspot-data-usage/)
 
 
 ## Watch YouTube on the Tesla screen
