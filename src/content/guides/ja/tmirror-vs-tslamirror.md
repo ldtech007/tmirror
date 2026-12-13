@@ -7,10 +7,10 @@ dek: "どちらも CarPlay を追加しません。iPhone を Tesla ブラウザ
 meta:
   - "⏱ 4分で読めます"
   - "比較"
-  - "2026年12月3日確認"
+  - "2026年12月13日確認"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "同じ発想、違うトレードオフ — あなたに合うのはどっち？"
-updated: "2026-12-03"
+updated: "2026-12-13"
 ---
 
 TMirror も TslaMirror も、Tesla に CarPlay を追加しません。どちらも iPhone の画面を Personal Hotspot 経由で Tesla 内蔵ブラウザにミラーリングします — ドングルも追加ハードウェアも不要です。最大の違いは対応範囲です。TslaMirror は 2020 年 12 月からの老舗で、iPhone と Android に対応し、29 言語、追加のキャストモードとロスレス音声を備えます。TMirror は iPhone 専用でシンプル、買い切りも $4.99 と $5.99 より少し安いです。Android を使う人や追加モードが欲しい人は TslaMirror、iPhone だけで一番安くシンプルに使いたい人は TMirror が合います。
@@ -21,7 +21,7 @@ TMirror も TslaMirror も、Tesla に CarPlay を追加しません。どちら
 | --- | --- | --- |
 | 対応機種 | iPhone と iPad | iPhone、iPad、Android |
 | 初回リリース | 2026年6月29日 | 2020年12月11日 |
-| 最新バージョン | 1.6（2026年12月1日） | App Store で 9.91（2026年12月3日確認）。公式サイトの更新履歴は 9.90（build 218）、2026年11月24日 |
+| 最新バージョン | 1.6（2026年12月1日） | App Store で 9.92（2026年12月13日確認）。公式サイトの更新履歴は 9.90（build 218）、2026年11月24日 |
 | 月額 | 3日間無料トライアル後 $0.99/月 | $0.99/月。対象者は 1 週間の無料トライアルあり |
 | 買い切り | $4.99 | $5.99 |
 | 無料枠 | 初日 10 分、以降 1 日 5 分。タイマーはミラーリング中のみ進む | iOS: 接続確認用の 5 分間テストセッション。Android: 1 日 15 分無料 |
@@ -36,7 +36,7 @@ TMirror も TslaMirror も、Tesla に CarPlay を追加しません。どちら
 | CarPlay | どちらも CarPlay を追加しません。スマホ画面を Tesla ブラウザに映すだけです | 同左 — TslaMirror は「does not add native AirPlay or Apple CarPlay」と明記 |
 | その他 | 画面上の時計（v1.6）、レイアウト調整 | Android Auto Casting、Single-app Casting、Classic Mirroring（Android）。データ収集なし |
 
-TslaMirror の事実は 2026 年 12 月 3 日確認：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS セットアップ](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。初回リリース日は [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409) による。TMirror の事実は当サイトと [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782) による。
+TslaMirror の事実は 2026 年 12 月 13 日確認：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS セットアップ](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。初回リリース日は [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409) による。TMirror の事実は当サイトと [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782) による。
 
 > 名前の確認：**TslaMirror**（T の後に e がない）がアプリ名と iOS の接続アドレスです。**TeslaMirror.com**（e あり）は同じ会社の製品・サポートサイトです。TMirror は別の開発者の別アプリです。
 
