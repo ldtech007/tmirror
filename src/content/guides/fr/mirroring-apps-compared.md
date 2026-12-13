@@ -3,25 +3,25 @@ title: "Apps de duplication d'écran Tesla comparées 2026"
 scenario: "Comparaison • Apps de duplication"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Sept apps qui mettent votre téléphone sur l'écran Tesla — offres gratuites, notes de l'App Store, Android et DRM, vérifiés le 7 décembre 2026."
+dek: "Sept apps qui mettent votre téléphone sur l'écran Tesla — offres gratuites, notes de l'App Store, Android et DRM, vérifiés le 13 décembre 2026."
 meta:
   - "⏱ 5 min de lecture"
   - "Comparaison"
-  - "Vérifié le 7 déc. 2026"
+  - "Vérifié le 13 déc. 2026"
 cardTitle: "Apps de duplication comparées 2026"
-cardDek: "Sept apps de duplication Tesla — offres gratuites, notes et DRM, vérifiés le 7 déc. 2026."
-updated: "2026-12-07"
+cardDek: "Sept apps de duplication Tesla — offres gratuites, notes et DRM, vérifiés le 13 déc. 2026."
+updated: "2026-12-13"
 ---
 
 Oui — on peut dupliquer un iPhone sur l'écran Tesla, mais pas avec AirPlay ni CarPlay : Tesla ne prend en charge ni l'un ni l'autre. Toutes les méthodes qui fonctionnent affichent l'image du téléphone dans le navigateur intégré de la voiture, le plus souvent via le partage de connexion de l'iPhone, et ça se regarde voiture garée. Les sept apps ci-dessous suivent toutes la même recette ; ce qui change, c'est l'offre gratuite, l'historique et l'honnêteté de chacune sur ses limites.
 
-Sept apps font le même travail de base — mettre votre téléphone sur l'écran Tesla — mais elles diffèrent par leur offre gratuite, leur historique et leur honnêteté sur le DRM. Les notes proviennent de l'App Store américain, vérifiées le 7 décembre 2026. Toute la catégorie est petite : l'app iPhone la mieux notée ici compte 103 avis.
+Sept apps font le même travail de base — mettre votre téléphone sur l'écran Tesla — mais elles diffèrent par leur offre gratuite, leur historique et leur honnêteté sur le DRM. Les notes proviennent de l'App Store américain, vérifiées le 13 décembre 2026. Toute la catégorie est petite : l'app iPhone la mieux notée ici compte 103 avis.
 
 ## La comparaison
 
 | App | Note sur l'App Store américain | Offre gratuite | Android | Position sur le DRM | Dernière version |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3,6★ (30 avis) | iOS : une session d'essai de 5 minutes. Android : 15 minutes gratuites par jour | Oui — iOS + Android | Indique que les apps protégées restent sur écran noir ; les utilisateurs signalent aussi des écrans vides pour d'autres vidéos | v9.91 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3,6★ (30 avis) | iOS : une session d'essai de 5 minutes. Android : 15 minutes gratuites par jour | Oui — iOS + Android | Indique que les apps protégées restent sur écran noir ; les utilisateurs signalent aussi des écrans vides pour d'autres vidéos | v9.92 |
 | [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3,3★ (103 avis) | 1 heure gratuite par mois | Version Android retirée de Google Play le 22 oct. 2026 | Non indiquée | v2026.11.17 |
 | [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2,4★ (48 avis) | Téléchargement gratuit ; offre gratuite non indiquée | Non indiquée | Non indiquée | v1.4.3 |
 | [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5,0★ (4 avis) | 3 heures gratuites par semaine | iOS, plus Mac comme deuxième écran | Indique que les apps protégées restent sur écran noir ; a publié un guide expliquant pourquoi | v1.1.6 |
@@ -73,7 +73,7 @@ Parce qu'elle est nouvelle — sortie pour la première fois en juin 2026 — et
 
 ### À quelle fréquence cette page est-elle mise à jour ?
 
-Notes et versions ont été vérifiées le 7 décembre 2026. Nous revérifions chaque mois, ou plus tôt si une app change son offre gratuite ou reçoit une mise à jour majeure.
+Notes et versions ont été vérifiées le 13 décembre 2026. Nous revérifions chaque mois, ou plus tôt si une app change son offre gratuite ou reçoit une mise à jour majeure.
 
 ## Guides associés
 
