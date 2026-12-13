@@ -7,10 +7,10 @@ dek: "两个都不会加上 CarPlay——都是把 iPhone 镜像到特斯拉浏�
 meta:
   - "⏱ 4 分钟读完"
   - "对比"
-  - "2026 年 12 月 6 日核对"
+  - "2026 年 12 月 13 日核对"
 cardTitle: "TMirror vs FluxCast"
 cardDek: "FluxCast 有座舱与车辆实时数据——TMirror 主打简单。你适合哪个？"
-updated: "2026-12-06"
+updated: "2026-12-13"
 ---
 
 TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手机个人热点，把 iPhone 画面镜像到特斯拉内置浏览器。核心差别是附加功能：FluxCast 多了带仪表盘的驾驶座舱，以及显示电池、胎压等车辆实时数据的面板，并标示延迟低于 300ms。TMirror 是更简单便宜的选择——买断 $4.99，对比 FluxCast Pro 标价 $9.99——适合主要想在大屏上看地图和视频的人。想要仪表盘与车辆实时数据的人选 FluxCast；想要最简单最便宜的投屏方式的人选 TMirror。
@@ -20,7 +20,7 @@ TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手
 | 项目 | TMirror | FluxCast |
 | --- | --- | --- |
 | 平台 | iPhone 与 iPad | iPhone 与 iPad |
-| 最新版本 | 1.6（2026 年 12 月 1 日） | 1.6.1（2026 年 11 月 16 日） |
+| 最新版本 | 1.6（2026 年 12 月 1 日） | 1.6.2（2026 年 12 月 8 日） |
 | 价格 | 免费下载。3 天免费试用后 $0.99/月，或买断 $4.99 | 免费下载，含 App 内购买。FluxCast Pro 标价 $9.99 |
 | 免费额度 | 首日 10 分钟，之后每天 5 分钟——计时只在真正投屏时走 | App Store 页面未注明 |
 | App 大小 | 25.4 MB | 102.4 MB |
@@ -36,7 +36,7 @@ TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手
 | CarPlay | 两个 App 都不会加上 CarPlay——只是把手机画面镜像到特斯拉浏览器 | 相同——FluxCast 写着「Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…」 |
 | 其他 | 屏幕时钟（v1.6）、可调布局 | Drive Cockpit（16 种主题仪表盘、小组件、地图布局）。FluxMate Dashboard 显示车辆实时数据。运营商限制可用 VPN 绕过 |
 
-FluxCast 事实于 2026 年 12 月 6 日在 [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) 核对（美区页面是同一个 App、同一版本）。TMirror 事实来自本站与 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。FluxCast 没有说明的项目——例如免费额度——表格如实写「未注明」，不猜测。
+FluxCast 事实于 2026 年 12 月 13 日在 [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) 核对（美区页面是同一个 App、同一版本）。TMirror 事实来自本站与 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。FluxCast 没有说明的项目——例如免费额度——表格如实写「未注明」，不猜测。
 
 ## 对方比我们好的地方
 
