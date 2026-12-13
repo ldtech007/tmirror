@@ -3,25 +3,25 @@ title: "Tesla 螢幕鏡像 App 比較 2026"
 scenario: "比較 • 鏡像 App"
 category: "help"
 pair: "iPhone → Tesla 瀏覽器"
-dek: "七款把手機放到 Tesla 螢幕上的 App——免費額度、App Store 評分、Android 支援與 DRM，2026 年 12 月 7 日核對。"
+dek: "七款把手機放到 Tesla 螢幕上的 App——免費額度、App Store 評分、Android 支援與 DRM，2026 年 12 月 13 日核對。"
 meta:
   - "⏱ 5 分鐘讀完"
   - "比較"
-  - "2026 年 12 月 7 日核對"
+  - "2026 年 12 月 13 日核對"
 cardTitle: "鏡像 App 比較 2026"
-cardDek: "七款 Tesla 鏡像 App——免費額度、評分與 DRM，2026 年 12 月 7 日核對。"
-updated: "2026-12-07"
+cardDek: "七款 Tesla 鏡像 App——免費額度、評分與 DRM，2026 年 12 月 13 日核對。"
+updated: "2026-12-13"
 ---
 
 可以——iPhone 可以鏡像到 Tesla 螢幕上，但不是用 AirPlay 或 CarPlay：Tesla 兩者都不支援。所有可行的方法都是把手機畫面放進車載內建瀏覽器，通常走 iPhone 的個人熱點，停車時播放。下面七款 App 用的都是這個辦法；差別在於免費額度、資歷，以及各自對限制有多誠實。
 
-七款 App 做的是同一件基本工作——把手機放到 Tesla 螢幕上——但在免費額度、資歷與對 DRM 的誠實程度上有差別。評分來自美國 App Store，2026 年 12 月 7 日核對。整個類別都很小：這裡 iPhone App 中評分最多的，也只有 103 則。
+七款 App 做的是同一件基本工作——把手機放到 Tesla 螢幕上——但在免費額度、資歷與對 DRM 的誠實程度上有差別。評分來自美國 App Store，2026 年 12 月 13 日核對。整個類別都很小：這裡 iPhone App 中評分最多的，也只有 103 則。
 
 ## 比較表
 
 | App | 美區 App Store 評分 | 免費額度 | Android | DRM 立場 | 最新版本 |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★（30 則評分） | iOS：5 分鐘測試連線。Android：每天 15 分鐘免費 | 有——iOS + Android | 表示受保護的 App 會黑屏；用戶也反映其他影片會出現空白畫面 | v9.91 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★（30 則評分） | iOS：5 分鐘測試連線。Android：每天 15 分鐘免費 | 有——iOS + Android | 表示受保護的 App 會黑屏；用戶也反映其他影片會出現空白畫面 | v9.92 |
 | [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.3★（103 則評分） | 每月 1 小時免費 | Android 版本已於 2026 年 10 月 22 日自 Google Play 下架 | 未說明 | v2026.11.17 |
 | [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★（48 則評分） | 免費下載；免費額度未說明 | 未說明 | 未說明 | v1.4.3 |
 | [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★（4 則評分） | 每週 3 小時免費 | iOS，另可把 Mac 當作第二個螢幕 | 表示受保護的 App 會黑屏；還發表了一篇指南說明原因 | v1.1.6 |
@@ -73,7 +73,7 @@ updated: "2026-12-07"
 
 ### 這一頁多久更新一次？
 
-評分與版本於 2026 年 12 月 7 日核對。我們每月重新核對一次；如果某款 App 改變免費額度或推出重大更新，會提早更新。
+評分與版本於 2026 年 12 月 13 日核對。我們每月重新核對一次；如果某款 App 改變免費額度或推出重大更新，會提早更新。
 
 ## 相關指南
 
