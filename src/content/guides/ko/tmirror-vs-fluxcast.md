@@ -7,10 +7,10 @@ dek: "둘 다 CarPlay를 추가하지 않습니다. iPhone을 Tesla 브라우저
 meta:
   - "⏱ 4분 읽기"
   - "비교"
-  - "2026년 12월 6일 확인"
+  - "2026년 12월 13일 확인"
 cardTitle: "TMirror vs FluxCast"
 cardDek: "FluxCast는 콕핏과 차량 실시간 데이터, TMirror는 심플함. 당신에게 맞는 쪽은?"
-updated: "2026-12-06"
+updated: "2026-12-13"
 ---
 
 TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iPhone 화면을 개인 핫스팟을 통해 Tesla 내장 브라우저에 미러링합니다. 핵심 차이는 추가 기능입니다. FluxCast는 게이지가 있는 운전 콕핏과 배터리, 타이어 공기압 등 차량 실시간 데이터를 보여주는 대시보드를 추가하고, 300ms 미만의 지연 시간을 내세웁니다. TMirror는 더 간단하고 저렴한 선택지입니다 — 평생 이용권 $4.99, FluxCast Pro는 $9.99로 표시되어 있습니다 — 지도와 영상을 큰 화면으로 보고 싶은 분께 맞습니다. 게이지와 차량 실시간 데이터가 필요하면 FluxCast, 가장 심플하고 저렴하게 미러링하고 싶으면 TMirror가 맞습니다.
@@ -20,7 +20,7 @@ TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iP
 | 항목 | TMirror | FluxCast |
 | --- | --- | --- |
 | 플랫폼 | iPhone 및 iPad | iPhone 및 iPad |
-| 최신 버전 | 1.6 (2026년 12월 1일) | 1.6.1 (2026년 11월 16일) |
+| 최신 버전 | 1.6 (2026년 12월 1일) | 1.6.2 (2026년 12월 8일) |
 | 요금 | 무료 다운로드. 3일 무료 체험 후 월 $0.99, 또는 평생 이용권 $4.99 일회성 | 무료 다운로드, 인앱 구매 있음. FluxCast Pro $9.99로 표시 |
 | 무료 이용 | 첫날 10분, 이후 하루 5분. 타이머는 실제로 미러링할 때만 작동 | App Store 페이지에 명시되지 않음 |
 | 앱 크기 | 25.4 MB | 102.4 MB |
@@ -36,7 +36,7 @@ TMirror도 FluxCast도 Tesla에 CarPlay를 추가하지 않습니다. 둘 다 iP
 | CarPlay | 두 앱 모두 CarPlay를 추가하지 않습니다. 스마트폰 화면을 Tesla 브라우저에 비출 뿐입니다 | 동일 — FluxCast는 "Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…"라고 명시 |
 | 기타 | 화면 위 시계 (v1.6), 레이아웃 조정 | Drive Cockpit (16개 테마의 계기판, 위젯, 지도 레이아웃). FluxMate Dashboard로 차량 실시간 데이터. 통신사 제한 우회용 VPN 바이패스 |
 
-FluxCast 사실은 2026년 12월 6일 [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547)에서 확인 (미국 목록도 같은 앱, 같은 버전). TMirror 사실은 이 사이트와 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782) 기준. FluxCast가 밝히지 않은 항목 — 무료 이용분 등 — 은 추측하지 않고 비워 두었습니다.
+FluxCast 사실은 2026년 12월 13일 [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547)에서 확인 (미국 목록도 같은 앱, 같은 버전). TMirror 사실은 이 사이트와 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782) 기준. FluxCast가 밝히지 않은 항목 — 무료 이용분 등 — 은 추측하지 않고 비워 두었습니다.
 
 ## 상대가 우리보다 나은 점
 
