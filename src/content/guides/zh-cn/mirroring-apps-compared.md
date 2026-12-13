@@ -3,25 +3,25 @@ title: "Tesla 屏幕镜像 App 比较 2026"
 scenario: "比较 • 镜像 App"
 category: "help"
 pair: "iPhone → 特斯拉浏览器"
-dek: "七款把手机放到 Tesla 屏幕上的 App——免费额度、App Store 评分、Android 支持与 DRM，2026 年 12 月 7 日核对。"
+dek: "七款把手机放到 Tesla 屏幕上的 App——免费额度、App Store 评分、Android 支持与 DRM，2026 年 12 月 13 日核对。"
 meta:
   - "⏱ 5 分钟读完"
   - "比较"
-  - "2026 年 12 月 7 日核对"
+  - "2026 年 12 月 13 日核对"
 cardTitle: "镜像 App 比较 2026"
-cardDek: "七款 Tesla 镜像 App——免费额度、评分与 DRM，2026 年 12 月 7 日核对。"
-updated: "2026-12-07"
+cardDek: "七款 Tesla 镜像 App——免费额度、评分与 DRM，2026 年 12 月 13 日核对。"
+updated: "2026-12-13"
 ---
 
 可以——iPhone 可以镜像到 Tesla 屏幕上，但不是用 AirPlay 或 CarPlay：Tesla 两者都不支持。所有可行的方法都是把手机画面放进车载内置浏览器，通常走 iPhone 的个人热点，停车时播放。下面七款 App 用的都是这个办法；差别在于免费额度、资历，以及各自对限制有多诚实。
 
-七款 App 做的是同一件基本工作——把手机放到 Tesla 屏幕上——但在免费额度、资历与对 DRM 的诚实程度上有差别。评分来自美国 App Store，2026 年 12 月 7 日核对。整个类别都很小：这里 iPhone App 中评分最多的，也只有 103 条。
+七款 App 做的是同一件基本工作——把手机放到 Tesla 屏幕上——但在免费额度、资历与对 DRM 的诚实程度上有差别。评分来自美国 App Store，2026 年 12 月 13 日核对。整个类别都很小：这里 iPhone App 中评分最多的，也只有 103 条。
 
 ## 比较表
 
 | App | 美区 App Store 评分 | 免费额度 | Android | DRM 立场 | 最新版本 |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★（30 条评分） | iOS：5 分钟测试连接。Android：每天 15 分钟免费 | 有——iOS + Android | 表示受保护的 App 会黑屏；用户也反映其他视频会出现空白画面 | v9.91 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★（30 条评分） | iOS：5 分钟测试连接。Android：每天 15 分钟免费 | 有——iOS + Android | 表示受保护的 App 会黑屏；用户也反映其他视频会出现空白画面 | v9.92 |
 | [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.3★（103 条评分） | 每月 1 小时免费 | Android 版本已于 2026 年 10 月 22 日自 Google Play 下架 | 未说明 | v2026.11.17 |
 | [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★（48 条评分） | 免费下载；免费额度未说明 | 未说明 | 未说明 | v1.4.3 |
 | [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★（4 条评分） | 每周 3 小时免费 | iOS，另可把 Mac 当作第二个屏幕 | 表示受保护的 App 会黑屏；还发表了一篇指南说明原因 | v1.1.6 |
@@ -73,7 +73,7 @@ updated: "2026-12-07"
 
 ### 这一页多久更新一次？
 
-评分与版本于 2026 年 12 月 7 日核对。我们每月重新核对一次；如果某款 App 改变免费额度或推出重大更新，会提早更新。
+评分与版本于 2026 年 12 月 13 日核对。我们每月重新核对一次；如果某款 App 改变免费额度或推出重大更新，会提早更新。
 
 ## 相关指南
 
