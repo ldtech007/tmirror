@@ -522,13 +522,13 @@ https://tmirror.ldtiger.com/guides/mirroring-apps-compared/
 
 Yes — you can mirror an iPhone to a Tesla screen, but not with AirPlay or CarPlay: Tesla supports neither. Every working method puts your phone's picture into the car's built-in browser, usually over your iPhone's Personal Hotspot, and it plays while the car is in Park. The seven apps below all follow that recipe; what differs is the free tier, the track record, and how honestly each one states the limits.
 
-Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 7, 2026. The whole category is small: the most-rated iPhone app here has 103 ratings.
+Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 13, 2026. The whole category is small: the most-rated iPhone app here has 103 ratings.
 
 ## The comparison
 
 | App | US App Store rating | Free tier | Android | DRM stance | Latest version |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★ (30 ratings) | iOS: a 5-minute test session. Android: 15 free minutes a day | Yes — iOS + Android | States protected apps black-screen; users also report blank screens for other video | v9.91 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★ (30 ratings) | iOS: a 5-minute test session. Android: 15 free minutes a day | Yes — iOS + Android | States protected apps black-screen; users also report blank screens for other video | v9.92 |
 | [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.3★ (103 ratings) | 1 free hour a month | Android version removed from Google Play on Oct 22, 2026 | Not stated | v2026.11.17 |
 | [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★ (48 ratings) | Free to download; free tier not stated | Not stated | Not stated | v1.4.3 |
 | [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★ (4 ratings) | 3 free hours a week | iOS, plus Mac as a second screen | States protected apps black-screen; published a guide explaining why | v1.1.6 |
@@ -580,7 +580,7 @@ Because it is new — first released June 2026 — and almost nobody has rated i
 
 ### How often is this page updated?
 
-Ratings and versions were checked December 7, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
+Ratings and versions were checked December 13, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
 
 ## Related guides
 
@@ -882,7 +882,7 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 |  | TMirror | FluxCast |
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone and iPad |
-| Latest version | 1.6 (December 1, 2026) | 1.6.1 (November 16, 2026) |
+| Latest version | 1.6 (December 1, 2026) | 1.6.2 (December 8, 2026) |
 | Price | Free download; $0.99/month after a 3-day free trial, or $4.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | Not stated on the App Store page |
 | App size | 25.4 MB | 102.4 MB |
@@ -898,7 +898,7 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 | CarPlay | Neither app adds CarPlay — both mirror your phone screen to the Tesla browser | Same — FluxCast states "Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…" |
 | Extras | On-screen clock (v1.6), adjustable layout | Drive Cockpit (gauge cluster with 16 themes, widgets, map layouts); FluxMate Dashboard with live vehicle data; VPN bypass for carrier restrictions |
 
-FluxCast facts checked December 6, 2026, on the [App Store listing](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (US listing: same app, same version). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Where FluxCast does not state something — such as its free tier — the cell says so instead of guessing.
+FluxCast facts checked December 13, 2026, on the [App Store listing](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (US listing: same app, same version). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Where FluxCast does not state something — such as its free tier — the cell says so instead of guessing.
 
 ## Better than us at
 
@@ -962,7 +962,7 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone, iPad and Android |
 | First released | June 29, 2026 | December 11, 2020 |
-| Latest version | 1.6 (December 1, 2026) | 9.91 on the App Store (checked Dec 3, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
+| Latest version | 1.6 (December 1, 2026) | 9.92 on the App Store (checked Dec 13, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
 | Monthly price | $0.99/month after a 3-day free trial | $0.99/month; one-week free trial for eligible subscribers |
 | Lifetime price | $4.99 once | $5.99 once |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | iOS: a 5-minute test session to check the connection. Android: 15 free minutes a day |
@@ -977,7 +977,7 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | CarPlay | Neither app adds CarPlay — both mirror your phone screen to the Tesla browser | Same — TslaMirror states it "does not add native AirPlay or Apple CarPlay" |
 | Extras | On-screen clock (v1.6), adjustable layout | Android Auto Casting, Single-app Casting and Classic Mirroring (Android); collects no data |
 
-TslaMirror facts checked December 3, 2026: [teslamirror.com](https://teslamirror.com/), the [FAQ](https://teslamirror.com/faq), the [iOS setup page](https://teslamirror.com/tslamirror-ios), and the [App Store listing](https://apps.apple.com/us/app/tslamirror/id1542447409). First-release date via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+TslaMirror facts checked December 13, 2026: [teslamirror.com](https://teslamirror.com/), the [FAQ](https://teslamirror.com/faq), the [iOS setup page](https://teslamirror.com/tslamirror-ios), and the [App Store listing](https://apps.apple.com/us/app/tslamirror/id1542447409). First-release date via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Name check: **TslaMirror** (no "e" after the T) is the app and its iOS connection address. **TeslaMirror.com** (with an "e") is the same company's product and support website. TMirror is a different app from a different developer.
 
