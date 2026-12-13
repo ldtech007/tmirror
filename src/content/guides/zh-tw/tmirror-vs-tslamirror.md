@@ -7,10 +7,10 @@ dek: "兩個都不會加上 CarPlay——都是把 iPhone 鏡像到 Tesla 瀏覽
 meta:
   - "⏱ 4 分鐘讀完"
   - "比較"
-  - "2026 年 12 月 3 日核對"
+  - "2026 年 12 月 13 日核對"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "同樣的想法，不同的取捨——哪個適合你？"
-updated: "2026-12-03"
+updated: "2026-12-13"
 ---
 
 TMirror 和 TslaMirror 都不會給 Tesla 加上 CarPlay。兩者都是透過手機個人熱點，把 iPhone 畫面鏡像到 Tesla 內建瀏覽器——不需要 dongle、不需要額外硬體。核心差別是覆蓋範圍：TslaMirror 是老牌 App（2020 年 12 月起），支援 iPhone 與 Android、29 種語言，還有額外的投放模式與無損音訊。TMirror 只支援 iPhone、更簡單，買斷也便宜一點（$4.99 對 $5.99）。用 Android 或想要額外模式的人選 TslaMirror；只有 iPhone、想要最便宜最簡單的人選 TMirror。
@@ -21,7 +21,7 @@ TMirror 和 TslaMirror 都不會給 Tesla 加上 CarPlay。兩者都是透過手
 | --- | --- | --- |
 | 平台 | iPhone 與 iPad | iPhone、iPad 與 Android |
 | 首次上架 | 2026 年 6 月 29 日 | 2020 年 12 月 11 日 |
-| 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上為 9.91（2026 年 12 月 3 日核對）。官網更新日誌列出 9.90（build 218），2026 年 11 月 24 日 |
+| 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上為 9.92（2026 年 12 月 13 日核對）。官網更新日誌列出 9.90（build 218），2026 年 11 月 24 日 |
 | 月費 | 3 天免費試用後 $0.99/月 | $0.99/月。符合資格者有一週免費試用 |
 | 買斷 | $4.99 一次 | $5.99 一次 |
 | 免費額度 | 首日 10 分鐘，之後每天 5 分鐘——計時只在真正鏡像時走 | iOS：5 分鐘測試連線。Android：每天 15 分鐘免費 |
@@ -36,7 +36,7 @@ TMirror 和 TslaMirror 都不會給 Tesla 加上 CarPlay。兩者都是透過手
 | CarPlay | 兩個 App 都不會加上 CarPlay——只是把手機畫面鏡像到 Tesla 瀏覽器 | 相同——TslaMirror 明確寫著「does not add native AirPlay or Apple CarPlay」 |
 | 其他 | 螢幕時鐘（v1.6）、可調版面 | Android Auto Casting、Single-app Casting、Classic Mirroring（Android）。不收集資料 |
 
-TslaMirror 事實於 2026 年 12 月 3 日核對：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS 設定頁](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。首次上架日期來自 [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409)。TMirror 事實來自本站與 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。
+TslaMirror 事實於 2026 年 12 月 13 日核對：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS 設定頁](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。首次上架日期來自 [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409)。TMirror 事實來自本站與 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。
 
 > 名稱提醒：**TslaMirror**（T 後面沒有 e）是 App 名稱與 iOS 連線網址。**TeslaMirror.com**（有 e）是同一家公司的產品與支援網站。TMirror 是另一家開發者的另一個 App。
 
