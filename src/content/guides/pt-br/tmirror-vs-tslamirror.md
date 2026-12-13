@@ -7,10 +7,10 @@ dek: "Nenhum adiciona CarPlay: os dois espelham seu iPhone no navegador do Tesla
 meta:
   - "⏱ 4 min de leitura"
   - "Comparação"
-  - "Verificado em 2 dez 2026"
+  - "Verificado em 13 dez 2026"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "A mesma ideia, com vantagens diferentes — qual combina com você?"
-updated: "2026-12-03"
+updated: "2026-12-13"
 ---
 
 Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a tela do seu iPhone no navegador embutido do Tesla usando o hotspot do telefone. A diferença central é o alcance: o TslaMirror é o app mais antigo (2020), está no iPhone e no Android, em 29 idiomas, com extras e áudio sem perdas. O TMirror é só para iPhone, mais simples e barato ($4.99 contra $5.99). Escolha o TslaMirror se usa Android ou quer os modos extras; escolha o TMirror se só tem iPhone e quer o mais barato.
@@ -21,7 +21,7 @@ Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a 
 | --- | --- | --- |
 | Plataformas | iPhone e iPad | iPhone, iPad e Android |
 | Primeiro lançamento | 29 de junho de 2026 | 11 de dezembro de 2020 |
-| Versão mais recente | 1.6 (1 de dezembro de 2026) | 9.91 na App Store (verificado em 2 dez 2026); o registro de mudanças do site indica 9.90 (build 218), 24 de novembro de 2026 |
+| Versão mais recente | 1.6 (1 de dezembro de 2026) | 9.92 na App Store (verificado em 13 dez 2026); o registro de mudanças do site indica 9.90 (build 218), 24 de novembro de 2026 |
 | Preço mensal | $0.99/mês após 3 dias de teste grátis | $0.99/mês; uma semana de teste grátis para assinantes elegíveis |
 | Preço vitalício | $4.99 uma vez | $5.99 uma vez |
 | Grátis sem pagar | 10 minutos no dia 1, depois 5 minutos por dia — o timer só anda enquanto você espelha | iOS: uma sessão de teste de 5 minutos para checar a conexão. Android: 15 minutos grátis por dia |
@@ -36,7 +36,7 @@ Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a 
 | CarPlay | Nenhum dos apps adiciona CarPlay — os dois espelham a tela do telefone no navegador do Tesla | Igual — o TslaMirror diz que "does not add native AirPlay or Apple CarPlay" |
 | Extras | Relógio na tela (v1.6), layout ajustável | Android Auto Casting, Single-app Casting e Classic Mirroring (Android); não coleta dados |
 
-Fatos do TslaMirror verificados em 3 de dezembro de 2026: [teslamirror.com](https://teslamirror.com/), o [FAQ](https://teslamirror.com/faq), a [página de configuração do iOS](https://teslamirror.com/tslamirror-ios) e a [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Data do primeiro lançamento via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Fatos do TMirror deste site e da [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+Fatos do TslaMirror verificados em 13 de dezembro de 2026: [teslamirror.com](https://teslamirror.com/), o [FAQ](https://teslamirror.com/faq), a [página de configuração do iOS](https://teslamirror.com/tslamirror-ios) e a [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Data do primeiro lançamento via [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Fatos do TMirror deste site e da [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Atenção ao nome: **TslaMirror** (sem "e" depois do T) é o app e seu endereço de conexão no iOS. **TeslaMirror.com** (com "e") é o site de produto e suporte da mesma empresa. O TMirror é outro app, de outro desenvolvedor.
 
