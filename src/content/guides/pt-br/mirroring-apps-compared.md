@@ -3,25 +3,25 @@ title: "Apps de espelhamento de Tesla comparados 2026"
 scenario: "Comparação • Apps de espelhamento"
 category: "help"
 pair: "iPhone → navegador do Tesla"
-dek: "Sete apps que colocam seu celular na tela do Tesla — planos grátis, avaliações na App Store, suporte a Android e DRM, verificados em 7 de dezembro de 2026."
+dek: "Sete apps que colocam seu celular na tela do Tesla — planos grátis, avaliações na App Store, suporte a Android e DRM, verificados em 13 de dezembro de 2026."
 meta:
   - "⏱ 5 min de leitura"
   - "Comparação"
-  - "Verificado em 7 dez 2026"
+  - "Verificado em 13 dez 2026"
 cardTitle: "Apps de espelhamento comparados 2026"
-cardDek: "Sete apps de espelhamento para Tesla — planos grátis, avaliações e DRM, verificados em 7 dez 2026."
-updated: "2026-12-07"
+cardDek: "Sete apps de espelhamento para Tesla — planos grátis, avaliações e DRM, verificados em 13 dez 2026."
+updated: "2026-12-13"
 ---
 
 Sim — dá para espelhar um iPhone na tela do Tesla, mas não com AirPlay nem CarPlay: o Tesla não aceita nenhum dos dois. Todos os métodos que funcionam colocam a imagem do celular no navegador embutido do carro, geralmente pelo hotspot pessoal do iPhone, e o vídeo rola com o carro estacionado. Os sete apps abaixo seguem a mesma receita; o que muda é o plano grátis, o histórico e a honestidade de cada um sobre os limites.
 
-Sete apps fazem basicamente o mesmo trabalho — colocar seu celular na tela do Tesla — mas diferem em plano grátis, histórico e honestidade sobre DRM. As avaliações são da App Store dos EUA, verificadas em 7 de dezembro de 2026. A categoria inteira é pequena: o app para iPhone mais avaliado aqui tem 103 avaliações.
+Sete apps fazem basicamente o mesmo trabalho — colocar seu celular na tela do Tesla — mas diferem em plano grátis, histórico e honestidade sobre DRM. As avaliações são da App Store dos EUA, verificadas em 13 de dezembro de 2026. A categoria inteira é pequena: o app para iPhone mais avaliado aqui tem 103 avaliações.
 
 ## A comparação
 
 | App | Avaliação na App Store dos EUA | Plano grátis | Android | Posição sobre DRM | Versão mais recente |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★ (30 avaliações) | iOS: uma sessão de teste de 5 minutos. Android: 15 minutos grátis por dia | Sim — iOS + Android | Afirma que apps protegidos ficam com tela preta; usuários também relatam telas em branco em outros vídeos | v9.91 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★ (30 avaliações) | iOS: uma sessão de teste de 5 minutos. Android: 15 minutos grátis por dia | Sim — iOS + Android | Afirma que apps protegidos ficam com tela preta; usuários também relatam telas em branco em outros vídeos | v9.92 |
 | [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.3★ (103 avaliações) | 1 hora grátis por mês | Versão Android removida do Google Play em 22 de out de 2026 | Não informado | v2026.11.17 |
 | [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★ (48 avaliações) | Grátis para baixar; plano grátis não informado | Não informado | Não informado | v1.4.3 |
 | [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★ (4 avaliações) | 3 horas grátis por semana | iOS, mais Mac como segunda tela | Afirma que apps protegidos ficam com tela preta; publicou um guia explicando o porquê | v1.1.6 |
@@ -73,7 +73,7 @@ Porque é novo — lançado em junho de 2026 — e quase ninguém o avaliou aind
 
 ### Com que frequência esta página é atualizada?
 
-Avaliações e versões foram verificadas em 7 de dezembro de 2026. Verificamos de novo todo mês, ou antes, se um app mudar o plano grátis ou receber uma atualização importante.
+Avaliações e versões foram verificadas em 13 de dezembro de 2026. Verificamos de novo todo mês, ou antes, se um app mudar o plano grátis ou receber uma atualização importante.
 
 ## Guias relacionados
 
