@@ -7,10 +7,10 @@ dek: "Nenhum adiciona CarPlay: os dois espelham seu iPhone no navegador do Tesla
 meta:
   - "⏱ 4 min de leitura"
   - "Comparação"
-  - "Verificado em 6 dez 2026"
+  - "Verificado em 13 dez 2026"
 cardTitle: "TMirror vs FluxCast"
 cardDek: "O FluxCast traz cockpit e dados do carro ao vivo; o TMirror é simples. Qual combina com você?"
-updated: "2026-12-06"
+updated: "2026-12-13"
 ---
 
 Nem o TMirror nem o FluxCast adicionam CarPlay a um Tesla. Os dois espelham a tela do iPhone no navegador do Tesla usando o hotspot do telefone. A diferença são os extras: o FluxCast adiciona um cockpit com mostradores e dados do carro (bateria, pressão dos pneus e mais), com latência abaixo de 300 ms. O TMirror é a opção mais simples e barata — $4.99 contra o FluxCast Pro, listado a $9.99 — para mapas e vídeo. Escolha o FluxCast se quer mostradores e dados ao vivo; escolha o TMirror se quer o mais simples e barato.
@@ -20,7 +20,7 @@ Nem o TMirror nem o FluxCast adicionam CarPlay a um Tesla. Os dois espelham a te
 |  | TMirror | FluxCast |
 | --- | --- | --- |
 | Plataformas | iPhone e iPad | iPhone e iPad |
-| Versão mais recente | 1.6 (1 de dezembro de 2026) | 1.6.1 (16 de novembro de 2026) |
+| Versão mais recente | 1.6 (1 de dezembro de 2026) | 1.6.2 (8 de dezembro de 2026) |
 | Preço | Download grátis; $0.99/mês após 3 dias de teste grátis, ou $4.99 uma vez vitalício | Download grátis, com compras no app; FluxCast Pro listado a $9.99 |
 | Grátis sem pagar | 10 minutos no dia 1, depois 5 minutos por dia — o timer só anda enquanto você espelha | Não informado na página da App Store |
 | Tamanho do app | 25.4 MB | 102.4 MB |
@@ -36,7 +36,7 @@ Nem o TMirror nem o FluxCast adicionam CarPlay a um Tesla. Os dois espelham a te
 | CarPlay | Nenhum dos apps adiciona CarPlay — os dois espelham a tela do telefone no navegador do Tesla | Igual — o FluxCast diz: "Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…" |
 | Extras | Relógio na tela (v1.6), layout ajustável | Drive Cockpit (painel com 16 temas, widgets, layouts de mapa); FluxMate Dashboard com dados do carro ao vivo; VPN bypass para restrições da operadora |
 
-Fatos do FluxCast verificados em 6 de dezembro de 2026 na [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (a ficha dos EUA é o mesmo app, mesma versão). Fatos do TMirror deste site e da [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Onde o FluxCast não diz algo — como seu plano grátis — a célula indica isso em vez de adivinhar.
+Fatos do FluxCast verificados em 13 de dezembro de 2026 na [App Store](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (a ficha dos EUA é o mesmo app, mesma versão). Fatos do TMirror deste site e da [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Onde o FluxCast não diz algo — como seu plano grátis — a célula indica isso em vez de adivinhar.
 
 ## No que eles são melhores que nós
 
