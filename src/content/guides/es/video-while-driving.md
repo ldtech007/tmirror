@@ -1,5 +1,5 @@
 ---
-title: "¿Pueden los pasajeros ver video mientras se conduce?"
+title: "¿Pueden los pasajeros ver video en marcha?"
 scenario: "Video • Conduciendo"
 category: "video"
 pair: "iPhone → Navegador Tesla"
