@@ -109,11 +109,11 @@ export const dict = {
   // Pricing section — free to download; membership $0.99/month after
   // a 3-day free trial, or $0.99 once for lifetime.
   pricingKicker: "Precios",
-  pricingTitle: "Descarga gratis.<br/>$0.99/month o $0.99 de por vida.",
+  pricingTitle: "Descarga gratis.<br/>3 días de prueba gratis, o $0.99 de por vida.",
   freePanelTitle: "Lo que obtienes",
-  freePanelText: "TMirror se descarga gratis en App Store. La membresía cuesta $0.99/month después de un 3-day free trial, o $0.99 una sola vez para siempre. Puedes cancelar el plan mensual cuando quieras en los ajustes de suscripción de tu iPhone. Sin membresía, tienes 10 minutes gratis el primer día y luego 5 minutes gratis al día. El temporizador gratuito solo corre mientras estás duplicando activamente.",
-  fact1Value: "$0.99/month",
-  fact1Label: "después de un 3-day free trial · o $0.99 una sola vez para siempre",
+  freePanelText: "TMirror se descarga gratis en App Store. Empieza con un 3-day free trial en el plan mensual ($0.99/month después de la prueba; cancela cuando quieras en los ajustes de suscripción de tu iPhone), o sin suscripción: acceso de por vida por $0.99 una sola vez. Sin membresía, tienes 10 minutes gratis el primer día y luego 5 minutes gratis al día. El temporizador gratuito solo corre mientras estás duplicando activamente.",
+  fact1Value: "$0.99 una vez",
+  fact1Label: "de por vida · o empieza con 3 días de prueba gratis",
   fact2Value: "Sin dongle",
   fact2Label: "sin app receptora ni hardware adicional: solo Personal Hotspot",
   fact3Value: "iOS 16.0+",
@@ -147,7 +147,7 @@ export const dict = {
   // Homepage FAQ.
   faqTitle: "Preguntas frecuentes",
   faqQ1: "¿TMirror es realmente gratis?",
-  faqA1: "Descargarla, sí. La membresía cuesta $0.99/month después de un 3-day free trial, o $0.99 una sola vez para siempre. Sin membresía, tienes 10 minutes gratis el primer día y luego 5 minutes gratis al día. El temporizador gratuito solo corre mientras estás duplicando activamente.",
+  faqA1: "Descargarla, sí. Empieza con un 3-day free trial en el plan mensual ($0.99/month después de la prueba, cancela cuando quieras), o acceso de por vida por $0.99 una sola vez. Sin membresía, tienes 10 minutes gratis el primer día y luego 5 minutes gratis al día. El temporizador gratuito solo corre mientras estás duplicando activamente.",
   faqQ2: "¿Necesito un dongle o hardware adicional?",
   faqA2: "No. TMirror duplica la pantalla por el Personal Hotspot de tu teléfono: sin app receptora, dongle ni hardware adicional. Tu Tesla se conecta al hotspot y abres https://tmirror.top en el navegador de Tesla.",
   faqQ3: "¿Puedo ver videos mientras conduzco?",
