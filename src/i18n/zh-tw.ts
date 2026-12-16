@@ -104,13 +104,13 @@ export const dict = {
   newBadge: "新",
   readGuide: "閱讀指南 →",
   // Pricing section — 免費下載；會員方案 3-day free trial 後 $0.99/month，
-  // 或 $4.99 一次買斷。
+  // 或 $0.99 一次買斷。
   pricingKicker: "價格",
-  pricingTitle: "免費下載。<br/>$0.99/month，或 $4.99 買斷。",
+  pricingTitle: "免費下載。<br/>$0.99/month，或 $0.99 買斷。",
   freePanelTitle: "你能得到什麼",
-  freePanelText: "TMirror 可在 App Store 免費下載。會員方案為 3-day free trial 後每月 $0.99/month，或 $4.99 一次買斷、永久使用。月費方案可隨時在 iPhone 的訂閱設定中取消。沒有會員也能用：第一天免費 10 minutes，之後每天免費 5 minutes。免費計時只在正在鏡像時才開始走。",
+  freePanelText: "TMirror 可在 App Store 免費下載。會員方案為 3-day free trial 後每月 $0.99/month，或 $0.99 一次買斷、永久使用。月費方案可隨時在 iPhone 的訂閱設定中取消。沒有會員也能用：第一天免費 10 minutes，之後每天免費 5 minutes。免費計時只在正在鏡像時才開始走。",
   fact1Value: "$0.99/month",
-  fact1Label: "3-day free trial 之後——或 $4.99 一次買斷、永久使用",
+  fact1Label: "3-day free trial 之後——或 $0.99 一次買斷、永久使用",
   fact2Value: "無傳輸器",
   fact2Label: "不用接收端 App、不用額外硬體——僅需 Personal Hotspot",
   fact3Value: "iOS 16.0+",
@@ -144,7 +144,7 @@ export const dict = {
   // Homepage FAQ.
   faqTitle: "常見問題",
   faqQ1: "TMirror 真的免費嗎？",
-  faqA1: "是的，下載是免費的。會員方案為 3-day free trial 後每月 $0.99/month，或 $4.99 一次買斷、永久使用。沒有會員也能用：第一天免費 10 minutes，之後每天免費 5 minutes。免費計時只在正在鏡像時才開始走。",
+  faqA1: "是的，下載是免費的。會員方案為 3-day free trial 後每月 $0.99/month，或 $0.99 一次買斷、永久使用。沒有會員也能用：第一天免費 10 minutes，之後每天免費 5 minutes。免費計時只在正在鏡像時才開始走。",
   faqQ2: "我需要傳輸器或額外硬體嗎？",
   faqA2: "不用。TMirror 透過手機的 Personal Hotspot 鏡像——不用接收端 App、不用傳輸器、不用額外硬體。Tesla 連上 Personal Hotspot 後，在 Tesla 瀏覽器中開啟 https://tmirror.top 即可。",
   faqQ3: "開車時可以看影片嗎？",
