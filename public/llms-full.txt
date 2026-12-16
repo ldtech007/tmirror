@@ -39,7 +39,7 @@
 ## Pricing
 
 - Free to download from the App Store.
-- Membership: $0.99/month after a 3-day free trial, or $4.99 once for lifetime.
+- Membership: $0.99/month after a 3-day free trial, or $0.99 once for lifetime.
 - Without membership: 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.
 - Cancel the monthly plan anytime in your iPhone's subscription settings.
 
@@ -75,7 +75,7 @@ The site is available in 9 languages: English (https://tmirror.ldtiger.com/), Ja
 
 ## Frequently asked questions
 
-- Is TMirror really free? Free to download, yes. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day.
+- Is TMirror really free? Free to download, yes. Membership is $0.99/month after a 3-day free trial, or $0.99 once for lifetime. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day.
 - Do I need a dongle or extra hardware? No. TMirror mirrors over your phone's Personal Hotspot — no receiver app, dongle, or extra hardware.
 - Can I watch videos while driving? No. Videos, movies, streaming and web browsing are for parked or charging only.
 - Can I use navigation while driving? Yes — navigation and maps can be mirrored to the Tesla browser while driving. Set everything up before you drive off, and do not touch your phone or the browser while driving.
@@ -365,7 +365,7 @@ No. TMirror needs only your iPhone, your Tesla, and the app. No dongle, no extra
 
 ### How much does it cost?
 
-Free to download. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Without membership it's 10 minutes free on day 1, then 5 minutes free a day — and the timer only runs while actively mirroring.
+Free to download. Membership is $0.99/month after a 3-day free trial, or $0.99 once for lifetime. Without membership it's 10 minutes free on day 1, then 5 minutes free a day — and the timer only runs while actively mirroring.
 
 
 ## Watch videos while charging
@@ -1015,7 +1015,7 @@ You do it on your phone — tap and scroll there, and the Tesla display mirrors 
 
 https://tmirror.ldtiger.com/guides/tmirror-vs-fluxcast/
 
-Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $4.99 lifetime against FluxCast Pro listed at $9.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
+Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $0.99 lifetime against FluxCast Pro listed at $9.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
 
 ## How they compare
 
@@ -1023,7 +1023,7 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone and iPad |
 | Latest version | 1.6 (December 1, 2026) | 1.6.2 (December 8, 2026) |
-| Price | Free download; $0.99/month after a 3-day free trial, or $4.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
+| Price | Free download; $0.99/month after a 3-day free trial, or $0.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | Not stated on the App Store page |
 | App size | 25.4 MB | 102.4 MB |
 | iOS required | iOS 16.0 or later | iOS 16.0 or later |
@@ -1068,7 +1068,7 @@ Yes. Both are free to download, so you can try FluxCast's cockpit and TMirror's 
 
 ### Which one is cheaper?
 
-On listed prices, TMirror's lifetime is $4.99 and FluxCast Pro is listed at $9.99 — but the App Store page does not spell out what FluxCast's free tier includes or what Pro covers, so compare the free versions first before judging on price alone. TMirror's monthly option is $0.99 after a 3-day free trial.
+On listed prices, TMirror's lifetime is $0.99 and FluxCast Pro is listed at $9.99 — but the App Store page does not spell out what FluxCast's free tier includes or what Pro covers, so compare the free versions first before judging on price alone. TMirror's monthly option is $0.99 after a 3-day free trial.
 
 ### Does FluxCast work on Android?
 
@@ -1094,7 +1094,7 @@ Neither app is for watching video while driving. TMirror allows navigation mirro
 
 https://tmirror.ldtiger.com/guides/tmirror-vs-tslamirror/
 
-Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot — no dongle, no extra hardware. The core difference is scope: TslaMirror is the older app (first released December 2020), on iPhone and Android, in 29 languages, with extra casting modes and lossless audio. TMirror is iPhone-only, simpler, and slightly cheaper over a lifetime ($4.99 vs $5.99). Pick TslaMirror if you use Android or want the extra modes; pick TMirror if you only have an iPhone and want the cheapest, simplest setup.
+Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot — no dongle, no extra hardware. The core difference is scope: TslaMirror is the older app (first released December 2020), on iPhone and Android, in 29 languages, with extra casting modes and lossless audio. TMirror is iPhone-only, simpler, and much cheaper over a lifetime ($0.99 vs $5.99). Pick TslaMirror if you use Android or want the extra modes; pick TMirror if you only have an iPhone and want the cheapest, simplest setup.
 
 ## How they compare
 
@@ -1104,7 +1104,7 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | First released | June 29, 2026 | December 11, 2020 |
 | Latest version | 1.6 (December 1, 2026) | 9.92 on the App Store (checked Dec 13, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
 | Monthly price | $0.99/month after a 3-day free trial | $0.99/month; one-week free trial for eligible subscribers |
-| Lifetime price | $4.99 once | $5.99 once |
+| Lifetime price | $0.99 once | $5.99 once |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | iOS: a 5-minute test session to check the connection. Android: 15 free minutes a day |
 | App languages | Not published | 29, including English and Simplified Chinese |
 | US App Store ratings | 0 ratings | 3.6 out of 5, from 30 ratings |
@@ -1163,7 +1163,7 @@ Yes. Both are free to download, and each has a free tier, so you can try the con
 
 ### Which one is cheaper?
 
-The monthly price is the same: $0.99/month. Lifetime is $4.99 for TMirror and $5.99 for TslaMirror. The free tiers differ — TMirror gives 10 minutes on day 1 then 5 minutes a day; TslaMirror gives a 5-minute iOS test session, and 15 free minutes a day on Android.
+The monthly price is the same: $0.99/month. Lifetime is $0.99 for TMirror and $5.99 for TslaMirror. The free tiers differ — TMirror gives 10 minutes on day 1 then 5 minutes a day; TslaMirror gives a 5-minute iOS test session, and 15 free minutes a day on Android.
 
 ### I have an Android phone — can I use TMirror?
 
