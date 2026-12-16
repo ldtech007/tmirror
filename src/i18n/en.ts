@@ -103,13 +103,13 @@ export const dict = {
   newBadge: "New",
   readGuide: "Read the guide →",
   // Pricing section — free to download; membership $0.99/month after
-  // a 3-day free trial, or $4.99 once for lifetime.
+  // a 3-day free trial, or $0.99 once for lifetime.
   pricingKicker: "Pricing",
-  pricingTitle: "Free to download.<br/>$0.99/month or $4.99 lifetime.",
+  pricingTitle: "Free to download.<br/>$0.99/month or $0.99 lifetime.",
   freePanelTitle: "What you get",
-  freePanelText: "TMirror is free to download from the App Store. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Cancel the monthly plan anytime in your iPhone's subscription settings. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.",
+  freePanelText: "TMirror is free to download from the App Store. Membership is $0.99/month after a 3-day free trial, or $0.99 once for lifetime. Cancel the monthly plan anytime in your iPhone's subscription settings. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.",
   fact1Value: "$0.99/month",
-  fact1Label: "after a 3-day free trial · or $4.99 once for lifetime",
+  fact1Label: "after a 3-day free trial · or $0.99 once for lifetime",
   fact2Value: "No dongle",
   fact2Label: "no receiver app, no extra hardware — Personal Hotspot only",
   fact3Value: "iOS 16.0+",
@@ -144,7 +144,7 @@ export const dict = {
   // Homepage FAQ.
   faqTitle: "Frequently asked questions",
   faqQ1: "Is TMirror really free?",
-  faqA1: "Free to download, yes. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.",
+  faqA1: "Free to download, yes. Membership is $0.99/month after a 3-day free trial, or $0.99 once for lifetime. Without membership, you get 10 minutes free on the first day, then 5 minutes free a day. Free timer only runs while actively mirroring.",
   faqQ2: "Do I need a dongle or extra hardware?",
   faqA2: "No. TMirror mirrors over your phone's Personal Hotspot — no receiver app, dongle, or extra hardware. Your Tesla connects to the hotspot, and you open https://tmirror.top in the Tesla browser.",
   faqQ3: "Can I watch videos while driving?",
