@@ -106,13 +106,13 @@ export const dict = {
   newBadge: "Nouveau",
   readGuide: "Lire le guide →",
   // Section tarifs — téléchargement gratuit ; abonnement $0.99/month
-  // après un 3-day free trial, ou $4.99 une fois, à vie.
+  // après un 3-day free trial, ou $0.99 une fois, à vie.
   pricingKicker: "Tarifs",
-  pricingTitle: "Téléchargement gratuit.<br/>$0.99/month ou $4.99 à vie.",
+  pricingTitle: "Téléchargement gratuit.<br/>$0.99/month ou $0.99 à vie.",
   freePanelTitle: "Ce que vous obtenez",
-  freePanelText: "TMirror se télécharge gratuitement sur l'App Store. L'abonnement coûte $0.99/month après un 3-day free trial, ou $4.99 en une fois, à vie. Vous pouvez résilier le forfait mensuel à tout moment dans les réglages d'abonnement de votre iPhone. Sans abonnement, vous avez 10 minutes gratuites le premier jour, puis 5 minutes gratuites par jour. Le minuteur gratuit ne tourne que pendant la duplication active.",
+  freePanelText: "TMirror se télécharge gratuitement sur l'App Store. L'abonnement coûte $0.99/month après un 3-day free trial, ou $0.99 en une fois, à vie. Vous pouvez résilier le forfait mensuel à tout moment dans les réglages d'abonnement de votre iPhone. Sans abonnement, vous avez 10 minutes gratuites le premier jour, puis 5 minutes gratuites par jour. Le minuteur gratuit ne tourne que pendant la duplication active.",
   fact1Value: "$0.99/month",
-  fact1Label: "après un 3-day free trial · ou $4.99 en une fois, à vie",
+  fact1Label: "après un 3-day free trial · ou $0.99 en une fois, à vie",
   fact2Value: "Sans dongle",
   fact2Label: "sans app réceptrice, sans matériel supplémentaire — Partage de connexion uniquement",
   fact3Value: "iOS 16.0+",
@@ -146,7 +146,7 @@ export const dict = {
   // FAQ de la page d'accueil.
   faqTitle: "Questions fréquentes",
   faqQ1: "TMirror est-il vraiment gratuit ?",
-  faqA1: "Le téléchargement est gratuit, oui. L'abonnement coûte $0.99/month après un 3-day free trial, ou $4.99 en une fois, à vie. Sans abonnement, vous avez 10 minutes gratuites le premier jour, puis 5 minutes gratuites par jour. Le minuteur gratuit ne tourne que pendant la duplication active.",
+  faqA1: "Le téléchargement est gratuit, oui. L'abonnement coûte $0.99/month après un 3-day free trial, ou $0.99 en une fois, à vie. Sans abonnement, vous avez 10 minutes gratuites le premier jour, puis 5 minutes gratuites par jour. Le minuteur gratuit ne tourne que pendant la duplication active.",
   faqQ2: "Ai-je besoin d'un dongle ou de matériel supplémentaire ?",
   faqA2: "Non. TMirror duplique l'écran via le Partage de connexion de votre téléphone — sans app réceptrice, sans dongle ni matériel supplémentaire. Votre Tesla se connecte au partage de connexion, et vous ouvrez https://tmirror.top dans le navigateur de la Tesla.",
   faqQ3: "Puis-je regarder des vidéos en conduisant ?",
