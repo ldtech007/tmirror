@@ -22,7 +22,7 @@ Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a 
 | Plataformas | iPhone e iPad | iPhone, iPad e Android |
 | Primeiro lançamento | 29 de junho de 2026 | 11 de dezembro de 2020 |
 | Versão mais recente | 1.6 (1 de dezembro de 2026) | 9.92 na App Store (verificado em 13 dez 2026); o registro de mudanças do site indica 9.90 (build 218), 24 de novembro de 2026 |
-| Preço mensal | $0.99/mês após 3 dias de teste grátis | $0.99/mês; uma semana de teste grátis para assinantes elegíveis |
+| Preço mensal | 3 dias de teste grátis, depois $0.99/mês | $0.99/mês; uma semana de teste grátis para assinantes elegíveis |
 | Preço vitalício | $0.99 uma vez | $5.99 uma vez |
 | Grátis sem pagar | 10 minutos no dia 1, depois 5 minutos por dia — o timer só anda enquanto você espelha | iOS: uma sessão de teste de 5 minutos para checar a conexão. Android: 15 minutos grátis por dia |
 | Idiomas do app | Não publicado | 29, incluindo inglês e chinês simplificado |
