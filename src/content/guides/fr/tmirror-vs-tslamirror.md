@@ -13,7 +13,7 @@ cardDek: "La même idée, des compromis différents — laquelle vous convient ?
 updated: "2026-12-13"
 ---
 
-Ni TMirror ni TslaMirror n'ajoutent CarPlay à une Tesla. Les deux reflètent l'écran de votre iPhone sur le navigateur de la Tesla via le partage de connexion du téléphone. La différence clé, c'est l'étendue : TslaMirror est l'app la plus ancienne (2020), sur iPhone et Android, en 29 langues, avec des modes de diffusion et de l'audio sans perte. TMirror est réservée à l'iPhone, plus simple et moins chère (4,99 $ contre 5,99 $). Choisissez TslaMirror si vous utilisez Android ou si vous voulez les modes supplémentaires ; choisissez TMirror si vous n'avez qu'un iPhone, pour le plus simple.
+Ni TMirror ni TslaMirror n'ajoutent CarPlay à une Tesla. Les deux reflètent l'écran de votre iPhone sur le navigateur de la Tesla via le partage de connexion du téléphone. La différence clé, c'est l'étendue : TslaMirror est l'app la plus ancienne (2020), sur iPhone et Android, en 29 langues, avec des modes de diffusion et de l'audio sans perte. TMirror est réservée à l'iPhone, plus simple et moins chère (0,99 $ contre 5,99 $). Choisissez TslaMirror si vous utilisez Android ou si vous voulez les modes supplémentaires ; choisissez TMirror si vous n'avez qu'un iPhone, pour le plus simple.
 
 ## Comparaison
 
@@ -22,8 +22,8 @@ Ni TMirror ni TslaMirror n'ajoutent CarPlay à une Tesla. Les deux reflètent l'
 | Plateformes | iPhone et iPad | iPhone, iPad et Android |
 | Première sortie | 29 juin 2026 | 11 décembre 2020 |
 | Dernière version | 1.6 (1er décembre 2026) | 9.92 sur l'App Store (vérifié le 13 déc. 2026) ; le journal des modifications du site indique 9.90 (build 218), 24 novembre 2026 |
-| Prix mensuel | 0,99 $/mois après 3 jours d'essai gratuit | 0,99 $/mois ; une semaine d'essai gratuit pour les abonnés éligibles |
-| Prix à vie | 4,99 $ en une fois | 5,99 $ en une fois |
+| Prix mensuel | 3 jours d'essai gratuit, puis 0,99 $/mois | 0,99 $/mois ; une semaine d'essai gratuit pour les abonnés éligibles |
+| Prix à vie | 0,99 $ en une fois | 5,99 $ en une fois |
 | Gratuit sans payer | 10 minutes le jour 1, puis 5 minutes par jour — le minuteur ne tourne que pendant le miroir actif | iOS : une session d'essai de 5 minutes pour vérifier la connexion. Android : 15 minutes gratuites par jour |
 | Langues de l'app | Non publié | 29, dont l'anglais et le chinois simplifié |
 | Notes sur l'App Store américain | 0 note | 3,6 sur 5, sur 30 notes |
@@ -85,7 +85,7 @@ Oui. Les deux se téléchargent gratuitement et ont chacune une offre gratuite, 
 
 ### Laquelle est la moins chère ?
 
-Le prix mensuel est le même : 0,99 $/mois. À vie, TMirror coûte 4,99 $ et TslaMirror 5,99 $. Les offres gratuites diffèrent — TMirror donne 10 minutes le jour 1 puis 5 minutes par jour ; TslaMirror donne une session d'essai de 5 minutes sur iOS et 15 minutes gratuites par jour sur Android.
+Le prix mensuel est le même : 0,99 $/mois. À vie, TMirror coûte 0,99 $ et TslaMirror 5,99 $. Les offres gratuites diffèrent — TMirror donne 10 minutes le jour 1 puis 5 minutes par jour ; TslaMirror donne une session d'essai de 5 minutes sur iOS et 15 minutes gratuites par jour sur Android.
 
 ### J'ai un téléphone Android — puis-je utiliser TMirror ?
 
