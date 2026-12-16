@@ -103,13 +103,13 @@ export const dict = {
   newBadge: "New",
   readGuide: "ガイドを読む →",
   // Pricing section — free to download; membership $0.99/month after
-  // a 3-day free trial, or $4.99 once for lifetime.
+  // a 3-day free trial, or $0.99 once for lifetime.
   pricingKicker: "料金",
-  pricingTitle: "無料ダウンロード。<br/>$0.99/month、または $4.99 買い切り。",
+  pricingTitle: "無料ダウンロード。<br/>$0.99/month、または $0.99 買い切り。",
   freePanelTitle: "できること",
-  freePanelText: "TMirror は App Store から無料でダウンロードできます。メンバーシップは 3-day free trial の後 $0.99/month、または $4.99 の買い切りです。月額プランはいつでも iPhone のサブスクリプション設定から解約できます。メンバーシップなしでも、初日は 10 minutes、以降は 1 日 5 minutes まで無料で使えます。無料タイマーは実際にミラーリングしている間だけ進みます。",
+  freePanelText: "TMirror は App Store から無料でダウンロードできます。メンバーシップは 3-day free trial の後 $0.99/month、または $0.99 の買い切りです。月額プランはいつでも iPhone のサブスクリプション設定から解約できます。メンバーシップなしでも、初日は 10 minutes、以降は 1 日 5 minutes まで無料で使えます。無料タイマーは実際にミラーリングしている間だけ進みます。",
   fact1Value: "$0.99/month",
-  fact1Label: "3-day free trial の後 — または $4.99 の買い切りでずっと使える",
+  fact1Label: "3-day free trial の後 — または $0.99 の買い切りでずっと使える",
   fact2Value: "ドングル不要",
   fact2Label: "受信アプリも追加のハードウェアもなし — Personal Hotspot のみ",
   fact3Value: "iOS 16.0+",
@@ -143,7 +143,7 @@ export const dict = {
   // Homepage FAQ.
   faqTitle: "よくある質問",
   faqQ1: "TMirror は本当に無料ですか？",
-  faqA1: "はい、ダウンロードは無料です。メンバーシップは 3-day free trial の後 $0.99/month、または $4.99 の買い切りです。メンバーシップなしでも、初日は 10 minutes、以降は 1 日 5 minutes まで無料で使えます。無料タイマーは実際にミラーリングしている間だけ進みます。",
+  faqA1: "はい、ダウンロードは無料です。メンバーシップは 3-day free trial の後 $0.99/month、または $0.99 の買い切りです。メンバーシップなしでも、初日は 10 minutes、以降は 1 日 5 minutes まで無料で使えます。無料タイマーは実際にミラーリングしている間だけ進みます。",
   faqQ2: "ドングルや追加のハードウェアは必要ですか？",
   faqA2: "いいえ。TMirror はスマートフォンの Personal Hotspot 経由でミラーリングします。受信アプリもドングルも追加のハードウェアも不要です。Tesla をホットスポットに接続し、Tesla ブラウザで https://tmirror.top を開くだけです。",
   faqQ3: "運転中に動画を見ることはできますか？",
