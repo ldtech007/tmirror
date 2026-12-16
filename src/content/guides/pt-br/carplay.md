@@ -61,4 +61,4 @@ Não. O TMirror só precisa do seu iPhone, do seu Tesla e do app. Sem dongle, se
 
 ### Quanto custa?
 
-Baixar é grátis. A assinatura custa $0.99/month depois de um 3-day free trial, ou $0.99 uma única vez, para sempre. Sem assinatura, você tem 10 minutes grátis no primeiro dia e depois 5 minutes grátis por dia. O temporizador gratuito só roda durante o espelhamento ativo.
+Baixar é grátis. Comece com um 3-day free trial no plano mensal ($0.99/month depois do teste, cancele quando quiser), ou $0.99 uma única vez, para sempre. Sem assinatura, você tem 10 minutes grátis no primeiro dia e depois 5 minutes grátis por dia. O temporizador gratuito só roda durante o espelhamento ativo.
