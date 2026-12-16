@@ -21,7 +21,7 @@ Nem o TMirror nem o FluxCast adicionam CarPlay a um Tesla. Os dois espelham a te
 | --- | --- | --- |
 | Plataformas | iPhone e iPad | iPhone e iPad |
 | Versão mais recente | 1.6 (1 de dezembro de 2026) | 1.6.2 (8 de dezembro de 2026) |
-| Preço | Download grátis; $0.99/mês após 3 dias de teste grátis, ou $0.99 uma vez vitalício | Download grátis, com compras no app; FluxCast Pro listado a $9.99 |
+| Preço | Download grátis; 3 dias de teste grátis, depois $0.99/mês — ou $0.99 uma vez vitalício | Download grátis, com compras no app; FluxCast Pro listado a $9.99 |
 | Grátis sem pagar | 10 minutos no dia 1, depois 5 minutos por dia — o timer só anda enquanto você espelha | Não informado na página da App Store |
 | Tamanho do app | 25.4 MB | 102.4 MB |
 | iOS necessário | iOS 16.0 ou posterior | iOS 16.0 ou posterior |
@@ -66,7 +66,7 @@ Sim. Os dois são grátis para baixar, então dá para testar o cockpit do FluxC
 
 ### Qual é mais barato?
 
-Nos preços listados, o vitalício do TMirror custa $0.99 e o FluxCast Pro está listado a $9.99 — mas a página da App Store não detalha o que o plano grátis do FluxCast inclui nem o que o Pro cobre, então compare primeiro as versões grátis antes de decidir só pelo preço. A opção mensal do TMirror é $0.99 após 3 dias de teste grátis.
+Nos preços listados, o vitalício do TMirror custa $0.99 e o FluxCast Pro está listado a $9.99 — mas a página da App Store não detalha o que o plano grátis do FluxCast inclui nem o que o Pro cobre, então compare primeiro as versões grátis antes de decidir só pelo preço. Você também pode começar com 3 dias de teste grátis no plano mensal ($0.99/mês depois do teste).
 
 ### O FluxCast funciona no Android?
 
