@@ -13,7 +13,7 @@ cardDek: "FluxCast 有座艙與車輛即時數據——TMirror 主打簡單。�
 updated: "2026-12-13"
 ---
 
-TMirror 和 FluxCast 都不會給 Tesla 加上 CarPlay。兩者都是透過手機個人熱點，把 iPhone 畫面鏡像到 Tesla 內建瀏覽器。核心差別是附加功能：FluxCast 多了帶儀表板的駕駛座艙，以及顯示電池、胎壓等車輛即時數據的儀表板，並標示延遲低於 300ms。TMirror 是更簡單便宜的選擇——買斷 $4.99，對比 FluxCast Pro 標價 $9.99——適合主要想在大螢幕上看地圖和影片的人。想要儀表板與車輛即時數據的人選 FluxCast；想要最簡單最便宜的鏡像方式的人選 TMirror。
+TMirror 和 FluxCast 都不會給 Tesla 加上 CarPlay。兩者都是透過手機個人熱點，把 iPhone 畫面鏡像到 Tesla 內建瀏覽器。核心差別是附加功能：FluxCast 多了帶儀表板的駕駛座艙，以及顯示電池、胎壓等車輛即時數據的儀表板，並標示延遲低於 300ms。TMirror 是更簡單便宜的選擇——買斷 $0.99，對比 FluxCast Pro 標價 $9.99——適合主要想在大螢幕上看地圖和影片的人。想要儀表板與車輛即時數據的人選 FluxCast；想要最簡單最便宜的鏡像方式的人選 TMirror。
 
 ## 比較表
 
@@ -21,7 +21,7 @@ TMirror 和 FluxCast 都不會給 Tesla 加上 CarPlay。兩者都是透過手�
 | --- | --- | --- |
 | 平台 | iPhone 與 iPad | iPhone 與 iPad |
 | 最新版本 | 1.6（2026 年 12 月 1 日） | 1.6.2（2026 年 12 月 8 日） |
-| 價格 | 免費下載。3 天免費試用後 $0.99/月，或買斷 $4.99 | 免費下載，含 App 內購買。FluxCast Pro 標價 $9.99 |
+| 價格 | 免費下載。3 天免費試用後 $0.99/月，或買斷 $0.99 | 免費下載，含 App 內購買。FluxCast Pro 標價 $9.99 |
 | 免費額度 | 首日 10 分鐘，之後每天 5 分鐘——計時只在真正鏡像時走 | App Store 頁面未註明 |
 | App 大小 | 25.4 MB | 102.4 MB |
 | 需要 iOS | iOS 16.0 或以上 | iOS 16.0 或以上 |
@@ -66,7 +66,7 @@ FluxCast 事實於 2026 年 12 月 13 日在 [App Store](https://apps.apple.com/
 
 ### 哪個比較便宜？
 
-按標價來看，TMirror 買斷 $4.99、FluxCast Pro 標價 $9.99——但 App Store 頁面沒有寫 FluxCast 的免費額度或 Pro 的內容，所以在只看價格下判斷之前，先比較免費版。TMirror 月費是 3 天免費試用後 $0.99。
+按標價來看，TMirror 買斷 $0.99、FluxCast Pro 標價 $9.99——但 App Store 頁面沒有寫 FluxCast 的免費額度或 Pro 的內容，所以在只看價格下判斷之前，先比較免費版。TMirror 月費是 3 天免費試用後 $0.99。
 
 ### FluxCast 可以在 Android 上用嗎？
 
