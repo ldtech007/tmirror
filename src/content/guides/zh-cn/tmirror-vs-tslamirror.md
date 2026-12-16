@@ -13,7 +13,7 @@ cardDek: "同样的想法，不同的取舍——哪个适合你？"
 updated: "2026-12-13"
 ---
 
-TMirror 和 TslaMirror 都不会给特斯拉加上 CarPlay。两者都是通过手机个人热点，把 iPhone 画面镜像到特斯拉内置浏览器——不需要 dongle、不需要额外硬件。核心差别是覆盖范围：TslaMirror 是老牌 App（2020 年 12 月起），支持 iPhone 与 Android、29 种语言，还有额外的投屏模式与无损音频。TMirror 只支持 iPhone、更简单，买断也便宜一点（$4.99 对 $5.99）。用 Android 或想要额外模式的人选 TslaMirror；只有 iPhone、想要最便宜最简单的人选 TMirror。
+TMirror 和 TslaMirror 都不会给特斯拉加上 CarPlay。两者都是通过手机个人热点，把 iPhone 画面镜像到特斯拉内置浏览器——不需要 dongle、不需要额外硬件。核心差别是覆盖范围：TslaMirror 是老牌 App（2020 年 12 月起），支持 iPhone 与 Android、29 种语言，还有额外的投屏模式与无损音频。TMirror 只支持 iPhone、更简单，买断也便宜一点（$0.99 对 $5.99）。用 Android 或想要额外模式的人选 TslaMirror；只有 iPhone、想要最便宜最简单的人选 TMirror。
 
 ## 对比表
 
@@ -23,7 +23,7 @@ TMirror 和 TslaMirror 都不会给特斯拉加上 CarPlay。两者都是通过�
 | 首次上架 | 2026 年 6 月 29 日 | 2020 年 12 月 11 日 |
 | 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上为 9.92（2026 年 12 月 13 日核对）。官网更新日志列出 9.90（build 218），2026 年 11 月 24 日 |
 | 月费 | 3 天免费试用后 $0.99/月 | $0.99/月。符合资格者有一周免费试用 |
-| 买断 | $4.99 一次 | $5.99 一次 |
+| 买断 | $0.99 一次 | $5.99 一次 |
 | 免费额度 | 首日 10 分钟，之后每天 5 分钟——计时只在真正投屏时走 | iOS：5 分钟测试连接。Android：每天 15 分钟免费 |
 | App 语言数 | 未公开 | 29 种（含英文与简体中文） |
 | 美区 App Store 评分 | 0 条评分 | 5 分满分 3.6，30 条评分 |
@@ -85,7 +85,7 @@ TslaMirror 在美国 App Store 有 30 条评分、3.6 星，抱怨集中在同�
 
 ### 哪个比较便宜？
 
-月费一样，都是 $0.99/月。买断是 TMirror $4.99、TslaMirror $5.99。免费额度不同——TMirror 首日 10 分钟、之后每天 5 分钟；TslaMirror 是 iOS 5 分钟测试、Android 每天 15 分钟免费。
+月费一样，都是 $0.99/月。买断是 TMirror $0.99、TslaMirror $5.99。免费额度不同——TMirror 首日 10 分钟、之后每天 5 分钟；TslaMirror 是 iOS 5 分钟测试、Android 每天 15 分钟免费。
 
 ### 我用 Android 手机，可以用 TMirror 吗？
 
