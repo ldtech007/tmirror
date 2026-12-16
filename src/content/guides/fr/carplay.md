@@ -61,4 +61,4 @@ Non. TMirror n'a besoin que de votre iPhone, de votre Tesla et de l'app. Pas de 
 
 ### Combien ça coûte ?
 
-Le téléchargement est gratuit. L'abonnement coûte $0.99/month après un 3-day free trial, ou $4.99 en une fois, à vie. Sans abonnement, vous avez 10 minutes gratuites le premier jour, puis 5 minutes gratuites par jour. Le minuteur gratuit ne tourne que pendant la duplication active.
+Le téléchargement est gratuit. L'abonnement coûte $0.99/month après un 3-day free trial, ou $0.99 en une fois, à vie. Sans abonnement, vous avez 10 minutes gratuites le premier jour, puis 5 minutes gratuites par jour. Le minuteur gratuit ne tourne que pendant la duplication active.
