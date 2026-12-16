@@ -8,7 +8,7 @@ https://github.com/ldtech007/tmirror.git.
 Verified facts baked into the site (from the Apple iTunes lookup for
 id 6764506782, checked 2026-12-02, and the App Store description):
 icon is the real App Store icon (`public/app-icon.png`); free to download;
-membership $0.99/month after a 3-day free trial or $0.99 once for lifetime;
+3-day free trial on the monthly plan ($0.99/month after, cancel anytime) or $0.99 once for lifetime;
 10 minutes free on day 1 then 5 minutes free a day without membership;
 v1.6 (released 2026-12-01, first released 2026-06-29);
 iOS 16.0+, 25.4 MB, Entertainment + Utilities, 4+, 0 ratings; US App Store
