@@ -13,7 +13,7 @@ cardDek: "A mesma ideia, com vantagens diferentes — qual combina com você?"
 updated: "2026-12-13"
 ---
 
-Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a tela do seu iPhone no navegador embutido do Tesla usando o hotspot do telefone. A diferença central é o alcance: o TslaMirror é o app mais antigo (2020), está no iPhone e no Android, em 29 idiomas, com extras e áudio sem perdas. O TMirror é só para iPhone, mais simples e barato ($4.99 contra $5.99). Escolha o TslaMirror se usa Android ou quer os modos extras; escolha o TMirror se só tem iPhone e quer o mais barato.
+Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a tela do seu iPhone no navegador embutido do Tesla usando o hotspot do telefone. A diferença central é o alcance: o TslaMirror é o app mais antigo (2020), está no iPhone e no Android, em 29 idiomas, com extras e áudio sem perdas. O TMirror é só para iPhone, mais simples e barato ($0.99 contra $5.99). Escolha o TslaMirror se usa Android ou quer os modos extras; escolha o TMirror se só tem iPhone e quer o mais barato.
 
 ## Comparação
 
@@ -23,7 +23,7 @@ Nem o TMirror nem o TslaMirror adicionam CarPlay a um Tesla. Os dois espelham a 
 | Primeiro lançamento | 29 de junho de 2026 | 11 de dezembro de 2020 |
 | Versão mais recente | 1.6 (1 de dezembro de 2026) | 9.92 na App Store (verificado em 13 dez 2026); o registro de mudanças do site indica 9.90 (build 218), 24 de novembro de 2026 |
 | Preço mensal | $0.99/mês após 3 dias de teste grátis | $0.99/mês; uma semana de teste grátis para assinantes elegíveis |
-| Preço vitalício | $4.99 uma vez | $5.99 uma vez |
+| Preço vitalício | $0.99 uma vez | $5.99 uma vez |
 | Grátis sem pagar | 10 minutos no dia 1, depois 5 minutos por dia — o timer só anda enquanto você espelha | iOS: uma sessão de teste de 5 minutos para checar a conexão. Android: 15 minutos grátis por dia |
 | Idiomas do app | Não publicado | 29, incluindo inglês e chinês simplificado |
 | Avaliações na App Store dos EUA | 0 avaliações | 3.6 de 5, com 30 avaliações |
@@ -85,7 +85,7 @@ Sim. Os dois são grátis para baixar e cada um tem um plano gratuito, então d�
 
 ### Qual é mais barato?
 
-O preço mensal é o mesmo: $0.99/mês. Vitalício, o TMirror custa $4.99 e o TslaMirror $5.99. Os planos grátis diferem — o TMirror dá 10 minutos no dia 1 e depois 5 minutos por dia; o TslaMirror dá uma sessão de teste de 5 minutos no iOS e 15 minutos grátis por dia no Android.
+O preço mensal é o mesmo: $0.99/mês. Vitalício, o TMirror custa $0.99 e o TslaMirror $5.99. Os planos grátis diferem — o TMirror dá 10 minutos no dia 1 e depois 5 minutos por dia; o TslaMirror dá uma sessão de teste de 5 minutos no iOS e 15 minutos grátis por dia no Android.
 
 ### Tenho um telefone Android — posso usar o TMirror?
 
