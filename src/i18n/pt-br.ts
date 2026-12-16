@@ -105,11 +105,11 @@ export const dict = {
   // Seção de preços — download grátis; assinatura $0.99/month após
   // um 3-day free trial, ou $0.99 uma única vez, para sempre.
   pricingKicker: "Preços",
-  pricingTitle: "Download grátis.<br/>$0.99/month ou $0.99 para sempre.",
+  pricingTitle: "Download grátis.<br/>3 dias de teste grátis, ou $0.99 para sempre.",
   freePanelTitle: "O que você ganha",
-  freePanelText: "O TMirror é gratuito para baixar na App Store. A assinatura custa $0.99/month depois de um 3-day free trial, ou $0.99 uma única vez, para sempre. Você pode cancelar o plano mensal quando quiser nas configurações de assinatura do iPhone. Sem assinatura, você tem 10 minutes grátis no primeiro dia e depois 5 minutes grátis por dia. O temporizador gratuito só roda durante o espelhamento ativo.",
-  fact1Value: "$0.99/month",
-  fact1Label: "depois de um 3-day free trial · ou $0.99 uma única vez, para sempre",
+  freePanelText: "O TMirror é gratuito para baixar na App Store. Comece com um 3-day free trial no plano mensal ($0.99/month depois do teste; cancele quando quiser nas configurações de assinatura do iPhone), ou sem assinatura: $0.99 uma única vez, para sempre. Sem assinatura, você tem 10 minutes grátis no primeiro dia e depois 5 minutes grátis por dia. O temporizador gratuito só roda durante o espelhamento ativo.",
+  fact1Value: "$0.99 uma vez",
+  fact1Label: "para sempre · ou comece com 3 dias de teste grátis",
   fact2Value: "Sem dongle",
   fact2Label: "sem app receptor, sem hardware extra — só Personal Hotspot",
   fact3Value: "iOS 16.0+",
@@ -143,7 +143,7 @@ export const dict = {
   // FAQ da página inicial.
   faqTitle: "Perguntas frequentes",
   faqQ1: "O TMirror é mesmo grátis?",
-  faqA1: "Baixar, sim. A assinatura custa $0.99/month depois de um 3-day free trial, ou $0.99 uma única vez, para sempre. Sem assinatura, você tem 10 minutes grátis no primeiro dia e depois 5 minutes grátis por dia. O temporizador gratuito só roda durante o espelhamento ativo.",
+  faqA1: "Baixar, sim. Comece com um 3-day free trial no plano mensal ($0.99/month depois do teste, cancele quando quiser), ou $0.99 uma única vez, para sempre. Sem assinatura, você tem 10 minutes grátis no primeiro dia e depois 5 minutes grátis por dia. O temporizador gratuito só roda durante o espelhamento ativo.",
   faqQ2: "Preciso de dongle ou hardware extra?",
   faqA2: "Não. O TMirror espelha pelo Personal Hotspot do seu celular — sem app receptor, dongle ou hardware extra. O Tesla se conecta ao hotspot, e você abre https://tmirror.top no navegador do Tesla.",
   faqQ3: "Posso assistir a vídeos enquanto dirijo?",
