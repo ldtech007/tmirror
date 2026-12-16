@@ -13,7 +13,7 @@ cardDek: "FluxCast brings a cockpit and live car data — TMirror keeps it simpl
 updated: "2026-12-13"
 ---
 
-Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $4.99 lifetime against FluxCast Pro listed at $9.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
+Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $0.99 lifetime against FluxCast Pro listed at $9.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
 
 ## How they compare
 
@@ -21,7 +21,7 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone and iPad |
 | Latest version | 1.6 (December 1, 2026) | 1.6.2 (December 8, 2026) |
-| Price | Free download; $0.99/month after a 3-day free trial, or $4.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
+| Price | Free download; $0.99/month after a 3-day free trial, or $0.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | Not stated on the App Store page |
 | App size | 25.4 MB | 102.4 MB |
 | iOS required | iOS 16.0 or later | iOS 16.0 or later |
@@ -66,7 +66,7 @@ Yes. Both are free to download, so you can try FluxCast's cockpit and TMirror's 
 
 ### Which one is cheaper?
 
-On listed prices, TMirror's lifetime is $4.99 and FluxCast Pro is listed at $9.99 — but the App Store page does not spell out what FluxCast's free tier includes or what Pro covers, so compare the free versions first before judging on price alone. TMirror's monthly option is $0.99 after a 3-day free trial.
+On listed prices, TMirror's lifetime is $0.99 and FluxCast Pro is listed at $9.99 — but the App Store page does not spell out what FluxCast's free tier includes or what Pro covers, so compare the free versions first before judging on price alone. TMirror's monthly option is $0.99 after a 3-day free trial.
 
 ### Does FluxCast work on Android?
 
