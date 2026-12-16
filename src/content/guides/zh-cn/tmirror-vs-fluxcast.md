@@ -21,7 +21,7 @@ TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手
 | --- | --- | --- |
 | 平台 | iPhone 与 iPad | iPhone 与 iPad |
 | 最新版本 | 1.6（2026 年 12 月 1 日） | 1.6.2（2026 年 12 月 8 日） |
-| 价格 | 免费下载。3 天免费试用后 $0.99/月，或买断 $0.99 | 免费下载，含 App 内购买。FluxCast Pro 标价 $9.99 |
+| 价格 | 免费下载。先免费试用 3 天，之后 $0.99/月——或买断 $0.99 | 免费下载，含 App 内购买。FluxCast Pro 标价 $9.99 |
 | 免费额度 | 首日 10 分钟，之后每天 5 分钟——计时只在真正投屏时走 | App Store 页面未注明 |
 | App 大小 | 25.4 MB | 102.4 MB |
 | 需要 iOS | iOS 16.0 或以上 | iOS 16.0 或以上 |
@@ -66,7 +66,7 @@ FluxCast 事实于 2026 年 12 月 13 日在 [App Store](https://apps.apple.com/
 
 ### 哪个比较便宜？
 
-按标价来看，TMirror 买断 $0.99、FluxCast Pro 标价 $9.99——但 App Store 页面没有写 FluxCast 的免费额度或 Pro 的内容，所以在只看价格下判断之前，先比较免费版。TMirror 月费是 3 天免费试用后 $0.99。
+按标价来看，TMirror 买断 $0.99、FluxCast Pro 标价 $9.99——但 App Store 页面没有写 FluxCast 的免费额度或 Pro 的内容，所以在只看价格下判断之前，先比较免费版。也可以先用月费方案免费试用 3 天（之后 $0.99/月）。
 
 ### FluxCast 可以在 Android 上用吗？
 
