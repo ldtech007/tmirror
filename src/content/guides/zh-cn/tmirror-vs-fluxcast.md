@@ -13,7 +13,7 @@ cardDek: "FluxCast 有座舱与车辆实时数据——TMirror 主打简单。�
 updated: "2026-12-13"
 ---
 
-TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手机个人热点，把 iPhone 画面镜像到特斯拉内置浏览器。核心差别是附加功能：FluxCast 多了带仪表盘的驾驶座舱，以及显示电池、胎压等车辆实时数据的面板，并标示延迟低于 300ms。TMirror 是更简单便宜的选择——买断 $4.99，对比 FluxCast Pro 标价 $9.99——适合主要想在大屏上看地图和视频的人。想要仪表盘与车辆实时数据的人选 FluxCast；想要最简单最便宜的投屏方式的人选 TMirror。
+TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手机个人热点，把 iPhone 画面镜像到特斯拉内置浏览器。核心差别是附加功能：FluxCast 多了带仪表盘的驾驶座舱，以及显示电池、胎压等车辆实时数据的面板，并标示延迟低于 300ms。TMirror 是更简单便宜的选择——买断 $0.99，对比 FluxCast Pro 标价 $9.99——适合主要想在大屏上看地图和视频的人。想要仪表盘与车辆实时数据的人选 FluxCast；想要最简单最便宜的投屏方式的人选 TMirror。
 
 ## 对比表
 
@@ -21,7 +21,7 @@ TMirror 和 FluxCast 都不会给特斯拉加上 CarPlay。两者都是通过手
 | --- | --- | --- |
 | 平台 | iPhone 与 iPad | iPhone 与 iPad |
 | 最新版本 | 1.6（2026 年 12 月 1 日） | 1.6.2（2026 年 12 月 8 日） |
-| 价格 | 免费下载。3 天免费试用后 $0.99/月，或买断 $4.99 | 免费下载，含 App 内购买。FluxCast Pro 标价 $9.99 |
+| 价格 | 免费下载。3 天免费试用后 $0.99/月，或买断 $0.99 | 免费下载，含 App 内购买。FluxCast Pro 标价 $9.99 |
 | 免费额度 | 首日 10 分钟，之后每天 5 分钟——计时只在真正投屏时走 | App Store 页面未注明 |
 | App 大小 | 25.4 MB | 102.4 MB |
 | 需要 iOS | iOS 16.0 或以上 | iOS 16.0 或以上 |
@@ -66,7 +66,7 @@ FluxCast 事实于 2026 年 12 月 13 日在 [App Store](https://apps.apple.com/
 
 ### 哪个比较便宜？
 
-按标价来看，TMirror 买断 $4.99、FluxCast Pro 标价 $9.99——但 App Store 页面没有写 FluxCast 的免费额度或 Pro 的内容，所以在只看价格下判断之前，先比较免费版。TMirror 月费是 3 天免费试用后 $0.99。
+按标价来看，TMirror 买断 $0.99、FluxCast Pro 标价 $9.99——但 App Store 页面没有写 FluxCast 的免费额度或 Pro 的内容，所以在只看价格下判断之前，先比较免费版。TMirror 月费是 3 天免费试用后 $0.99。
 
 ### FluxCast 可以在 Android 上用吗？
 
