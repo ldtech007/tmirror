@@ -106,13 +106,13 @@ export const dict = {
   newBadge: "신규",
   readGuide: "가이드 읽기 →",
   // 요금 섹션 — 무료 다운로드; 멤버십은 3-day free trial 후 $0.99/month,
-  // 또는 $4.99 평생 이용.
+  // 또는 $0.99 평생 이용.
   pricingKicker: "요금",
-  pricingTitle: "무료 다운로드.<br/>$0.99/month 또는 $4.99 평생 이용.",
+  pricingTitle: "무료 다운로드.<br/>$0.99/month 또는 $0.99 평생 이용.",
   freePanelTitle: "제공 내용",
-  freePanelText: "TMirror는 App Store에서 무료로 다운로드할 수 있습니다. 멤버십은 3-day free trial 후 $0.99/month, 또는 $4.99 한 번 결제로 평생 이용입니다. 월간 요금제는 iPhone 구독 설정에서 언제든 해지할 수 있습니다. 멤버십이 없어도 첫날 10 minutes, 이후 매일 5 minutes 무료로 이용할 수 있습니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다.",
+  freePanelText: "TMirror는 App Store에서 무료로 다운로드할 수 있습니다. 멤버십은 3-day free trial 후 $0.99/month, 또는 $0.99 한 번 결제로 평생 이용입니다. 월간 요금제는 iPhone 구독 설정에서 언제든 해지할 수 있습니다. 멤버십이 없어도 첫날 10 minutes, 이후 매일 5 minutes 무료로 이용할 수 있습니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다.",
   fact1Value: "$0.99/month",
-  fact1Label: "3-day free trial 후 — 또는 $4.99 한 번 결제로 평생 이용",
+  fact1Label: "3-day free trial 후 — 또는 $0.99 한 번 결제로 평생 이용",
   fact2Value: "동글 없음",
   fact2Label: "수신 앱 없음, 별도 하드웨어 없음 — Personal Hotspot만 사용",
   fact3Value: "iOS 16.0+",
@@ -146,7 +146,7 @@ export const dict = {
   // 홈페이지 FAQ.
   faqTitle: "자주 묻는 질문",
   faqQ1: "TMirror는 정말 무료인가요?",
-  faqA1: "네, 다운로드는 무료입니다. 멤버십은 3-day free trial 후 $0.99/month, 또는 $4.99 한 번 결제로 평생 이용입니다. 멤버십이 없어도 첫날 10 minutes, 이후 매일 5 minutes 무료로 이용할 수 있습니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다.",
+  faqA1: "네, 다운로드는 무료입니다. 멤버십은 3-day free trial 후 $0.99/month, 또는 $0.99 한 번 결제로 평생 이용입니다. 멤버십이 없어도 첫날 10 minutes, 이후 매일 5 minutes 무료로 이용할 수 있습니다. 무료 타이머는 실제로 미러링하는 동안에만 흘러갑니다.",
   faqQ2: "동글이나 별도 하드웨어가 필요한가요?",
   faqA2: "아니요. TMirror는 휴대폰의 Personal Hotspot으로 미러링합니다 — 수신 앱, 동글, 별도 하드웨어가 필요 없습니다. Tesla를 핫스팟에 연결하고 Tesla 브라우저에서 https://tmirror.top을 열면 됩니다.",
   faqQ3: "운전 중에 영상을 볼 수 있나요?",
