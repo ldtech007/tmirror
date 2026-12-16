@@ -61,4 +61,4 @@ No. TMirror solo necesita tu iPhone, tu Tesla y la app. Sin dongle, sin hardware
 
 ### ¿Cuánto cuesta?
 
-Descargarla es gratis. La membresía cuesta $0.99/month después de un 3-day free trial, o $4.99 una sola vez para siempre. Sin membresía, tienes 10 minutes gratis el primer día y luego 5 minutes gratis al día. El temporizador gratuito solo corre mientras estás duplicando activamente.
+Descargarla es gratis. La membresía cuesta $0.99/month después de un 3-day free trial, o $0.99 una sola vez para siempre. Sin membresía, tienes 10 minutes gratis el primer día y luego 5 minutes gratis al día. El temporizador gratuito solo corre mientras estás duplicando activamente.
