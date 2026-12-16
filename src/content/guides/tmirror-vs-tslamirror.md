@@ -13,7 +13,7 @@ cardDek: "Same idea, different trade-offs — which Tesla mirror app fits you?"
 updated: "2026-12-13"
 ---
 
-Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot — no dongle, no extra hardware. The core difference is scope: TslaMirror is the older app (first released December 2020), on iPhone and Android, in 29 languages, with extra casting modes and lossless audio. TMirror is iPhone-only, simpler, and slightly cheaper over a lifetime ($4.99 vs $5.99). Pick TslaMirror if you use Android or want the extra modes; pick TMirror if you only have an iPhone and want the cheapest, simplest setup.
+Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot — no dongle, no extra hardware. The core difference is scope: TslaMirror is the older app (first released December 2020), on iPhone and Android, in 29 languages, with extra casting modes and lossless audio. TMirror is iPhone-only, simpler, and much cheaper over a lifetime ($0.99 vs $5.99). Pick TslaMirror if you use Android or want the extra modes; pick TMirror if you only have an iPhone and want the cheapest, simplest setup.
 
 ## How they compare
 
@@ -23,7 +23,7 @@ Neither TMirror nor TslaMirror adds CarPlay to a Tesla. Both mirror your iPhone 
 | First released | June 29, 2026 | December 11, 2020 |
 | Latest version | 1.6 (December 1, 2026) | 9.92 on the App Store (checked Dec 13, 2026); homepage changelog lists 9.90 (build 218), November 24, 2026 |
 | Monthly price | $0.99/month after a 3-day free trial | $0.99/month; one-week free trial for eligible subscribers |
-| Lifetime price | $4.99 once | $5.99 once |
+| Lifetime price | $0.99 once | $5.99 once |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | iOS: a 5-minute test session to check the connection. Android: 15 free minutes a day |
 | App languages | Not published | 29, including English and Simplified Chinese |
 | US App Store ratings | 0 ratings | 3.6 out of 5, from 30 ratings |
@@ -82,7 +82,7 @@ Yes. Both are free to download, and each has a free tier, so you can try the con
 
 ### Which one is cheaper?
 
-The monthly price is the same: $0.99/month. Lifetime is $4.99 for TMirror and $5.99 for TslaMirror. The free tiers differ — TMirror gives 10 minutes on day 1 then 5 minutes a day; TslaMirror gives a 5-minute iOS test session, and 15 free minutes a day on Android.
+The monthly price is the same: $0.99/month. Lifetime is $0.99 for TMirror and $5.99 for TslaMirror. The free tiers differ — TMirror gives 10 minutes on day 1 then 5 minutes a day; TslaMirror gives a 5-minute iOS test session, and 15 free minutes a day on Android.
 
 ### I have an Android phone — can I use TMirror?
 
