@@ -105,11 +105,11 @@ export const dict = {
   // Pricing section — free to download; membership $0.99/month after
   // a 3-day free trial, or $0.99 once for lifetime.
   pricingKicker: "Preise",
-  pricingTitle: "Kostenloser Download.<br/>$0.99/month oder $0.99 einmalig.",
+  pricingTitle: "Kostenloser Download.<br/>3 Tage gratis testen, oder $0.99 einmalig.",
   freePanelTitle: "Was du bekommst",
-  freePanelText: "TMirror lässt sich kostenlos aus dem App Store laden. Die Mitgliedschaft kostet $0.99/month nach einem 3-day free trial, oder $0.99 einmalig für immer. Den Monatsplan kannst du jederzeit in den Abo-Einstellungen deines iPhones kündigen. Ohne Mitgliedschaft hast du am ersten Tag 10 minutes gratis, danach 5 minutes gratis pro Tag. Der kostenlose Timer läuft nur, während aktiv gespiegelt wird.",
-  fact1Value: "$0.99/month",
-  fact1Label: "nach einem 3-day free trial · oder $0.99 einmalig für immer",
+  freePanelText: "TMirror lässt sich kostenlos aus dem App Store laden. Starte mit einem 3-day free trial im Monatsplan ($0.99/month nach dem Test; jederzeit in den Abo-Einstellungen deines iPhones kündbar), oder ganz ohne Abo: einmalig $0.99 für immer. Ohne Mitgliedschaft hast du am ersten Tag 10 minutes gratis, danach 5 minutes gratis pro Tag. Der kostenlose Timer läuft nur, während aktiv gespiegelt wird.",
+  fact1Value: "$0.99 einmalig",
+  fact1Label: "für immer · oder erst 3 Tage gratis testen",
   fact2Value: "Kein Dongle",
   fact2Label: "keine Empfänger-App, keine zusätzliche Hardware – nur Personal Hotspot",
   fact3Value: "iOS 16.0+",
@@ -143,7 +143,7 @@ export const dict = {
   // Homepage FAQ.
   faqTitle: "Häufig gestellte Fragen",
   faqQ1: "Ist TMirror wirklich kostenlos?",
-  faqA1: "Der Download ist kostenlos, ja. Die Mitgliedschaft kostet $0.99/month nach einem 3-day free trial, oder $0.99 einmalig für immer. Ohne Mitgliedschaft hast du am ersten Tag 10 minutes gratis, danach 5 minutes gratis pro Tag. Der kostenlose Timer läuft nur, während aktiv gespiegelt wird.",
+  faqA1: "Der Download ist kostenlos, ja. Starte mit einem 3-day free trial im Monatsplan ($0.99/month nach dem Test, jederzeit kündbar), oder einmalig $0.99 für immer. Ohne Mitgliedschaft hast du am ersten Tag 10 minutes gratis, danach 5 minutes gratis pro Tag. Der kostenlose Timer läuft nur, während aktiv gespiegelt wird.",
   faqQ2: "Brauche ich einen Dongle oder zusätzliche Hardware?",
   faqA2: "Nein. TMirror spiegelt über den Personal Hotspot deines Handys – keine Empfänger-App, kein Dongle, keine zusätzliche Hardware. Dein Tesla verbindet sich mit dem Hotspot, und du öffnest https://tmirror.top im Tesla-Browser.",
   faqQ3: "Kann ich während der Fahrt Videos schauen?",
