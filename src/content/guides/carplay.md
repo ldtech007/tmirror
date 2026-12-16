@@ -61,4 +61,4 @@ No. TMirror needs only your iPhone, your Tesla, and the app. No dongle, no extra
 
 ### How much does it cost?
 
-Free to download. Membership is $0.99/month after a 3-day free trial, or $4.99 once for lifetime. Without membership it's 10 minutes free on day 1, then 5 minutes free a day — and the timer only runs while actively mirroring.
+Free to download. Membership is $0.99/month after a 3-day free trial, or $0.99 once for lifetime. Without membership it's 10 minutes free on day 1, then 5 minutes free a day — and the timer only runs while actively mirroring.
