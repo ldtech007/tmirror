@@ -7,10 +7,10 @@ dek: "Neither adds CarPlay — both mirror your iPhone to the Tesla browser. Flu
 meta:
   - "⏱ 4 min read"
   - "Comparison"
-  - "Checked Dec 13, 2026"
+  - "Checked Dec 20, 2026"
 cardTitle: "TMirror vs FluxCast"
 cardDek: "FluxCast brings a cockpit and live car data — TMirror keeps it simple. Which fits you?"
-updated: "2026-12-13"
+updated: "2026-12-20"
 ---
 
 Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone screen to the Tesla's built-in browser over your phone's Personal Hotspot. The core difference is extras: FluxCast adds a driving cockpit with gauges and a dashboard of live vehicle data (battery, tire pressure and more), and states latency under 300 ms. TMirror is the simpler, cheaper option — $0.99 lifetime against FluxCast Pro listed at $9.99 — for maps and video. Pick FluxCast if you want gauges and live car data; pick TMirror if you want the plainest, cheapest way to mirror.
@@ -20,13 +20,13 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 |  | TMirror | FluxCast |
 | --- | --- | --- |
 | Platforms | iPhone and iPad | iPhone and iPad |
-| Latest version | 1.6 (December 1, 2026) | 1.6.2 (December 8, 2026) |
+| Latest version | 1.6 (December 1, 2026) | 1.6.5 (December 16, 2026) |
 | Price | Free download; 3-day free trial, then $0.99/month — or $0.99 once for lifetime | Free download, with in-app purchases; FluxCast Pro listed at $9.99 |
 | Free without paying | 10 minutes on day 1, then 5 minutes a day — the timer only runs while actively mirroring | Not stated on the App Store page |
 | App size | 25.4 MB | 102.4 MB |
 | iOS required | iOS 16.0 or later | iOS 16.0 or later |
 | App languages | Not published | 13 |
-| US App Store ratings | 0 ratings | 3.7 out of 5, from 3 ratings |
+| US App Store ratings | 5.0 out of 5, from 1 rating | 3.7 out of 5, from 3 ratings |
 | Connection address | https://tmirror.top | https://cast.fluxmate.app or http://192.0.0.2:8080 |
 | Video | Not published | H.265/H.264; 720p by default, up to 1080p at 60 fps; MCU2 uses MJPEG at 540p by default |
 | Latency | Not published | Under 300 ms (as stated on the App Store page) |
@@ -36,7 +36,7 @@ Neither TMirror nor FluxCast adds CarPlay to a Tesla. Both mirror your iPhone sc
 | CarPlay | Neither app adds CarPlay — both mirror your phone screen to the Tesla browser | Same — FluxCast states "Even though Tesla vehicles do not support Apple CarPlay, FluxCast lets you…" |
 | Extras | On-screen clock (v1.6), adjustable layout | Drive Cockpit (gauge cluster with 16 themes, widgets, map layouts); FluxMate Dashboard with live vehicle data; VPN bypass for carrier restrictions |
 
-FluxCast facts checked December 13, 2026, on the [App Store listing](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (US listing: same app, same version). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Where FluxCast does not state something — such as its free tier — the cell says so instead of guessing.
+FluxCast facts checked December 20, 2026, on the [App Store listing](https://apps.apple.com/tj/app/fluxcast-car-screen-mirror/id6762375547) (US listing: same app, same version). TMirror facts are from this site and the [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782). Where FluxCast does not state something — such as its free tier — the cell says so instead of guessing.
 
 ## Better than us at
 
@@ -49,7 +49,7 @@ FluxCast facts checked December 13, 2026, on the [App Store listing](https://app
 ## What we will not do
 
 - We will not claim to add CarPlay, or call this a CarPlay solution. It is screen mirroring, and the page you see is your phone's screen.
-- We will not invent ratings, download numbers or reviews. Our US rating count is 0, and it stays 0 until real users rate us.
+- We will not invent ratings, download numbers or reviews. Our US rating count is 1, and it only moves when real users rate us.
 - We will not promise a driving cockpit, gauges or live vehicle data — TMirror mirrors your phone, nothing more.
 - We will not publish latency or resolution numbers we have not measured.
 - We will not guess at FluxCast's free tier or what FluxCast Pro covers — the App Store page lists the $9.99 purchase but does not spell out the free limits, so we leave that cell blank.
