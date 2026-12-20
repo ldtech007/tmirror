@@ -22,7 +22,7 @@ const OG_LOCALES: Record<string, string> = {
 };
 const ogLocale = OG_LOCALES[lang] ?? 'en_US';
 const ogLocaleAlternates = LANGS.filter((l) => l.code !== lang).map((l) => OG_LOCALES[l.code]);
-// JSON-LD: no aggregateRating — TMirror has 0 ratings so far; rating must never be invented.
+// JSON-LD: no aggregateRating — TMirror has only 1 rating so far; rating must never be invented.
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
@@ -70,7 +70,7 @@ const jsonLd = {
 <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 {/* Page-specific structured data (guide FAQPage/HowTo, homepage FAQPage).
     Invisible: JSON-LD only, no layout change. No aggregateRating anywhere —
-    TMirror has 0 ratings so far; rating must never be invented. */}
+    TMirror has only 1 rating so far; rating must never be invented. */}
 {jsonLdExtra.filter(Boolean).map((o) => (
   <script type="application/ld+json" set:html={JSON.stringify(o)} />
 ))}
