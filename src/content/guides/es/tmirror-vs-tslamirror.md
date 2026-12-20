@@ -7,10 +7,10 @@ dek: "Ninguna añade CarPlay: ambas reflejan tu iPhone en el navegador de Tesla.
 meta:
   - "⏱ 4 min de lectura"
   - "Comparación"
-  - "Verificado el 13 dic 2026"
+  - "Verificado el 20 dic 2026"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "La misma idea, con ventajas distintas — ¿cuál te conviene?"
-updated: "2026-12-13"
+updated: "2026-12-20"
 ---
 
 Ni TMirror ni TslaMirror añaden CarPlay a un Tesla. Ambas reflejan la pantalla de tu iPhone en el navegador de Tesla a través del punto de acceso del teléfono. La diferencia clave es el alcance: TslaMirror es la app veterana (desde diciembre de 2020), está en iPhone y Android, en 29 idiomas, con modos de transmisión y audio sin pérdida. TMirror es solo para iPhone, más simple y un poco más barata ($0.99 frente a $5.99). Elige TslaMirror si usas Android o quieres los modos extra; elige TMirror si solo tienes iPhone y quieres lo más barato y simple.
@@ -21,12 +21,12 @@ Ni TMirror ni TslaMirror añaden CarPlay a un Tesla. Ambas reflejan la pantalla 
 | --- | --- | --- |
 | Plataformas | iPhone y iPad | iPhone, iPad y Android |
 | Primera versión | 29 de junio de 2026 | 11 de diciembre de 2020 |
-| Última versión | 1.6 (1 de diciembre de 2026) | 9.92 en el App Store (verificado el 13 dic 2026); el registro de cambios del sitio indica 9.90 (build 218), 24 de noviembre de 2026 |
+| Última versión | 1.6 (1 de diciembre de 2026) | 9.93 en el App Store (verificado el 20 dic 2026); el registro de cambios del sitio indica 9.90 (build 218), 24 de noviembre de 2026 |
 | Precio mensual | 3 días de prueba gratis, luego $0.99/mes | $0.99/mes; una semana de prueba gratis para suscriptores elegibles |
 | Precio de por vida | $0.99 una vez | $5.99 una vez |
 | Gratis sin pagar | 10 minutos el día 1, luego 5 minutos al día — el temporizador solo corre mientras reflejas | iOS: una sesión de prueba de 5 minutos para comprobar la conexión. Android: 15 minutos gratis al día |
 | Idiomas de la app | No publicado | 29, incluidos inglés y chino simplificado |
-| Valoraciones en el App Store de EE. UU. | 0 valoraciones | 3.6 sobre 5, de 30 valoraciones |
+| Valoraciones en el App Store de EE. UU. | 5.0 sobre 5, de 1 valoración | 3.5 sobre 5, de 31 valoraciones |
 | Dirección de conexión | https://tmirror.top | https://TslaMirror.com (iOS), https://TSL6.com (Android) |
 | Vídeo | No publicado | H.264/H.265; 720p a 60 fps recomendado en MCU3, hasta 1080p a 60 fps |
 | Audio | Interruptor de audio sincronizado en la app | PCM o FLAC, audio sin pérdida |
@@ -36,13 +36,13 @@ Ni TMirror ni TslaMirror añaden CarPlay a un Tesla. Ambas reflejan la pantalla 
 | CarPlay | Ninguna app añade CarPlay: ambas reflejan la pantalla del teléfono en el navegador de Tesla | Lo mismo — TslaMirror dice que "does not add native AirPlay or Apple CarPlay" |
 | Extras | Reloj en pantalla (v1.6), diseño ajustable | Android Auto Casting, Single-app Casting y Classic Mirroring (Android); no recopila datos |
 
-Datos de TslaMirror verificados el 13 de diciembre de 2026: [teslamirror.com](https://teslamirror.com/), las [preguntas frecuentes](https://teslamirror.com/faq), la [página de configuración de iOS](https://teslamirror.com/tslamirror-ios) y el [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Fecha de la primera versión vía [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Datos de TMirror de este sitio y del [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
+Datos de TslaMirror verificados el 20 de diciembre de 2026: [teslamirror.com](https://teslamirror.com/), las [preguntas frecuentes](https://teslamirror.com/faq), la [página de configuración de iOS](https://teslamirror.com/tslamirror-ios) y el [App Store](https://apps.apple.com/us/app/tslamirror/id1542447409). Fecha de la primera versión vía [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409). Datos de TMirror de este sitio y del [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782).
 
 > Ojo con el nombre: **TslaMirror** (sin "e" tras la T) es la app y su dirección de conexión en iOS. **TeslaMirror.com** (con "e") es el sitio web de producto y soporte de la misma empresa. TMirror es otra app de otro desarrollador.
 
 ## De qué se quejan los usuarios
 
-TslaMirror tiene 30 valoraciones en el App Store de EE. UU. con 3,6 estrellas, y las quejas se repiten siempre sobre lo mismo:
+TslaMirror tiene 31 valoraciones en el App Store de EE. UU. con 3,5 estrellas, y las quejas se repiten siempre sobre lo mismo:
 
 - **El video nunca se reproduce.** La queja más común: el video se queda cargando para siempre o muestra solo una pantalla en negro, incluso aparcado.
   > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
@@ -61,14 +61,14 @@ TslaMirror tiene 30 valoraciones en el App Store de EE. UU. con 3,6 estrellas, y
 
 - **Android.** TslaMirror tiene app completa para Android con tres modos de transmisión: Classic Mirroring, Single-app Casting y Android Auto Casting. TMirror es solo para iPhone y iPad.
 - **Idiomas.** 29 idiomas en la app y en la página de reflejo, frente a nuestro número sin publicar.
-- **Trayectoria.** Seis años de actualizaciones y 30 valoraciones en el App Store. Nosotros tenemos 0 valoraciones por ahora — las apps nuevas empiezan en cero, y lo decimos tal cual.
+- **Trayectoria.** Seis años de actualizaciones y 31 valoraciones en el App Store. Nosotros tenemos 1 valoración por ahora — las apps nuevas empiezan casi en cero, y lo decimos tal cual.
 - **Audio.** Audio sin pérdida PCM/FLAC y a elegir entre MJPEG, H.264 o H.265. Nosotros no publicamos especificaciones propias de audio o vídeo.
 - **Plan gratis en Android.** 15 minutos gratis al día en Android, frente a nuestros 5 minutos al día después del día 1.
 
 ## Lo que no haremos
 
 - No diremos que añadimos CarPlay, ni llamaremos a esto una solución CarPlay. Es duplicación de pantalla, y lo que ves es la pantalla de tu teléfono.
-- No inventaremos valoraciones, descargas ni reseñas. Nuestro contador en EE. UU. es 0, y seguirá en 0 hasta que usuarios reales nos valoren.
+- No inventaremos valoraciones, descargas ni reseñas. Nuestro contador en EE. UU. es 1, y solo se mueve cuando usuarios reales nos valoran.
 - No prometeremos control táctil desde la pantalla del Tesla: no es una función de TMirror.
 - No publicaremos cifras de resolución o latencia que no hayamos medido.
 - No lanzaremos una app de Android que no tenemos. Si usas Android, TslaMirror es la opción honesta.
