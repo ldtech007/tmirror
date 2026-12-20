@@ -3,37 +3,37 @@ title: "Apps de duplicación de Tesla comparadas 2026"
 scenario: "Comparación • Apps de duplicación"
 category: "help"
 pair: "iPhone → Navegador de Tesla"
-dek: "Siete apps que ponen tu teléfono en la pantalla de Tesla — niveles gratuitos, valoraciones, Android y DRM, revisados el 13 de diciembre de 2026."
+dek: "Siete apps que ponen tu teléfono en la pantalla de Tesla — niveles gratuitos, valoraciones, Android y DRM, revisados el 20 de diciembre de 2026."
 meta:
   - "⏱ 5 min de lectura"
   - "Comparación"
-  - "Revisado el 13 dic 2026"
+  - "Revisado el 20 dic 2026"
 cardTitle: "Apps de duplicación comparadas 2026"
-cardDek: "Siete apps de duplicación para Tesla — niveles gratuitos, valoraciones y DRM, revisados el 13 dic 2026."
-updated: "2026-12-13"
+cardDek: "Siete apps de duplicación para Tesla — niveles gratuitos, valoraciones y DRM, revisados el 20 dic 2026."
+updated: "2026-12-20"
 ---
 
 Sí — puedes duplicar un iPhone en la pantalla de Tesla, pero no con AirPlay ni CarPlay: Tesla no admite ninguno de los dos. Todos los métodos que funcionan ponen la imagen de tu teléfono en el navegador integrado del coche, normalmente a través del punto de acceso personal de tu iPhone, y se ven con el coche aparcado. Las siete apps de abajo siguen la misma receta; lo que cambia es el nivel gratuito, la trayectoria y lo honestas que son sobre sus límites.
 
-Siete apps hacen el mismo trabajo básico — poner tu teléfono en la pantalla de Tesla — pero difieren en nivel gratuito, trayectoria y honestidad sobre el DRM. Las valoraciones son del App Store de EE. UU., revisadas el 13 de diciembre de 2026. Toda la categoría es pequeña: la app de iPhone con más valoraciones aquí tiene 103.
+Siete apps hacen el mismo trabajo básico — poner tu teléfono en la pantalla de Tesla — pero difieren en nivel gratuito, trayectoria y honestidad sobre el DRM. Las valoraciones son del App Store de EE. UU., revisadas el 20 de diciembre de 2026. Toda la categoría es pequeña: la app de iPhone con más valoraciones aquí tiene 103.
 
 ## La comparación
 
 | App | Valoración en el App Store de EE. UU. | Nivel gratuito | Android | Postura sobre DRM | Última versión |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.6★ (30 valoraciones) | iOS: una sesión de prueba de 5 minutos. Android: 15 minutos gratis al día | Sí — iOS + Android | Afirma que las apps protegidas quedan en pantalla negra; los usuarios también reportan pantallas en blanco en otros videos | v9.92 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.5★ (31 valoraciones) | iOS: una sesión de prueba de 5 minutos. Android: 15 minutos gratis al día | Sí — iOS + Android | Afirma que las apps protegidas quedan en pantalla negra; los usuarios también reportan pantallas en blanco en otros videos | v9.93 |
 | [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.3★ (103 valoraciones) | 1 hora gratis al mes | La versión de Android fue eliminada de Google Play el 22 oct 2026 | No declarada | v2026.11.17 |
-| [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★ (48 valoraciones) | Descarga gratuita; nivel gratuito no declarado | No declarado | No declarada | v1.4.3 |
+| [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★ (48 valoraciones) | Descarga gratuita; nivel gratuito no declarado | No declarado | No declarada | v1.4.5 |
 | [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★ (4 valoraciones) | 3 horas gratis a la semana | iOS, además de Mac como segunda pantalla | Afirma que las apps protegidas quedan en pantalla negra; publicó una guía explicando por qué | v1.1.6 |
 | Relay | 1.0★ (1 valoración) | Primeras 24 horas gratis | Solo iOS | Afirma que el video se detiene cuando el auto pone Drive — no se puede evitar | v1.0.6 |
 | [CarMirror](https://apps.apple.com/us/app/id6805487684) | 0 valoraciones | No declarado | iOS | Afirma que se aplican los límites de DRM | v1.0 |
-| [TMirror](https://apps.apple.com/us/app/id6764506782) | 0 valoraciones | 10 minutos el día 1, luego 5 minutos al día | Solo iOS y iPad | Las apps protegidas pueden quedar en pantalla negra; video solo con el auto estacionado o cargando, navegación mientras conduces | v1.6 |
+| [TMirror](https://apps.apple.com/us/app/id6764506782) | 5.0★ (1 valoración) | 10 minutos el día 1, luego 5 minutos al día | Solo iOS y iPad | Las apps protegidas pueden quedar en pantalla negra; video solo con el auto estacionado o cargando, navegación mientras conduces | v1.6 |
 
 ## Qué significan los números
 
-- **103 valoraciones es el techo.** Car Cast es la app de duplicación para iPhone con más valoraciones, y sigue siendo un número diminuto. TslaMirror, la app más antigua de la categoría (lanzada por primera vez en diciembre de 2020), tiene 30 valoraciones en iOS — su base mayor está en Android, donde tiene 293 valoraciones en Google Play.
+- **103 valoraciones es el techo.** Car Cast es la app de duplicación para iPhone con más valoraciones, y sigue siendo un número diminuto. TslaMirror, la app más antigua de la categoría (lanzada por primera vez en diciembre de 2020), tiene 31 valoraciones en iOS — su base mayor está en Android, donde tiene 293 valoraciones en Google Play.
 - **5.0★ con 4 valoraciones no significa casi nada.** La puntuación perfecta de ScreenRide son cuatro personas. Léelo como "nueva y sin probar a escala", no como "la mejor".
-- **0 valoraciones significa nueva, no rota.** CarMirror, TMirror y varias recién llegadas de noviembre de 2026 aún no tienen valoraciones porque casi nadie las ha valorado — no porque nadie las use. Lo que importa es el nivel gratuito: ¿puedes probarla en tu propio auto antes de pagar?
+- **0 valoraciones significa nueva, no rota.** CarMirror y varias recién llegadas de noviembre de 2026 aún no tienen valoraciones porque casi nadie las ha valorado — no porque nadie las use. Lo que importa es el nivel gratuito: ¿puedes probarla en tu propio auto antes de pagar?
 - **El "nivel gratuito" es la columna que más importa.** La queja más común sobre TslaMirror y Car Cast es la misma: pagaron primero, luego descubrieron que no funcionaba en su auto, y después les costó conseguir un reembolso. Usa el nivel gratuito para comprobar la conexión en tu auto antes de pagar por cualquiera de estas.
 
 ## DRM: el único límite que todas comparten
@@ -49,7 +49,7 @@ Ninguna app de duplicación puede reproducir video protegido — Netflix, Apple 
 - **Quieres la prueba gratuita más larga:** ScreenRide da 3 horas gratis a la semana; TslaMirror da 15 minutos gratis al día en Android; TMirror da 10 minutos el día 1 y luego 5 minutos al día.
 - **Quieres tu Mac también en la pantalla de Tesla:** el modo de segunda pantalla de ScreenRide es la única idea no relacionada con video en la categoría.
 - **Quieres la opción de iPhone con más reseñas:** Car Cast, con 103 valoraciones — pero lee primero sus reseñas recientes; su versión de Android fue eliminada de Google Play en octubre de 2026 y sus reseñas tienden a quejas de reembolso.
-- **Quieres la configuración más sencilla solo para iPhone:** TMirror — cinco pasos, sin hardware. Esa es nuestra app, y lo decimos. Tiene 0 valoraciones; no vamos a inventar ninguna.
+- **Quieres la configuración más sencilla solo para iPhone:** TMirror — cinco pasos, sin hardware. Esa es nuestra app, y lo decimos. Tiene una valoración de 5 estrellas por ahora; no vamos a inventar ninguna más.
 
 > Es bueno saberlo: **prueba antes de pagar, en todas las apps de esta tabla.** El nivel gratuito existe para que puedas comprobar la conexión en tu propio auto — hotspot, Proxy, dirección, transmisión — antes de gastar nada.
 
@@ -67,13 +67,13 @@ No. Ninguna. Reflejan la pantalla de tu teléfono en el navegador de Tesla — v
 
 Mientras estás estacionado, usa Theater — reproduce Netflix de forma nativa, sin app de duplicación. A través de una app de duplicación, Netflix queda en pantalla negra (DRM). Mientras conduces, nada de video, con ninguna app.
 
-### ¿Por qué TMirror tiene 0 valoraciones?
+### ¿Por qué TMirror tiene solo 1 valoración?
 
-Porque es nueva — lanzada por primera vez en junio de 2026 — y casi nadie la ha valorado todavía. Publicamos el 0 en lugar de ocultarlo, y actualizaremos esta página cuando lleguen valoraciones reales.
+Porque es nueva — lanzada por primera vez en junio de 2026 — y solo una persona la ha valorado por ahora (5 estrellas). Una valoración no prueba casi nada, así que publicamos el número en lugar de ocultarlo, y actualizaremos esta página a medida que lleguen valoraciones reales.
 
 ### ¿Con qué frecuencia se actualiza esta página?
 
-Las valoraciones y versiones se revisaron el 13 de diciembre de 2026. Volvemos a revisar cada mes, o antes si una app cambia su nivel gratuito o recibe una actualización importante.
+Las valoraciones y versiones se revisaron el 20 de diciembre de 2026. Volvemos a revisar cada mes, o antes si una app cambia su nivel gratuito o recibe una actualización importante.
 
 ## Guías relacionadas
 
