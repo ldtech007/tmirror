@@ -7,10 +7,10 @@ dek: "两个都不会加上 CarPlay——都是把 iPhone 镜像到特斯拉浏�
 meta:
   - "⏱ 4 分钟读完"
   - "对比"
-  - "2026 年 12 月 13 日核对"
+  - "2026 年 12 月 20 日核对"
 cardTitle: "TMirror vs TslaMirror"
 cardDek: "同样的想法，不同的取舍——哪个适合你？"
-updated: "2026-12-13"
+updated: "2026-12-20"
 ---
 
 TMirror 和 TslaMirror 都不会给特斯拉加上 CarPlay。两者都是通过手机个人热点，把 iPhone 画面镜像到特斯拉内置浏览器——不需要 dongle、不需要额外硬件。核心差别是覆盖范围：TslaMirror 是老牌 App（2020 年 12 月起），支持 iPhone 与 Android、29 种语言，还有额外的投屏模式与无损音频。TMirror 只支持 iPhone、更简单，买断也便宜一点（$0.99 对 $5.99）。用 Android 或想要额外模式的人选 TslaMirror；只有 iPhone、想要最便宜最简单的人选 TMirror。
@@ -21,12 +21,12 @@ TMirror 和 TslaMirror 都不会给特斯拉加上 CarPlay。两者都是通过�
 | --- | --- | --- |
 | 平台 | iPhone 与 iPad | iPhone、iPad 与 Android |
 | 首次上架 | 2026 年 6 月 29 日 | 2020 年 12 月 11 日 |
-| 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上为 9.92（2026 年 12 月 13 日核对）。官网更新日志列出 9.90（build 218），2026 年 11 月 24 日 |
+| 最新版本 | 1.6（2026 年 12 月 1 日） | App Store 上为 9.93（2026 年 12 月 20 日核对）。官网更新日志列出 9.90（build 218），2026 年 11 月 24 日 |
 | 月费 | 先免费试用 3 天，之后 $0.99/月 | $0.99/月。符合资格者有一周免费试用 |
 | 买断 | $0.99 一次 | $5.99 一次 |
 | 免费额度 | 首日 10 分钟，之后每天 5 分钟——计时只在真正投屏时走 | iOS：5 分钟测试连接。Android：每天 15 分钟免费 |
 | App 语言数 | 未公开 | 29 种（含英文与简体中文） |
-| 美区 App Store 评分 | 0 条评分 | 5 分满分 3.6，30 条评分 |
+| 美区 App Store 评分 | 5 分满分 5.0，1 条评分 | 5 分满分 3.5，31 条评分 |
 | 连接网址 | https://tmirror.top | https://TslaMirror.com（iOS）、https://TSL6.com（Android） |
 | 画面 | 未公开 | H.264/H.265。MCU3 建议 720p/60fps，最高 1080p/60fps |
 | 音频 | App 内同步音频开关 | PCM 或 FLAC、无损音频 |
@@ -36,13 +36,13 @@ TMirror 和 TslaMirror 都不会给特斯拉加上 CarPlay。两者都是通过�
 | CarPlay | 两个 App 都不会加上 CarPlay——只是把手机画面镜像到特斯拉浏览器 | 相同——TslaMirror 明确写着「does not add native AirPlay or Apple CarPlay」 |
 | 其他 | 屏幕时钟（v1.6）、可调布局 | Android Auto Casting、Single-app Casting、Classic Mirroring（Android）。不收集数据 |
 
-TslaMirror 事实于 2026 年 12 月 13 日核对：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS 设置页](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。首次上架日期来自 [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409)。TMirror 事实来自本站与 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。
+TslaMirror 事实于 2026 年 12 月 20 日核对：[teslamirror.com](https://teslamirror.com/)、[FAQ](https://teslamirror.com/faq)、[iOS 设置页](https://teslamirror.com/tslamirror-ios)、[App Store](https://apps.apple.com/us/app/tslamirror/id1542447409)。首次上架日期来自 [mwm.ai](https://mwm.ai/apps/tslamirror/1542447409)。TMirror 事实来自本站与 [App Store](https://apps.apple.com/us/app/tmirror-tesla-screen-mirror/id6764506782)。
 
 > 名称提醒：**TslaMirror**（T 后面没有 e）是 App 名称与 iOS 连接网址。**TeslaMirror.com**（有 e）是同一家公司的产品与支持网站。TMirror 是另一家开发者的另一个 App。
 
 ## 用户都在抱怨什么
 
-TslaMirror 在美国 App Store 有 30 条评分、3.6 星，抱怨集中在同样的几件事上：
+TslaMirror 在美国 App Store 有 31 条评分、3.5 星，抱怨集中在同样的几件事上：
 
 - **视频一直放不出来。** 最常见的抱怨：视频一直缓冲，或者只剩黑屏，停车时也一样。
   > "Was hopeful but the video won't play. Plays fine on my iPhone but won't actually load and show on the Tesla screen. Only gives the buffering symbol. Super disappointed."
@@ -61,14 +61,14 @@ TslaMirror 在美国 App Store 有 30 条评分、3.6 星，抱怨集中在同�
 
 - **Android。**TslaMirror 有完整的 Android App，具备 Classic Mirroring、Single-app Casting、Android Auto Casting 三种投屏模式。TMirror 只有 iPhone 与 iPad。
 - **语言数。**App 与镜像页面共 29 种语言；TMirror 未公开语言数。
-- **资历。**六年更新、30 条 App Store 评分。TMirror 目前 0 条评分——新 App 就是从 0 开始，我们照实写。
+- **资历。**六年更新、31 条 App Store 评分。TMirror 目前 1 条评分——新 App 就是从接近 0 开始，我们照实写。
 - **音频。**无损 PCM/FLAC 音频，可选 MJPEG、H.264 或 H.265。TMirror 未公开自己的音频或画面规格。
 - **Android 免费额度。**Android 每天 15 分钟免费；TMirror 首日之后每天 5 分钟。
 
 ## 我们不会做的事
 
 - 我们不会声称加上 CarPlay，也不会把这叫做 CarPlay 方案。这是画面镜像，你看到的是手机画面。
-- 我们不会编造评分、下载量或评价。美区评分数是 0，在真实用户评分之前就是 0。
+- 我们不会编造评分、下载量或评价。美区评分数是 1，只有真实用户评分时才会增加。
 - 我们不会承诺从特斯拉屏幕触控——那不是 TMirror 的功能。
 - 我们不会公开没有实测过的分辨率或延迟数字。
 - 我们不会推出不存在的 Android App。用 Android 的话，诚实的选择是 TslaMirror。
