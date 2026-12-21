@@ -3,7 +3,7 @@ title: "TMirror fonctionne-t-il avec Android ?"
 scenario: "Android • Téléphones"
 category: "help"
 pair: "iPhone → navigateur Tesla"
-dek: "Réponse courte : non. TMirror est une appli iPhone, sans version Android. Voici pourquoi — et ce que les utilisateurs Android peuvent faire."
+dek: "Réponse courte : non. TMirror est une appli iPhone, et il n'existe pas de version Android. Voici pourquoi — et ce que les utilisateurs Android peuvent faire à la place."
 meta:
   - "⏱ 3 min de lecture"
   - "iPhone uniquement"
