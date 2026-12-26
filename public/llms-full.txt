@@ -647,6 +647,55 @@ Check the audio toggle in TMirror first: [No sound? Check the audio toggle](/gui
 Hotspot plus mirroring uses extra battery, so plug the phone in: [Does mirroring drain your iPhone battery?](/guides/battery-drain/).
 
 
+## Learn a language on the Tesla screen
+
+https://tmirror.ldtiger.com/guides/language-learning/
+
+A charging stop is dead time anyway. A lesson takes about as long as the wait, and flashcards are easier to read when the words are not phone-sized. The center display is sitting right there.
+
+## First, the free ways
+
+The phone on its own is fine, honestly. Plenty of people keep a streak alive that way. Listening drills need no screen at all — play them from the phone over the car speakers and leave the display alone. Some courses also have a web version that opens in the Tesla browser, though typing answers on that keyboard gets old fast, and your course login ends up in the car.
+
+Mirroring is the middle option: the app stays on your iPhone, signed in as usual, and only the picture goes to the big screen.
+
+## Mirror your language app from your iPhone
+
+1. Turn on **Personal Hotspot** on your iPhone ("Allow Others to Join") and connect the Tesla to it, with **"Remain Connected in Drive"** ticked.
+2. In TMirror, turn on the **Proxy** switch until it shows **"Proxy & Hotspot Ready"** (the first time, iOS asks for VPN permission).
+3. Open **https://tmirror.top** in the Tesla browser and bookmark it.
+4. Tap **Start Mirroring**, then **"Start Broadcast"** in the iOS popup.
+5. Open your language or flashcard app on the phone and start the lesson.
+
+Full steps, with screenshots: [Mirror your iPhone to Tesla in 5 steps](/guides/setup/). More ways to use the wait: [Watch videos while charging](/guides/charging/).
+
+## Honest limits
+
+- **Parked only.** Flashcards still ask you to read, tap and type. Do the lesson while parked or charging, never while driving: [Video while driving: what is allowed](/guides/video-while-driving/).
+- **Your hands stay on the phone.** Tapping answers, typing and speaking all happen on the iPhone. The center display only shows the picture, so keep the phone where you can reach it comfortably.
+- **Speaking exercises use the phone mic.** Talk to the phone, not the dashboard. The mirror adds a slight delay to what you see, so if a timed drill feels off, trust the phone screen for that one.
+- **Everything on the phone screen shows.** Notification banners included. Silence notifications first if you do not want messages popping up mid-lesson.
+- **Lessons use your phone's data unless downloaded.** The app fetching audio and exercises uses mobile data; sending the picture phone-to-car is local and adds nothing: [Hotspot data usage](/guides/hotspot-data-usage/). Download the lesson before you leave and a weak signal at the charger stops mattering.
+
+## FAQ
+
+### Can I do speaking practice this way?
+
+Yes, with the phone doing the listening. The microphone is on your iPhone, so hold it the way you normally would. The big screen just makes the prompt easier to read.
+
+### Can I keep a lesson going while driving?
+
+Reading and tapping, no. Listening-only drills are the driving version: audio from the phone over the car speakers, eyes on the road, no screen involved.
+
+### Does it work with no signal at the charger?
+
+If the lesson is downloaded in the app, yes. The mirror itself is a local link: [Does mirroring work without internet?](/guides/offline/) covers what still works with no signal.
+
+### The words still look small. Anything to adjust?
+
+Bump the text size up in the app first, if it offers one. How the phone picture sits on the display also matters: [Adjust layout & the on-screen clock](/guides/layout/).
+
+
 ## Adjust layout & the on-screen clock
 
 https://tmirror.ldtiger.com/guides/layout/
@@ -770,24 +819,24 @@ https://tmirror.ldtiger.com/guides/mirroring-apps-compared/
 
 Yes — you can mirror an iPhone to a Tesla screen, but not with AirPlay or CarPlay: Tesla supports neither. Every working method puts your phone's picture into the car's built-in browser, usually over your iPhone's Personal Hotspot, and it plays while the car is in Park. The seven apps below all follow that recipe; what differs is the free tier, the track record, and how honestly each one states the limits.
 
-Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 20, 2026. The whole category is small: the most-rated iPhone app here has 103 ratings.
+Seven apps do the same basic job — put your phone on the Tesla screen — but they differ in free tier, track record and honesty about DRM. Ratings are from the US App Store, checked December 25, 2026. The whole category is small: the most-rated iPhone app here has 102 ratings.
 
 ## The comparison
 
 | App | US App Store rating | Free tier | Android | DRM stance | Latest version |
 | --- | --- | --- | --- | --- | --- |
-| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.5★ (31 ratings) | iOS: a 5-minute test session. Android: 15 free minutes a day | Yes — iOS + Android | States protected apps black-screen; users also report blank screens for other video | v9.93 |
-| [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.3★ (103 ratings) | 1 free hour a month | Android version removed from Google Play on Oct 22, 2026 | Not stated | v2026.11.17 |
+| [TslaMirror](https://apps.apple.com/us/app/id1542447409) | 3.5★ (33 ratings) | iOS: a 5-minute test session. Android: 15 free minutes a day | Yes — iOS + Android | States protected apps black-screen; users also report blank screens for other video | v9.93 |
+| [Car Cast](https://apps.apple.com/us/app/id6474124223) | 3.2★ (102 ratings) | 1 free hour a month | Android version removed from Google Play on Oct 22, 2026 | Not stated | v2026.11.17 |
 | [TesDisplay](https://apps.apple.com/us/app/id6469987744) | 2.4★ (48 ratings) | Free to download; free tier not stated | Not stated | Not stated | v1.4.5 |
-| [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★ (4 ratings) | 3 free hours a week | iOS, plus Mac as a second screen | States protected apps black-screen; published a guide explaining why | v1.1.6 |
+| [ScreenRide](https://apps.apple.com/us/app/id6825621597) | 5.0★ (5 ratings) | 3 free hours a week | iOS, plus Mac as a second screen | States protected apps black-screen; published a guide explaining why | v1.1.6 |
 | Relay | 1.0★ (1 rating) | First 24 hours free | iOS only | States video stops when the car shifts into Drive — it cannot work around that | v1.0.6 |
 | [CarMirror](https://apps.apple.com/us/app/id6805487684) | 0 ratings | Not stated | iOS | States DRM limits apply | v1.0 |
 | [TMirror](https://apps.apple.com/us/app/id6764506782) | 5.0★ (1 rating) | 10 minutes on day 1, then 5 minutes a day | iOS and iPad only | Protected apps may black-screen; video parked-or-charging only, navigation while driving | v1.6 |
 
 ## What the numbers mean
 
-- **103 ratings is the ceiling.** Car Cast is the most-rated iPhone mirror app, and that is still a tiny number. TslaMirror, the oldest app in the category (first released December 2020), has 31 iOS ratings — its larger base is on Android, where it has 293 Google Play ratings.
-- **5.0★ from 4 ratings means almost nothing.** ScreenRide's perfect score is four people. Read it as "new and untested at scale," not as "best."
+- **102 ratings is the ceiling.** Car Cast is the most-rated iPhone mirror app, and that is still a tiny number. TslaMirror, the oldest app in the category (first released December 2020), has 33 iOS ratings — its larger base is on Android, where it has 293 Google Play ratings.
+- **5.0★ from 5 ratings means almost nothing.** ScreenRide's perfect score is five people. Read it as "new and untested at scale," not as "best."
 - **0 ratings means new, not broken.** CarMirror and several November 2026 newcomers have no ratings yet because almost nobody has rated them — not because nobody uses them. What matters is the free tier: can you test it in your own car before paying?
 - **"Free tier" is the column that matters most.** The most common complaint about TslaMirror and Car Cast is the same: paid first, then found it did not work in their car, then struggled to get a refund. Use the free tier to check the connection in your car before paying for any of these.
 
@@ -803,7 +852,7 @@ No mirror app can play protected video — Netflix, Apple TV, Prime Video and ot
 - **You have an Android phone:** TslaMirror is the only one here with a full Android app. TMirror, Relay and CarMirror are iPhone-only.
 - **You want the longest free test:** ScreenRide gives 3 free hours a week; TslaMirror gives 15 free minutes a day on Android; TMirror gives 10 minutes on day 1 then 5 minutes a day.
 - **You want your Mac on the Tesla screen too:** ScreenRide's second-screen mode is the only non-video idea in the category.
-- **You want the most-reviewed iPhone option:** Car Cast, at 103 ratings — but read its recent reviews first; its Android version was removed from Google Play in October 2026 and its reviews skew toward refund complaints.
+- **You want the most-reviewed iPhone option:** Car Cast, at 102 ratings — but read its recent reviews first; its Android version was removed from Google Play in October 2026 and its reviews skew toward refund complaints.
 - **You want the simplest iPhone-only setup:** TMirror — five steps, no hardware. That is our app, and we say so. It has one 5-star rating so far; we will not invent any more.
 
 > Good to know: **try before you pay, on every app in this table.** The free tier exists so you can check the connection in your own car — hotspot, Proxy, address, broadcast — before spending anything.
@@ -812,7 +861,7 @@ No mirror app can play protected video — Netflix, Apple TV, Prime Video and ot
 
 ### Which mirror app is the best?
 
-There is no best — the category is too small and too new for a meaningful ranking. The most-rated (Car Cast, 103) and the oldest (TslaMirror, since 2020) are the two with the most user evidence. Everything else is too new to judge.
+There is no best — the category is too small and too new for a meaningful ranking. The most-rated (Car Cast, 102) and the oldest (TslaMirror, since 2020) are the two with the most user evidence. Everything else is too new to judge.
 
 ### Do any of these add CarPlay?
 
@@ -828,7 +877,7 @@ Because it is new — first released June 2026 — and only one person has rated
 
 ### How often is this page updated?
 
-Ratings and versions were checked December 20, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
+Ratings and versions were checked December 25, 2026. We re-check monthly, or sooner if an app changes its free tier or gets a major update.
 
 ## Related guides
 
@@ -838,6 +887,7 @@ Ratings and versions were checked December 20, 2026. We re-check monthly, or soo
 - [TMirror vs TslaMirror: mirror iPhone to Tesla](/guides/tmirror-vs-tslamirror/)
 - [TslaMirror video won't play? Blank screen and buffering — what works instead](/guides/tslamirror-video-wont-play/)
 - [Mirror your iPhone to Tesla in 5 steps](/guides/setup/)
+- [Check your home camera on the Tesla screen](/guides/home-camera/)
 
 
 ## Music & podcasts in the car
